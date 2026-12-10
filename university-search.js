@@ -24,6 +24,7 @@ const requestStatus = document.getElementById('school-request-status');
 
 const organizerUrl = 'https://www.ucausa.org/national-rally';
 const vigilWeekendEnd = Date.parse('2026-12-14T12:00:00Z');
+const firstStudentClassYear = 2027;
 const subject = 'Request for a university acknowledgment of Jacky Jie Cai Liang and support for students';
 const contactRoles = ['president', 'provost', 'student'];
 const greetingList = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
@@ -122,9 +123,23 @@ function upcomingFor(school) {
   return school.vigils.map(id => eventsById[id]).filter(event => event && Date.now() < Date.parse(event.expires));
 }
 
+function describeAffiliation(affiliation, schoolName) {
+  const communityMember = `a member of the university community at ${schoolName}`;
+  if (/\b(?:faculty|professor|lecturer|instructor)\b/i.test(affiliation)) return `a faculty member at ${schoolName}`;
+  if (/\b(?:staff|employee|administrator)\b/i.test(affiliation)) return communityMember;
+  if (/\b(?:alum|alumnus|alumna|alumni|alumnae)\b/i.test(affiliation)) return `an alum of ${schoolName}`;
+  if (/\bstudent\b(?!\s+(?:affairs|services|support)\b)/i.test(affiliation)) return `a student at ${schoolName}`;
+
+  const classYear = affiliation.match(/\b(?:(?:19|20)\d{2}|\d{2})\b/g)?.at(-1);
+  if (!classYear) return communityMember;
+  const year = Number(classYear.length === 2 ? `20${classYear}` : classYear);
+  return year >= firstStudentClassYear ? `a student at ${schoolName}` : `an alum of ${schoolName}`;
+}
+
 function updateDraft() {
   if (!selectedSchool) return;
   const { name, offices } = selectedSchool;
+  const affiliation = senderAffiliation.value.trim();
   const to = [...new Set(contactRoles.map(role => offices[role]?.email).filter(Boolean))];
   const communityEmail = offices.community?.email;
   const cc = to.includes(communityEmail) ? undefined : communityEmail;
@@ -151,7 +166,7 @@ function updateDraft() {
 
   const body = `Dear ${greeting},
 
-I’m part of the ${name} community, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
+I’m ${describeAffiliation(affiliation, name)}, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
 
 This news has been painful for many students, including Asian and Asian American students, international students, and those who work late or rely on public transit. It can also bring up fear for anyone who has faced harassment or violence. A campus message would help students feel seen and make it easier to reach someone if they need support. As of December 9, no hate-crime charge had been reported, and the investigation was ongoing. My request is for the university to acknowledge the loss and support students while investigators do their work.
 
@@ -167,7 +182,7 @@ Everyone in our community deserves to feel safe on their way home, at work, and 
 
 Sincerely,
 ${senderName.value.trim() || '[Your name]'}
-${senderAffiliation.value.trim() || '[Your affiliation]'}
+${affiliation || '[Your affiliation]'}
 ${senderEmail.value.trim() || '[Your email address]'}`;
 
   draft.textContent = `${recipientLines.join('\n')}\n\n${body}`;
