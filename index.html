@@ -471,6 +471,9 @@ The request focuses on acknowledgment and practical support, leaving questions a
         poster: { source: 'jacky-liang-xiaohongshu.png', height: 1440 },
         filename: 'jacky-liang-xiaohongshu.png',
         showChinese: true,
+        chineseCaption: `希望所有学生/教职工/校友可以一键复制给 AI 助手的提示词或邮件模板并发送邮件，向自己学校礼貌请求倡议正式表达哀思，为受影响的学生提供支持。恳请扩散转发。
+
+这封信的诉求很简单，请校方表达哀悼、提供支持资源。事件的定性交由有关部门。如果你一直担心为Jacky发声会太政治化，希望这次能让你更愿意迈出一小步。`,
       },
       text: {
         title: 'Share by text',
@@ -489,6 +492,8 @@ The request focuses on acknowledgment and practical support, leaving questions a
     const shareFormat = document.getElementById('share-poster-format');
     const shareLinkBlock = document.getElementById('share-link-block');
     const chineseShare = document.getElementById('chinese-share');
+    const chineseMessage = document.getElementById('chinese-message');
+    const textChineseCaption = chineseMessage.textContent;
     const englishShare = document.getElementById('english-share');
 
     for (const trigger of document.querySelectorAll('[data-share]')) {
@@ -499,6 +504,7 @@ The request focuses on acknowledgment and practical support, leaving questions a
         sharePoster.hidden = !option.poster;
         shareLinkBlock.hidden = !option.showLink;
         chineseShare.hidden = !option.showChinese;
+        chineseMessage.textContent = option.chineseCaption ?? textChineseCaption;
         englishShare.hidden = !option.showEnglish;
         shareStatus.textContent = '';
 
