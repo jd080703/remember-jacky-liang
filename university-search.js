@@ -137,7 +137,7 @@ function updateDraft() {
   const vigils = visibleEvents.map(event => `• ${event.title}, ${event.city} · ${event.when} · ${event.address}. ${event.url}`);
   let eventRequest = 'If you hear about any upcoming local remembrance gatherings, please consider sharing those details with students.';
   if (vigils.length) {
-    eventRequest = `Please also consider sharing these National Jacky Liang Day gatherings listed by United Chinese Americans. The organizers’ pages have the latest details (${organizerUrl}).\n\n${vigils.join('\n')}`;
+    eventRequest = `Please also consider sharing these local gatherings in memory of Jacky Liang. The linked announcements have more details.\n\n${vigils.join('\n')}`;
   } else if (Date.now() < vigilWeekendEnd) {
     eventRequest = `Please also consider sharing any local National Jacky Liang Day vigils or remembrance gatherings listed by United Chinese Americans (${organizerUrl}).`;
   }
@@ -207,7 +207,7 @@ function selectSchool(school) {
   }
   if (!visibleEvents.length) {
     const item = document.createElement('li');
-    item.textContent = 'See the organizers’ directory for upcoming gatherings and location updates.';
+    item.textContent = 'See the directory below for upcoming gatherings and location updates.';
     eventList.append(item);
   }
 

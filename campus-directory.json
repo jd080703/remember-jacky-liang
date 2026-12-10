@@ -3703,6 +3703,9 @@
       "address": "Woodbridge Hall, New Haven, CT 06520",
       "website": "https://www.yale.edu/",
       "vigils": [
+        "yale-candlelight-vigil",
+        "new-haven-green-remembrance",
+        "hartford-community-march",
         "r-db3dc0c6",
         "r-bf4f4feb"
       ],
@@ -6113,6 +6116,30 @@
     }
   ],
   "vigils": {
+    "yale-candlelight-vigil": {
+      "title": "Yale candlelight vigil",
+      "city": "New Haven, CT",
+      "when": "Thu, Dec 10 · 8:30 PM EST",
+      "address": "Beinecke Plaza, outside Beinecke Library",
+      "url": "https://xhslink.com/o/1PFBKBxMnNj",
+      "expires": "2026-12-11T12:00:00+00:00"
+    },
+    "new-haven-green-remembrance": {
+      "title": "National Jacky Liang Day memorial",
+      "city": "New Haven, CT",
+      "when": "Sat, Dec 12 · 1:00–3:00 PM EST",
+      "address": "New Haven Green, near College Street and Chapel Street",
+      "url": "https://xhslink.com/o/1PFBKBxMnNj",
+      "expires": "2026-12-13T12:00:00+00:00"
+    },
+    "hartford-community-march": {
+      "title": "Connecticut community march",
+      "city": "Hartford, CT",
+      "when": "Sat, Dec 12 · 1:00 PM EST",
+      "address": "Connecticut State Capitol",
+      "url": "https://xhslink.com/o/1PFBKBxMnNj",
+      "expires": "2026-12-13T12:00:00+00:00"
+    },
     "cupertino": {
       "title": "Cupertino Library",
       "city": "Cupertino, CA",
