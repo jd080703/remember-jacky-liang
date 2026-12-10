@@ -1,5 +1,5 @@
 function unavailable() {
-  return Response.json({ error: 'Visitor count unavailable' }, {
+  return Response.json({ error: 'Email draft count unavailable' }, {
     status: 503,
     headers: { 'Cache-Control': 'no-store' },
   });
@@ -17,6 +17,7 @@ export default {
     const url = new URL('https://api.vercel.com/v1/query/web-analytics/visits/count');
     url.searchParams.set('projectId', process.env.VERCEL_PROJECT_ID || 'remember-jacky-liang');
     url.searchParams.set('slug', 'jessica-92bc');
+    url.searchParams.set('filter', "requestPath eq '/email-draft'");
 
     try {
       const response = await fetch(url, {
@@ -29,10 +30,10 @@ export default {
       }
 
       const payload = await response.json();
-      const visitors = payload.data?.visitors;
-      if (!Number.isSafeInteger(visitors) || visitors < 0) return unavailable();
+      const draftVisitors = payload.data?.visitors;
+      if (!Number.isSafeInteger(draftVisitors) || draftVisitors < 0) return unavailable();
 
-      return Response.json({ visitors }, {
+      return Response.json({ draftVisitors }, {
         headers: {
           'Cache-Control': 'public, max-age=0, must-revalidate',
           'Vercel-CDN-Cache-Control': 'max-age=300',
