@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 162,
+  "schoolCount": 165,
   "schools": [
     {
       "id": 186380,
@@ -9216,6 +9216,201 @@
           "url": "https://massart.edu/student-life/international-student-support/massart-international-education/"
         }
       }
+    },
+    {
+      "id": 128744,
+      "name": "University of Bridgeport",
+      "aliases": [
+        "University of Bridgeport",
+        "Bridgeport University",
+        "UB Bridgeport",
+        "UB"
+      ],
+      "city": "Bridgeport",
+      "state": "CT",
+      "address": "126 Park Avenue, Bridgeport, CT 06604",
+      "website": "https://www.bridgeport.edu/",
+      "vigils": [
+        "yale-candlelight-vigil",
+        "new-haven-green-remembrance"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.bridgeport.edu/about/leadership/office-of-president/",
+          "email": "president@bridgeport.edu",
+          "leader": {
+            "name": "Danielle Wilken",
+            "greeting": "President Wilken",
+            "source": "https://www.bridgeport.edu/about/leadership/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Interim Provost and Vice President of Academic Affairs",
+          "url": "https://www.bridgeport.edu/about/leadership/",
+          "leader": {
+            "name": "Kierstyn Hunter",
+            "greeting": "Provost Hunter",
+            "source": "https://www.bridgeport.edu/about/leadership/"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.bridgeport.edu/student-experience/contact/",
+          "email": "deanofstudents@bridgeport.edu",
+          "leader": {
+            "name": "Kelli Meyer",
+            "greeting": "Dean Meyer",
+            "source": "https://www.bridgeport.edu/student-experience/contact/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.bridgeport.edu/student-affairs/counseling-services/"
+        },
+        "community": {
+          "name": "Cultural student organizations through the Center for Student Involvement",
+          "url": "https://www.bridgeport.edu/admissions/life-on-campus/student-clubs-organizations"
+        },
+        "international": {
+          "name": "International Center for Students and Scholars",
+          "url": "https://ic.bridgeport.edu/meet-our-staff/"
+        },
+        "reporting": {
+          "name": "Office of Civil Rights Compliance",
+          "url": "https://www.bridgeport.edu/civil-rights-compliance/"
+        }
+      }
+    },
+    {
+      "id": 193478,
+      "name": "Nassau Community College",
+      "aliases": [
+        "Nassau Community College",
+        "NCC",
+        "SUNY Nassau",
+        "Nassau CC"
+      ],
+      "city": "Garden City",
+      "state": "NY",
+      "address": "One Education Drive, Garden City, NY 11530",
+      "website": "https://www.ncc.edu/",
+      "vigils": [
+        "r-db3dc0c6",
+        "r-bf4f4feb"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the Chief Administrative Officer",
+          "url": "https://ncc.edu/aboutncc/ourpeople/administration/administrationdirectory.shtml",
+          "leader": {
+            "name": "Maria Conzatti",
+            "greeting": "Dr. Conzatti",
+            "source": "https://ncc.edu/aboutncc/ourpeople/administration/administrationdirectory.shtml"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs",
+          "url": "https://ncc.edu/aboutncc/academic_affairs/",
+          "email": "Genette.Ortiz@ncc.edu",
+          "leader": {
+            "name": "Genette Alvarez-Ortiz",
+            "greeting": "Vice President Alvarez-Ortiz",
+            "source": "https://ncc.edu/aboutncc/ourpeople/administration/administrationdirectory.shtml"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.ncc.edu/campusservices/dean_of_students/",
+          "email": "DeanofStudents@ncc.edu",
+          "leader": {
+            "name": "David Oyero",
+            "greeting": "Dean Oyero",
+            "source": "https://www.ncc.edu/campusservices/dean_of_students/"
+          }
+        },
+        "counseling": {
+          "name": "Psychological Counseling Center",
+          "url": "https://ncc.edu/studentlife/orientation/student_support_services.shtml"
+        },
+        "community": {
+          "name": "South-Asian Students Association",
+          "url": "https://www.ncc.edu/studentlife/clubs_and_organizations.shtml"
+        },
+        "international": {
+          "name": "Office of International Student Services",
+          "url": "https://collegecatalog.ncc.edu/current/overview/student_services/international_st_services.html"
+        },
+        "reporting": {
+          "name": "Office of Civil Rights and Belonging discrimination complaint form",
+          "url": "https://www.ncc.edu/aboutncc/ourpeople/board_of_trustees/pdfs/Complaintdiscrimination.pdf#page=1"
+        }
+      }
+    },
+    {
+      "id": 10004063,
+      "name": "London School of Economics and Political Science",
+      "aliases": [
+        "LSE",
+        "London School of Economics",
+        "The London School of Economics and Political Science",
+        "London School of Economics & Political Science"
+      ],
+      "city": "London",
+      "state": "UK",
+      "address": "Houghton Street, London WC2A 2AE, United Kingdom",
+      "website": "https://www.lse.ac.uk/",
+      "vigils": [
+        "london-memorial-march"
+      ],
+      "offices": {
+        "president": {
+          "name": "Executive Office of the President and Vice Chancellor",
+          "url": "https://info.lse.ac.uk/staff/divisions/executive-office/contacts",
+          "email": "executiveoffice@lse.ac.uk",
+          "leader": {
+            "name": "Larry Kramer",
+            "greeting": "President Kramer",
+            "source": "https://info.lse.ac.uk/staff/divisions/executive-office/contacts"
+          }
+        },
+        "provost": {
+          "name": "Office of the Pro-Vice Chancellor for Education",
+          "url": "https://info.lse.ac.uk/staff/divisions/executive-office/contacts",
+          "email": "a.f.beneyto@lse.ac.uk",
+          "leader": {
+            "name": "Emma McCoy",
+            "greeting": "Pro-Vice Chancellor McCoy",
+            "source": "https://info.lse.ac.uk/staff/divisions/executive-office/contacts"
+          }
+        },
+        "student": {
+          "name": "Student Services Centre",
+          "url": "https://info.lse.ac.uk/current-students/student-services",
+          "leader": {
+            "name": "Victoria Frost",
+              "greeting": "Victoria Frost",
+            "source": "https://info.lse.ac.uk/staff/ESE/People-and-groups"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellbeing and Counselling Service",
+          "url": "https://info.lse.ac.uk/current-students/student-wellbeing/Student-Wellbeing-and-Counselling-Service/about-counselling"
+        },
+        "community": {
+          "name": "LSESU Chinese Students and Scholars Association",
+          "url": "https://www.lsesu.com/communities/societies/group/cssa/",
+          "email": "cssa@lsesu.org"
+        },
+        "international": {
+          "name": "Student Advice and Engagement Team (Visa Advice)",
+          "url": "https://info.lse.ac.uk/current-students/immigration-advice"
+        },
+        "reporting": {
+          "name": "LSE Report + Support",
+          "url": "https://reportandsupport.lse.ac.uk/"
+        }
+      }
     }
   ],
   "vigils": {
@@ -9562,6 +9757,14 @@
       "address": "44th Street and Fort Hamilton Parkway",
       "url": "https://www.aaartsalliance.org/events/artmaking-for-community-candlelight-vigil",
       "expires": "2026-12-13T12:00:00+00:00"
+    },
+    "london-memorial-march": {
+      "title": "Justice for Jacky London memorial march and vigil",
+      "city": "London, UK",
+      "when": "Sun, Dec 13 · 1:00–5:00 PM GMT",
+      "address": "Assemble near the U.S. Embassy, Nine Elms Lane; vigil at Richmond Terrace, Whitehall",
+      "url": "https://www.eventbrite.co.uk/e/justice-for-jacky-london-memorial-march-stop-asian-hate-tickets-2006254041846",
+      "expires": "2026-12-14T00:00:00Z"
     }
   }
 }
