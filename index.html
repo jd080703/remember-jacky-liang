@@ -44,15 +44,26 @@
     .nav a { font-size: .875rem; color: #d9e5de; text-decoration: none; }
     .nav a:hover, .site-name:hover { text-decoration: underline; }
     .hero { background: var(--forest); color: var(--white); }
-    .hero-layout { display: grid; grid-template-columns: 1.45fr 1fr; align-items: end; gap: clamp(2.5rem, 7vw, 6.5rem); padding-block: clamp(3.25rem, 7.5vw, 6.3rem); }
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      grid-template-areas: "identity portrait" "action portrait";
+      gap: 1.9rem clamp(2rem, 6vw, 5.25rem);
+      align-items: center;
+      padding-block: clamp(2.75rem, 5.2vw, 4.6rem);
+    }
+    .hero-identity { grid-area: identity; align-self: end; }
     .remember { font-size: .83rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.25rem; }
-    h1 { font-size: clamp(3.55rem, 7.4vw, 6.85rem); letter-spacing: -.057em; }
+    h1 { font-size: clamp(3.55rem, 7.15vw, 5.9rem); letter-spacing: -.057em; }
     .lifespan { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem; color: #e5ece2; font-size: 1.2rem; margin-top: 1.35rem; }
     .lifespan > span:first-child { font-family: "Songti SC", "Noto Serif CJK SC", SimSun, serif; font-size: 1.5rem; }
     .divider { width: 1.5rem; height: 1px; background: #aabdaf; }
-    .hero-action { padding-bottom: .2rem; }
-    .hero-action > p { font-size: clamp(1.09rem, 2vw, 1.35rem); line-height: 1.55; color: #e1ebe3; }
-    .hero-action h2 { font-size: clamp(1.85rem, 3.1vw, 2.6rem); margin-bottom: .65rem; }
+    .hero-portrait { grid-area: portrait; margin: 0; width: min(100%, 25.3125rem); }
+    .hero-portrait img { display: block; width: 100%; height: auto; background: #101a18; }
+    .hero-portrait figcaption { margin-top: .45rem; font-size: .875rem; color: #d9e5de; }
+    .hero-action { grid-area: action; align-self: start; max-width: 34rem; }
+    .hero-action > p { font-size: clamp(1.03rem, 1.65vw, 1.2rem); line-height: 1.55; color: #e1ebe3; }
+    .hero-action h2 { font-size: clamp(1.7rem, 2.7vw, 2.25rem); margin-bottom: .6rem; }
     .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.2rem; margin-top: 1.7rem; }
     .button { display: inline-flex; min-height: 2.75rem; padding: .52rem .95rem; justify-content: center; align-items: center; border: 1px solid transparent; border-radius: .28rem; font-size: .94rem; font-weight: 650; text-decoration: none; cursor: pointer; }
     .button-bright { background: var(--gold); color: #292b1e; }
@@ -104,9 +115,11 @@
     .footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
 
     @media (max-width: 780px) {
-      .hero-layout { grid-template-columns: 1fr; gap: 2rem; }
-      .hero-action { max-width: 35rem; }
       .section { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 670px) {
+      .hero-layout { grid-template-columns: 1fr; grid-template-areas: "identity" "portrait" "action"; gap: 1.7rem; }
+      .hero-portrait { width: min(100%, 19rem); }
     }
     @media (max-width: 480px) {
       .wrap { width: calc(100% - 2rem); }
@@ -129,20 +142,24 @@
         <a class="site-name" href="#top">Remember Jacky Liang</a>
         <nav class="nav" aria-label="On this page">
           <a href="#story">His story</a>
-          <a href="#outreach">Write to your school</a>
+          <a href="#outreach">Write to your university</a>
           <a href="#help">Ways to help</a>
         </nav>
       </div>
     </div>
     <div class="wrap hero-layout">
-      <div>
+      <div class="hero-identity">
         <p class="remember">In loving memory</p>
         <h1>Jacky Jie<br>Cai Liang</h1>
         <p class="lifespan"><span lang="zh-Hans">梁杰财</span><span class="divider" aria-hidden="true"></span><span>1984–2026</span></p>
       </div>
+      <figure class="hero-portrait">
+        <img src="https://jackyliang42.org/images/jacky-liang.jpg?v=2" width="405" height="405" alt="Black-and-white portrait of Jacky Jie Cai Liang" fetchpriority="high">
+        <figcaption>Portrait via <a href="https://jackyliang42.org/">Run for Jacky Liang</a></figcaption>
+      </figure>
       <div class="hero-action">
         <h2>Ask your university</h2>
-        <p>Jacky was a chef and father killed after an attack on his way home from work. Ask your university to acknowledge his death and share support for students who are grieving.</p>
+        <p>Jacky was a chef and father who died after an attack on his way home from work. Students, faculty, staff, and alumni can ask their university to acknowledge his death and share support for students who are grieving.</p>
         <div class="actions">
           <a class="button button-bright" href="#agent-prompt">Get the agent prompt</a>
           <a class="secondary-link" href="#email-template">Use the email template</a>
@@ -161,7 +178,6 @@
           <li><time datetime="2026-12-04">December 4, 2026</time><br>He died nine days after the attack. He leaves behind his wife, son, and mother.</li>
         </ol>
         <p>As reported on December 9, a 17-year-old faced a murder charge in adult court, and a younger teen faced charges in family court in connection with the killing. A third teen faced assault charges related to the initial confrontation. The defendants are presumed innocent. Prosecutors said the investigation was ongoing, and no hate-crime charge had been filed at the time.</p>
-        <p>Students can ask their universities for acknowledgment, counseling, and a place to gather while the investigation continues.</p>
         <nav class="source-list" aria-label="Sources and reporting">
           <a href="https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/">Brooklyn District Attorney</a>
           <a href="https://apnews.com/article/0a49da4e4cb8e9fbaf00aa63b7b6cd45">Associated Press family interview</a>
@@ -173,7 +189,7 @@
     <section class="section" id="outreach" aria-labelledby="outreach-title">
       <h2 id="outreach-title">Write to your university</h2>
       <div class="section-body">
-        <p class="lead">Ask campus leaders to acknowledge Mr. Liang’s death and tell students where they can find support.</p>
+        <p class="lead">Introduce yourself as a student, faculty member, staff member, or alum, and ask campus leaders to tell students where they can find support.</p>
         <ol class="steps">
           <li><h3>Choose a draft</h3><p>Use the agent prompt or fill in the email template yourself.</p></li>
           <li><h3>Make it local</h3><p>Check the recipients and name the resources your university offers.</p></li>
@@ -189,7 +205,7 @@
             <summary>Read the prompt</summary>
             <pre class="draft-text" id="prompt-text">Help me draft an email asking my university to acknowledge the death of Jacky Jie Cai Liang and share support resources with students. Show me the recipients, subject, and full draft so I can review them before sending.
 
-Use my name, university, program, year, and campus email if I have provided them or you already have access to them. Ask me for missing information or mark it with brackets.
+Use my name, university, and affiliation (student, faculty member, staff member, or alum). Include my program and year, department and title, or degree and graduation year as appropriate, using details I have shared. Ask me for missing information or mark it with brackets. Sign with the email address I choose.
 
 Use official university pages to verify the recipients and their contact information. Address the president or chancellor, the provost, and the dean of students or student affairs lead. Copy the Asian American or AAPI student center if the school has one. If an office uses a contact form, give me the official link. Verify the names of campus resources using official university pages, too.
 
@@ -223,7 +239,7 @@ Subject: Request for a university acknowledgment of Jacky Jie Cai Liang and supp
 
 Dear [names and titles],
 
-I’m a student at [University], and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
+As [a student / a faculty member / a staff member / an alum] of [University], I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
 
 This news has been painful for many students, including Asian and Asian American students, international students, and those of us who work late or rely on public transit. It can also bring up fear for anyone who has faced harassment or violence. A campus message would help students feel seen and make it easier to reach someone if they need support. As of December 9, no hate-crime charge had been reported and the investigation was ongoing. My request is for support for students while investigators do their work.
 
@@ -241,8 +257,8 @@ Everyone in our community deserves to feel safe on their way home, at work, and 
 
 Sincerely,
 [Name]
-[Program and year]
-[University email]</pre>
+[University affiliation and relevant details, such as program, department, or graduation year]
+[Email address]</pre>
           </details>
         </article>
         <p class="status" id="copy-status" role="status" aria-live="polite"></p>
