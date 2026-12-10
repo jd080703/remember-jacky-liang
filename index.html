@@ -384,10 +384,24 @@ Sincerely,
       <button class="button share-copy-link" type="button" data-copy="share-url" data-copy-success="Website link copied." hidden>Copy link</button>
     </div>
 
-    <section class="share-caption" id="share-message" aria-labelledby="share-message-title" hidden>
+    <section class="share-caption" id="chinese-share" lang="zh-Hans" aria-labelledby="chinese-share-title" hidden>
       <div class="share-caption-header">
-        <h3 id="share-message-title">Message to share</h3>
-        <button class="button button-dark" type="button" data-copy="english-message" data-copy-success="Message copied." hidden>Copy message</button>
+        <h3 id="chinese-share-title">中文文案</h3>
+        <button class="button button-dark" type="button" data-copy="chinese-message" data-copy-success="已复制中文文案。" data-copied-label="已复制" hidden>复制中文</button>
+      </div>
+      <pre id="chinese-message" tabindex="0" aria-label="中文分享文案">到目前为止，我还没看到有大学就梁杰财（Jacky Liang）遇害一事发布官方公告，或向全体学生发送相关邮件。如果你想做点什么，可以从这里开始。
+
+👉 https://remember-jacky-liang.vercel.app/
+
+学生、教职员工和校友都可以一键复制给 AI 助手的提示词或邮件模板，写信礼貌地请自己的学校正式表达哀思，为受影响的学生提供支持。恳请转发。
+
+这封信的诉求很简单，请校方表达哀悼、提供支持资源。事件的定性交由有关部门。如果你一直担心这样做会太政治化，希望这次能让你更愿意迈出一小步。</pre>
+    </section>
+
+    <section class="share-caption" id="english-share" aria-labelledby="english-share-title" hidden>
+      <div class="share-caption-header">
+        <h3 id="english-share-title">English message</h3>
+        <button class="button button-dark" type="button" data-copy="english-message" data-copy-success="English message copied." hidden>Copy English</button>
       </div>
       <pre id="english-message" tabindex="0" aria-label="English sharing message">So far, I haven’t seen a university issue an official statement about Jacky Liang’s death or email all its students about it. Here’s one way to help.
 
@@ -409,12 +423,14 @@ The request focuses on acknowledgment and practical support, leaving questions a
       const content = document.getElementById(button.dataset.copy);
       const status = button.closest('dialog') ? shareStatus : copyStatus;
       const label = button.textContent;
+      const language = content.closest('[lang]')?.lang || 'en';
       button.hidden = false;
       button.addEventListener('click', async () => {
         clearTimeout(feedback.get(button));
+        status.lang = language;
         try {
           await navigator.clipboard.writeText(content.textContent.trim());
-          button.textContent = 'Copied';
+          button.textContent = button.dataset.copiedLabel || 'Copied';
           status.textContent = button.dataset.copySuccess;
           feedback.set(button, setTimeout(() => { button.textContent = label; }, 2500));
         } catch {
@@ -427,7 +443,9 @@ The request focuses on acknowledgment and practical support, leaving questions a
             selection.removeAllRanges();
             selection.addRange(range);
           }
-          status.textContent = 'Use your device’s copy command to copy the selected text.';
+          status.textContent = language === 'zh-Hans'
+            ? '请使用设备的复制功能复制所选文字。'
+            : 'Use your device’s copy command to copy the selected text.';
         }
       });
     }
@@ -449,15 +467,16 @@ The request focuses on acknowledgment and practical support, leaving questions a
       },
       xiaohongshu: {
         title: 'Share to Xiaohongshu',
-        description: 'Download the poster and copy the caption for your photo post.',
+        description: 'Download the poster and copy the Chinese caption for your photo post.',
         poster: { source: 'jacky-liang-xiaohongshu.png', height: 1440 },
         filename: 'jacky-liang-xiaohongshu.png',
-        showMessage: true,
+        showChinese: true,
       },
       text: {
         title: 'Share by text',
-        description: 'Copy a message and paste it into a text or group chat.',
-        showMessage: true,
+        description: 'Copy the Chinese or English message and paste it into a text or group chat.',
+        showChinese: true,
+        showEnglish: true,
       },
     };
 
@@ -469,7 +488,8 @@ The request focuses on acknowledgment and practical support, leaving questions a
     const shareDownload = document.getElementById('share-download');
     const shareFormat = document.getElementById('share-poster-format');
     const shareLinkBlock = document.getElementById('share-link-block');
-    const shareMessage = document.getElementById('share-message');
+    const chineseShare = document.getElementById('chinese-share');
+    const englishShare = document.getElementById('english-share');
 
     for (const trigger of document.querySelectorAll('[data-share]')) {
       const option = shareOptions[trigger.dataset.share];
@@ -478,7 +498,8 @@ The request focuses on acknowledgment and practical support, leaving questions a
         shareDescription.textContent = option.description;
         sharePoster.hidden = !option.poster;
         shareLinkBlock.hidden = !option.showLink;
-        shareMessage.hidden = !option.showMessage;
+        chineseShare.hidden = !option.showChinese;
+        englishShare.hidden = !option.showEnglish;
         shareStatus.textContent = '';
 
         if (option.poster) {
