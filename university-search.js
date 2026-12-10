@@ -8,7 +8,6 @@ const resultStatus = document.getElementById('school-search-status');
 const draftSection = document.getElementById('school-draft');
 const draftHeading = document.getElementById('school-draft-title');
 const campusAddress = document.getElementById('school-campus');
-const rankingNote = document.getElementById('school-ranks');
 const contactsList = document.getElementById('school-contacts');
 const resourceList = document.getElementById('school-resources');
 const eventList = document.getElementById('school-events');
@@ -24,6 +23,7 @@ const organizerUrl = 'https://www.ucausa.org/national-rally';
 const vigilWeekendEnd = Date.parse('2026-12-14T12:00:00Z');
 const subject = 'Request for a university acknowledgment of Jacky Jie Cai Liang and support for students';
 const contactRoles = ['president', 'provost', 'student'];
+const nameConnectors = new Set(['of', 'the', 'at', 'and']);
 const resourceRequests = {
   counseling: ['Counseling and crisis support', 'including culturally responsive counseling or support groups'],
   community: ['Asian American or AAPI student support', 'as a place for students to connect with peers and staff'],
@@ -41,13 +41,15 @@ let lookupUnavailable = false;
 
 function normalizeSearch(value) {
   return value.toLowerCase().normalize('NFKD').replace(/\p{Diacritic}/gu, '')
-    .replace(/[^a-z0-9]+/g, ' ').trim();
+    .replace(/['’ʻ]/g, '').replace(/&/g, ' and ')
+    .replace(/[^a-z0-9]+/g, ' ').trim().replace(/^the /, '')
+    .replace(/\b(?:[a-z] )+[a-z]\b/g, letters => letters.replace(/ /g, ''));
 }
 
-function matchScore(school, query) {
-  if (school.searchTerms.some(term => term === query)) return 3;
-  if (school.searchTerms.some(term => term.startsWith(query))) return 2;
-  if (query.split(' ').every(word => school.searchText.includes(word))) return 1;
+function matchScore(school, query, words) {
+  if (school.searchNames.includes(query)) return 3;
+  if (school.searchNames.some(name => name.startsWith(query))) return 2;
+  if (words.length && words.every(word => school.searchWords.some(candidate => candidate.startsWith(word)))) return 1;
   return 0;
 }
 
@@ -77,7 +79,8 @@ function showMatches(all = false) {
     return;
   }
 
-  const matches = all ? directory : directory.map(school => ({ school, score: matchScore(school, query) }))
+  const words = query.split(' ').filter(word => !nameConnectors.has(word));
+  const matches = all ? directory : directory.map(school => ({ school, score: matchScore(school, query, words) }))
     .filter(match => match.score > 0).sort((a, b) => b.score - a.score).map(match => match.school);
   if (!matches.length) {
     resultStatus.textContent = 'No matches. Try another name or use the agent prompt below.';
@@ -175,8 +178,6 @@ function selectSchool(school) {
   closeResults();
   draftHeading.textContent = school.name;
   campusAddress.textContent = school.address;
-  rankingNote.textContent = [school.rank && `Asian enrollment #${school.rank}`, school.usNewsRank && `2027 U.S. News #${school.usNewsRank}`]
-    .filter(Boolean).join(' · ');
   draftStatus.textContent = '';
   contactsList.replaceChildren();
   resourceList.replaceChildren();
@@ -250,9 +251,9 @@ fetch('campus-directory.json')
   .then(data => {
     eventsById = data.vigils;
     directory = data.schools.map(school => {
-      const searchTerms = [school.name, ...school.aliases].map(normalizeSearch);
-      const searchText = [...searchTerms, normalizeSearch(`${school.city} ${school.state}`)].join(' ');
-      return { ...school, searchTerms, searchText };
+      const searchNames = [...new Set([school.name, ...school.aliases].map(normalizeSearch).filter(Boolean))];
+      const searchWords = [...new Set([...searchNames, normalizeSearch(`${school.city} ${school.state}`)].join(' ').split(' '))];
+      return { ...school, searchNames, searchWords };
     }).sort((a, b) => a.name.localeCompare(b.name));
     browse.textContent = `Browse ${directory.length} campuses`;
     if (!resultPanel.hidden) showMatches(showingAll);

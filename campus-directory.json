@@ -7,15 +7,16 @@
       "name": "Rutgers University–New Brunswick",
       "aliases": [
         "Rutgers University-New Brunswick",
-        "Rutgers, The State University of New Jersey; Rutgers, The State University; Rutgers University; Rutgers U; Rutgers; Rutgers–New Brunswick; Rutgers, New Brunswick; Rutgers New Brunswick"
+        "Rutgers, The State University of New Jersey; Rutgers, The State University; Rutgers University; Rutgers U; Rutgers; Rutgers–New Brunswick; Rutgers, New Brunswick; Rutgers New Brunswick",
+        "Rutgers",
+        "Rutgers New Brunswick",
+        "Rutgers NB",
+        "RU–New Brunswick"
       ],
       "city": "New Brunswick",
       "state": "NJ",
       "address": "83 Somerset St, New Brunswick, NJ 08901-1281",
       "website": "https://newbrunswick.rutgers.edu/",
-      "asianEnrollment": 15175,
-      "rank": 1,
-      "usNewsRank": 44,
       "vigils": [
         "r-a958df02",
         "princeton-nj"
@@ -69,9 +70,6 @@
       "state": "GA",
       "address": "225 North Ave, Atlanta, GA 30332-0530",
       "website": "https://www.gatech.edu/",
-      "asianEnrollment": 14623,
-      "rank": 2,
-      "usNewsRank": 29,
       "vigils": [
         "atlanta"
       ],
@@ -118,9 +116,6 @@
       "state": "CA",
       "address": "200 California Hall, Berkeley, CA 94720",
       "website": "https://www.berkeley.edu/",
-      "asianEnrollment": 14333,
-      "rank": 3,
-      "usNewsRank": 20,
       "vigils": [
         "oakland",
         "san-francisco"
@@ -172,9 +167,6 @@
       "state": "CA",
       "address": "9500 Gilman Dr, La Jolla, CA 92093",
       "website": "https://www.ucsd.edu/",
-      "asianEnrollment": 13694,
-      "rank": 4,
-      "usNewsRank": 29,
       "vigils": [],
       "offices": {
         "president": {
@@ -212,9 +204,6 @@
       "state": "CA",
       "address": "501 Aldrich Hall, Irvine, CA 92697",
       "website": "https://www.uci.edu/",
-      "asianEnrollment": 12843,
-      "rank": 5,
-      "usNewsRank": 34,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -255,8 +244,6 @@
       "state": "CA",
       "address": "One Washington Square, San Jose, CA 95192-0186",
       "website": "https://www.sjsu.edu/",
-      "asianEnrollment": 12740,
-      "rank": 6,
       "vigils": [
         "san-jose",
         "cupertino"
@@ -301,9 +288,6 @@
       "state": "CA",
       "address": "405 Hilgard Ave, Los Angeles, CA 90095-1405",
       "website": "https://www.ucla.edu/",
-      "asianEnrollment": 12574,
-      "rank": 7,
-      "usNewsRank": 20,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -347,9 +331,6 @@
       "state": "TX",
       "address": "110 Inner Campus Drive, Austin, TX 78705",
       "website": "https://www.utexas.edu/",
-      "asianEnrollment": 12076,
-      "rank": 8,
-      "usNewsRank": 34,
       "vigils": [],
       "offices": {
         "president": {
@@ -384,6 +365,7 @@
         "University of Washington-Seattle Campus",
         "UW-Seattle, UDub, UW, Washington",
         "University of Washington",
+        "UW",
         "UW Seattle",
         "U Dub",
         "U-Dub"
@@ -392,9 +374,6 @@
       "state": "WA",
       "address": "1400 NE Campus Parkway, Seattle, WA 98195-4550",
       "website": "https://www.washington.edu/",
-      "asianEnrollment": 11505,
-      "rank": 9,
-      "usNewsRank": 49,
       "vigils": [
         "r-9db0ccf4"
       ],
@@ -439,9 +418,6 @@
       "state": "CA",
       "address": "One Shields Avenue, Davis, CA 95616-8678",
       "website": "https://ucdavis.edu/",
-      "asianEnrollment": 11443,
-      "rank": 10,
-      "usNewsRank": 34,
       "vigils": [
         "sub-5a898150",
         "dublin"
@@ -506,9 +482,6 @@
       "state": "IL",
       "address": "601 E John Street, Champaign, IL 61820-5711",
       "website": "https://www.illinois.edu/",
-      "asianEnrollment": 11345,
-      "rank": 11,
-      "usNewsRank": 34,
       "vigils": [],
       "offices": {
         "president": {
@@ -557,8 +530,6 @@
       "state": "TX",
       "address": "800 West Campbell  Road, Richardson, TX 75080-3021",
       "website": "https://www.utdallas.edu/",
-      "asianEnrollment": 10404,
-      "rank": 12,
       "vigils": [
         "dallas"
       ],
@@ -603,8 +574,6 @@
       "state": "TX",
       "address": "4302 University Drive, Room 212, Houston, TX 77204-2018",
       "website": "https://www.uh.edu/",
-      "asianEnrollment": 10190,
-      "rank": 13,
       "vigils": [
         "houston"
       ],
@@ -639,9 +608,6 @@
       "state": "NY",
       "address": "70 Washington Sq South, New York, NY 10012-1091",
       "website": "https://www.nyu.edu/",
-      "asianEnrollment": 9934,
-      "rank": 14,
-      "usNewsRank": 31,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -678,9 +644,6 @@
       "state": "TX",
       "address": "1246 TAMU, College Station, TX 77843-1246",
       "website": "https://www.tamu.edu/",
-      "asianEnrollment": 9702,
-      "rank": 15,
-      "usNewsRank": 59,
       "vigils": [],
       "offices": {
         "president": {
@@ -714,9 +677,6 @@
       "state": "CA",
       "address": "University Park, Los Angeles, CA 90089",
       "website": "https://www.usc.edu/",
-      "asianEnrollment": 9200,
-      "rank": 16,
-      "usNewsRank": 27,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -763,8 +723,6 @@
       "state": "CA",
       "address": "800 N. State College Blvd., Fullerton, CA 92832-3599",
       "website": "https://www.fullerton.edu/",
-      "asianEnrollment": 8868,
-      "rank": 17,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -810,9 +768,6 @@
       "state": "CA",
       "address": "900 University Ave, Riverside, CA 92521",
       "website": "https://www.ucr.edu/",
-      "asianEnrollment": 8682,
-      "rank": 18,
-      "usNewsRank": 80,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -864,9 +819,6 @@
       "state": "MI",
       "address": "1109 Geddes Avenue, Ann Arbor, MI 48109",
       "website": "https://umich.edu/",
-      "asianEnrollment": 8417,
-      "rank": 19,
-      "usNewsRank": 25,
       "vigils": [
         "r-e41dcb58"
       ],
@@ -906,9 +858,6 @@
       "state": "MD",
       "address": " , College Park, MD 20742",
       "website": "https://www.umd.edu/",
-      "asianEnrollment": 8384,
-      "rank": 20,
-      "usNewsRank": 49,
       "vigils": [
         "washington-dc"
       ],
@@ -951,8 +900,6 @@
       "state": "CA",
       "address": "1250 Bellflower Blvd, Long Beach, CA 90840-0115",
       "website": "https://www.csulb.edu/",
-      "asianEnrollment": 8012,
-      "rank": 21,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -994,8 +941,6 @@
       "state": "VA",
       "address": "4400 University Dr, Fairfax, VA 22030-4444",
       "website": "https://www.gmu.edu/",
-      "asianEnrollment": 7817,
-      "rank": 22,
       "vigils": [
         "washington-dc"
       ],
@@ -1038,9 +983,6 @@
       "state": "IN",
       "address": "Hovde Hall of Administration, West Lafayette, IN 47907-2040",
       "website": "https://www.purdue.edu/",
-      "asianEnrollment": 7789,
-      "rank": 23,
-      "usNewsRank": 55,
       "vigils": [],
       "offices": {
         "president": {
@@ -1080,9 +1022,6 @@
       "state": "NY",
       "address": "310 Administration Building, Stony Brook, NY 11794-0701",
       "website": "https://www.stonybrook.edu/",
-      "asianEnrollment": 7538,
-      "rank": 24,
-      "usNewsRank": 59,
       "vigils": [
         "r-db3dc0c6",
         "r-bf4f4feb"
@@ -1124,8 +1063,6 @@
       "state": "AZ",
       "address": "University Drive and Mill Avenue, Tempe, AZ 85287",
       "website": "https://www.asu.edu/",
-      "asianEnrollment": 6844,
-      "rank": 25,
       "vigils": [],
       "offices": {
         "president": {
@@ -1164,8 +1101,6 @@
       "state": "NY",
       "address": "One Bernard Baruch Way (55 Lexington Ave at 24th St), New York, NY 10010",
       "website": "https://www.baruch.cuny.edu/",
-      "asianEnrollment": 6727,
-      "rank": 26,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -1202,15 +1137,13 @@
       "aliases": [
         "University of Minnesota-Twin Cities",
         "University of Minnesota",
-        "UMN"
+        "UMN",
+        "U of M Twin Cities"
       ],
       "city": "Minneapolis",
       "state": "MN",
       "address": "100 Church Street SE, Minneapolis, MN 55455-0213",
       "website": "https://twin-cities.umn.edu/",
-      "asianEnrollment": 6506,
-      "rank": 27,
-      "usNewsRank": 59,
       "vigils": [],
       "offices": {
         "president": {
@@ -1252,8 +1185,6 @@
       "state": "CA",
       "address": "6000 J St, Sacramento, CA 95819-2694",
       "website": "https://www.csus.edu/",
-      "asianEnrollment": 6501,
-      "rank": 28,
       "vigils": [
         "sub-5a898150",
         "dublin"
@@ -1300,9 +1231,6 @@
       "state": "IL",
       "address": "601 S Morgan, Chicago, IL 60607",
       "website": "https://www.uic.edu/",
-      "asianEnrollment": 6235,
-      "rank": 29,
-      "usNewsRank": 95,
       "vigils": [
         "chicago"
       ],
@@ -1340,9 +1268,6 @@
       "state": "OH",
       "address": "15 E. 15th Avenue, Columbus, OH 43201",
       "website": "https://www.osu.edu/",
-      "asianEnrollment": 6214,
-      "rank": 30,
-      "usNewsRank": 44,
       "vigils": [],
       "offices": {
         "president": {
@@ -1378,14 +1303,14 @@
       "name": "University of Hawaiʻi at Mānoa",
       "aliases": [
         "University of Hawaii at Manoa",
-        "UH Manoa / UHM"
+        "UH Manoa / UHM",
+        "UH Mānoa",
+        "UHM"
       ],
       "city": "Honolulu",
       "state": "HI",
       "address": "2500 Campus Road, Honolulu, HI 96822-2217",
       "website": "https://manoa.hawaii.edu/",
-      "asianEnrollment": 6114,
-      "rank": 31,
       "vigils": [],
       "offices": {
         "president": {
@@ -1422,9 +1347,6 @@
       "state": "MA",
       "address": "One Silber Way, Boston, MA 02215",
       "website": "https://www.bu.edu/",
-      "asianEnrollment": 6013,
-      "rank": 32,
-      "usNewsRank": 34,
       "vigils": [
         "boston"
       ],
@@ -1463,8 +1385,6 @@
       "state": "NY",
       "address": "695 Park Ave, New York, NY 10065",
       "website": "https://www.hunter.cuny.edu/",
-      "asianEnrollment": 5953,
-      "rank": 33,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -1495,8 +1415,6 @@
       "state": "CA",
       "address": "3801 W Temple Avenue, Pomona, CA 91768",
       "website": "https://www.cpp.edu/",
-      "asianEnrollment": 5911,
-      "rank": 34,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -1538,9 +1456,6 @@
       "state": "PA",
       "address": "34th & Spruce Street, Philadelphia, PA 19104-6303",
       "website": "https://www.upenn.edu/",
-      "asianEnrollment": 5811,
-      "rank": 35,
-      "usNewsRank": 7,
       "vigils": [
         "princeton-nj",
         "r-a958df02"
@@ -1580,9 +1495,6 @@
       "state": "FL",
       "address": "Tigert Hall, Gainesville, FL 32611",
       "website": "https://www.ufl.edu/",
-      "asianEnrollment": 5784,
-      "rank": 36,
-      "usNewsRank": 34,
       "vigils": [],
       "offices": {
         "provost": {
@@ -1616,8 +1528,6 @@
       "state": "TX",
       "address": "701 S. Nedderman Dr., Arlington, TX 76013",
       "website": "https://www.uta.edu/",
-      "asianEnrollment": 5510,
-      "rank": 37,
       "vigils": [
         "dallas"
       ],
@@ -1657,9 +1567,6 @@
       "state": "NY",
       "address": "300 Day Hall, Ithaca, NY 14853",
       "website": "https://www.cornell.edu/",
-      "asianEnrollment": 5451,
-      "rank": 38,
-      "usNewsRank": 14,
       "vigils": [],
       "offices": {
         "president": {
@@ -1706,8 +1613,6 @@
       "state": "FL",
       "address": "4000 Central Florida Blvd, Orlando, FL 32816",
       "website": "https://www.ucf.edu/",
-      "asianEnrollment": 5334,
-      "rank": 39,
       "vigils": [
         "orlando"
       ],
@@ -1743,8 +1648,6 @@
       "state": "CA",
       "address": "5500 Campanile Dr, San Diego, CA 92182-0001",
       "website": "https://www.sdsu.edu/",
-      "asianEnrollment": 5308,
-      "rank": 40,
       "vigils": [],
       "offices": {
         "president": {
@@ -1784,8 +1687,6 @@
       "state": "NV",
       "address": "4505 S Maryland Pky, Las Vegas, NV 89154",
       "website": "https://www.unlv.edu/",
-      "asianEnrollment": 5167,
-      "rank": 41,
       "vigils": [],
       "offices": {
         "president": {
@@ -1824,8 +1725,6 @@
       "state": "CA",
       "address": "1600 Holloway Ave, San Francisco, CA 94132",
       "website": "https://www.sfsu.edu/",
-      "asianEnrollment": 5075,
-      "rank": 42,
       "vigils": [
         "sub-9ed3db34",
         "san-francisco"
@@ -1870,9 +1769,6 @@
       "state": "MA",
       "address": "360 Huntington Ave, Boston, MA 02115-5005",
       "website": "https://www.northeastern.edu/",
-      "asianEnrollment": 5023,
-      "rank": 43,
-      "usNewsRank": 42,
       "vigils": [
         "boston"
       ],
@@ -1912,14 +1808,13 @@
       "id": 139940,
       "name": "Georgia State University",
       "aliases": [
-        "Georgia State University"
+        "Georgia State University",
+        "GSU"
       ],
       "city": "Atlanta",
       "state": "GA",
       "address": "33 Gilmer St, Atlanta, GA 30303-3083",
       "website": "https://www.gsu.edu/",
-      "asianEnrollment": 5015,
-      "rank": 44,
       "vigils": [
         "atlanta"
       ],
@@ -1958,9 +1853,6 @@
       "state": "MD",
       "address": "3400 N Charles St, Baltimore, MD 21218-2688",
       "website": "https://www.jhu.edu/",
-      "asianEnrollment": 5010,
-      "rank": 45,
-      "usNewsRank": 9,
       "vigils": [
         "washington-dc"
       ],
@@ -2000,9 +1892,6 @@
       "state": "WI",
       "address": "500 Lincoln Dr, Madison, WI 53706-1380",
       "website": "https://www.wisc.edu/",
-      "asianEnrollment": 4955,
-      "rank": 46,
-      "usNewsRank": 34,
       "vigils": [],
       "offices": {
         "president": {
@@ -2038,15 +1927,13 @@
       "id": 139959,
       "name": "University of Georgia",
       "aliases": [
-        "University of Georgia"
+        "University of Georgia",
+        "UGA"
       ],
       "city": "Athens",
       "state": "GA",
       "address": "Administration Building, Athens, GA 30602",
       "website": "https://www.uga.edu/",
-      "asianEnrollment": 4881,
-      "rank": 47,
-      "usNewsRank": 52,
       "vigils": [
         "atlanta"
       ],
@@ -2084,8 +1971,6 @@
       "state": "NY",
       "address": "65-30 Kissena Blvd, Queens, NY 11367",
       "website": "https://www.qc.cuny.edu/",
-      "asianEnrollment": 4836,
-      "rank": 48,
       "vigils": [
         "r-bf4f4feb",
         "r-db3dc0c6"
@@ -2132,9 +2017,6 @@
       "state": "VA",
       "address": "210 Burruss Hall, 800 Drillfield Dr., Blacksburg, VA 24061-0131",
       "website": "https://www.vt.edu/",
-      "asianEnrollment": 4768,
-      "rank": 49,
-      "usNewsRank": 52,
       "vigils": [],
       "offices": {
         "president": {
@@ -2177,9 +2059,6 @@
       "state": "IN",
       "address": "107 South Indiana Ave., Bloomington, IN 47405-7000",
       "website": "https://bloomington.iu.edu/",
-      "asianEnrollment": 4721,
-      "rank": 50,
-      "usNewsRank": 73,
       "vigils": [],
       "offices": {
         "president": {
@@ -2219,9 +2098,6 @@
       "state": "NY",
       "address": "12 Capen Hall, Buffalo, NY 14260-1660",
       "website": "https://www.buffalo.edu/",
-      "asianEnrollment": 4699,
-      "rank": 51,
-      "usNewsRank": 85,
       "vigils": [
         "r-fcede1f9"
       ],
@@ -2264,9 +2140,6 @@
       "state": "MA",
       "address": "Massachusetts Hall, Cambridge, MA 02138",
       "website": "https://www.harvard.edu/",
-      "asianEnrollment": 4682,
-      "rank": 52,
-      "usNewsRank": 3,
       "vigils": [
         "boston"
       ],
@@ -2301,9 +2174,6 @@
       "state": "NY",
       "address": "West 116 St and Broadway, New York, NY 10027",
       "website": "https://www.columbia.edu/",
-      "asianEnrollment": 4664,
-      "rank": 53,
-      "usNewsRank": 12,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -2353,8 +2223,6 @@
       "state": "CA",
       "address": "1156 High St, Santa Cruz, CA 95064-1011",
       "website": "https://www.ucsc.edu/",
-      "asianEnrollment": 4607,
-      "rank": 54,
       "vigils": [
         "cupertino",
         "san-jose"
@@ -2400,9 +2268,6 @@
       "state": "CA",
       "address": "5221 Cheadle Hall, Santa Barbara, CA 93106",
       "website": "https://www.ucsb.edu/",
-      "asianEnrollment": 4514,
-      "rank": 55,
-      "usNewsRank": 44,
       "vigils": [],
       "offices": {
         "president": {
@@ -2450,9 +2315,6 @@
       "state": "NC",
       "address": "103 South Bldg Cb 9100, Chapel Hill, NC 27599",
       "website": "https://www.unc.edu/",
-      "asianEnrollment": 4477,
-      "rank": 56,
-      "usNewsRank": 27,
       "vigils": [
         "r-9117f774"
       ],
@@ -2479,8 +2341,6 @@
       "state": "PA",
       "address": "1801 North Broad Street, Philadelphia, PA 19122-6096",
       "website": "https://www.temple.edu/",
-      "asianEnrollment": 4356,
-      "rank": 57,
       "vigils": [
         "princeton-nj",
         "r-a958df02"
@@ -2514,15 +2374,14 @@
       "name": "University of Pittsburgh",
       "aliases": [
         "University of Pittsburgh-Pittsburgh Campus",
-        "University of Pittsburgh"
+        "University of Pittsburgh",
+        "Pitt",
+        "UPitt"
       ],
       "city": "Pittsburgh",
       "state": "PA",
       "address": "4200 Fifth Avenue, Pittsburgh, PA 15260",
       "website": "https://www.pitt.edu/",
-      "asianEnrollment": 4296,
-      "rank": 58,
-      "usNewsRank": 59,
       "vigils": [],
       "offices": {
         "president": {
@@ -2562,9 +2421,6 @@
       "state": "VA",
       "address": "1827 University Avenue, Charlottesville, VA 22903-2628",
       "website": "https://www.virginia.edu/",
-      "asianEnrollment": 4283,
-      "rank": 59,
-      "usNewsRank": 26,
       "vigils": [],
       "offices": {
         "president": {
@@ -2606,9 +2462,6 @@
       "state": "PA",
       "address": "3141 Chestnut St, Philadelphia, PA 19104",
       "website": "https://drexel.edu/",
-      "asianEnrollment": 4268,
-      "rank": 60,
-      "usNewsRank": 80,
       "vigils": [
         "princeton-nj",
         "r-a958df02"
@@ -2653,9 +2506,6 @@
       "state": "CA",
       "address": " , Stanford, CA 94305",
       "website": "https://www.stanford.edu/",
-      "asianEnrollment": 4160,
-      "rank": 61,
-      "usNewsRank": 5,
       "vigils": [
         "cupertino",
         "fremont"
@@ -2710,9 +2560,6 @@
       "state": "MI",
       "address": " , East Lansing, MI 48824-1046",
       "website": "https://www.msu.edu/",
-      "asianEnrollment": 4087,
-      "rank": 62,
-      "usNewsRank": 69,
       "vigils": [
         "grand-rapids"
       ],
@@ -2757,9 +2604,6 @@
       "state": "FL",
       "address": "4202 East Fowler Ave, Tampa, FL 33620-9951",
       "website": "https://www.usf.edu/",
-      "asianEnrollment": 4016,
-      "rank": 63,
-      "usNewsRank": 100,
       "vigils": [
         "r-33e0afc3"
       ],
@@ -2805,9 +2649,6 @@
       "state": "MA",
       "address": "374 Whitmore Building 181 Presidents Drive, Amherst, MA 01003",
       "website": "https://www.umass.edu/",
-      "asianEnrollment": 3946,
-      "rank": 64,
-      "usNewsRank": 59,
       "vigils": [],
       "offices": {
         "president": {
@@ -2843,9 +2684,6 @@
       "state": "IL",
       "address": "633 Clark St, Evanston, IL 60208",
       "website": "https://www.northwestern.edu/",
-      "asianEnrollment": 3808,
-      "rank": 65,
-      "usNewsRank": 9,
       "vigils": [
         "chicago"
       ],
@@ -2890,8 +2728,6 @@
       "state": "VA",
       "address": "910 W Franklin St, Richmond, VA 23284-2512",
       "website": "https://www.vcu.edu/",
-      "asianEnrollment": 3642,
-      "rank": 66,
       "vigils": [],
       "offices": {
         "president": {
@@ -2931,9 +2767,6 @@
       "state": "PA",
       "address": "201 Old Main, University Park, PA 16802-1503",
       "website": "https://www.psu.edu/",
-      "asianEnrollment": 3589,
-      "rank": 67,
-      "usNewsRank": 55,
       "vigils": [],
       "offices": {
         "provost": {
@@ -2967,9 +2800,6 @@
       "state": "PA",
       "address": "5000 Forbes Avenue, Pittsburgh, PA 15213-3890",
       "website": "https://www.cmu.edu/",
-      "asianEnrollment": 3425,
-      "rank": 68,
-      "usNewsRank": 14,
       "vigils": [],
       "offices": {
         "president": {
@@ -3012,8 +2842,6 @@
       "state": "NY",
       "address": "160 Convent Ave, New York, NY 10031",
       "website": "https://www.ccny.cuny.edu/",
-      "asianEnrollment": 3396,
-      "rank": 69,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -3057,9 +2885,6 @@
       "state": "NC",
       "address": "2101 Hillsborough Street, Raleigh, NC 27695-7001",
       "website": "https://www.ncsu.edu/",
-      "asianEnrollment": 3393,
-      "rank": 70,
-      "usNewsRank": 73,
       "vigils": [
         "r-9117f774"
       ],
@@ -3103,8 +2928,6 @@
       "state": "TX",
       "address": "1501 W.Chestnut Ave., Denton, TX 76203-1277",
       "website": "https://www.unt.edu/",
-      "asianEnrollment": 3303,
-      "rank": 71,
       "vigils": [
         "dallas"
       ],
@@ -3149,9 +2972,6 @@
       "state": "DC",
       "address": "1918 F Street, NW, Washington, DC 20052",
       "website": "https://www.gwu.edu/",
-      "asianEnrollment": 3288,
-      "rank": 72,
-      "usNewsRank": 59,
       "vigils": [
         "washington-dc"
       ],
@@ -3189,8 +3009,6 @@
       "state": "CA",
       "address": "18111 Nordhoff St, Northridge, CA 91330",
       "website": "https://www.csun.edu/",
-      "asianEnrollment": 3280,
-      "rank": 73,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -3229,8 +3047,6 @@
       "state": "CA",
       "address": "1 Grand Ave., San Luis Obispo, CA 93407",
       "website": "https://calpoly.edu/",
-      "asianEnrollment": 3187,
-      "rank": 74,
       "vigils": [],
       "offices": {
         "president": {
@@ -3266,15 +3082,13 @@
       "id": 129020,
       "name": "University of Connecticut",
       "aliases": [
-        "University of Connecticut"
+        "University of Connecticut",
+        "UConn"
       ],
       "city": "Storrs",
       "state": "CT",
       "address": "352 Mansfield Road, Storrs, CT 06269",
       "website": "https://uconn.edu/",
-      "asianEnrollment": 3176,
-      "rank": 75,
-      "usNewsRank": 73,
       "vigils": [],
       "offices": {
         "president": {
@@ -3319,8 +3133,6 @@
       "state": "NY",
       "address": "2900 Bedford Ave, Brooklyn, NY 11210",
       "website": "https://www.brooklyn.edu/",
-      "asianEnrollment": 3090,
-      "rank": 76,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -3360,9 +3172,6 @@
       "state": "NY",
       "address": "4400 Vestal Parkway East, Vestal, NY 13850-6000",
       "website": "https://www.binghamton.edu/",
-      "asianEnrollment": 3052,
-      "rank": 77,
-      "usNewsRank": 73,
       "vigils": [],
       "offices": {
         "president": {
@@ -3406,8 +3215,6 @@
       "state": "NC",
       "address": "9201 University City Blvd, Charlotte, NC 28223-0001",
       "website": "https://www.charlotte.edu/",
-      "asianEnrollment": 2968,
-      "rank": 78,
       "vigils": [
         "r-2eda2e7d"
       ],
@@ -3445,9 +3252,6 @@
       "state": "IL",
       "address": "5801 S Ellis Ave, Chicago, IL 60637",
       "website": "https://www.uchicago.edu/",
-      "asianEnrollment": 2918,
-      "rank": 79,
-      "usNewsRank": 9,
       "vigils": [
         "chicago"
       ],
@@ -3484,8 +3288,6 @@
       "state": "MI",
       "address": "42 W. Warren Ave., Detroit, MI 48202",
       "website": "https://wayne.edu/",
-      "asianEnrollment": 2879,
-      "rank": 80,
       "vigils": [
         "r-e41dcb58"
       ],
@@ -3522,14 +3324,14 @@
       "id": 209542,
       "name": "Oregon State University",
       "aliases": [
-        "Oregon State University"
+        "Oregon State University",
+        "OSU",
+        "Oregon State"
       ],
       "city": "Corvallis",
       "state": "OR",
       "address": "1500 SW Jefferson Avenue, Corvallis, OR 97331",
       "website": "https://oregonstate.edu/",
-      "asianEnrollment": 2867,
-      "rank": 81,
       "vigils": [],
       "offices": {
         "president": {
@@ -3565,9 +3367,6 @@
       "state": "GA",
       "address": "201 Dowman Drive, Atlanta, GA 30322",
       "website": "https://www.emory.edu/",
-      "asianEnrollment": 2862,
-      "rank": 82,
-      "usNewsRank": 23,
       "vigils": [
         "atlanta"
       ],
@@ -3607,8 +3406,6 @@
       "state": "GA",
       "address": "1000 Chastain Rd, Kennesaw, GA 30144",
       "website": "https://www.kennesaw.edu/",
-      "asianEnrollment": 2836,
-      "rank": 83,
       "vigils": [
         "atlanta"
       ],
@@ -3651,8 +3448,6 @@
       "state": "MD",
       "address": "1000 Hilltop Circle, Baltimore, MD 21250",
       "website": "https://umbc.edu/",
-      "asianEnrollment": 2812,
-      "rank": 84,
       "vigils": [
         "washington-dc"
       ],
@@ -3700,8 +3495,6 @@
       "state": "AZ",
       "address": "1401 E University Blvd, Tucson, AZ 85721-0066",
       "website": "https://www.arizona.edu/",
-      "asianEnrollment": 2810,
-      "rank": 85,
       "vigils": [],
       "offices": {
         "president": {
@@ -3744,8 +3537,6 @@
       "state": "CA",
       "address": "5241 N Maple Ave, Fresno, CA 93740",
       "website": "https://www.fresnostate.edu/",
-      "asianEnrollment": 2801,
-      "rank": 86,
       "vigils": [],
       "offices": {
         "president": {
@@ -3785,8 +3576,6 @@
       "state": "NY",
       "address": "300 Jay St, Brooklyn, NY 11201",
       "website": "https://www.citytech.cuny.edu/",
-      "asianEnrollment": 2770,
-      "rank": 87,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -3824,9 +3613,6 @@
       "state": "OH",
       "address": "10900 Euclid Ave, Cleveland, OH 44106",
       "website": "https://www.case.edu/",
-      "asianEnrollment": 2753,
-      "rank": 88,
-      "usNewsRank": 44,
       "vigils": [],
       "offices": {
         "president": {
@@ -3866,14 +3652,14 @@
       "id": 195809,
       "name": "St. John's University-New York",
       "aliases": [
-        "St. John's University-New York"
+        "St. John's University-New York",
+        "SJU",
+        "St Johns University"
       ],
       "city": "Queens",
       "state": "NY",
       "address": "8000 Utopia Pky, Queens, NY 11439",
       "website": "https://www.stjohns.edu/",
-      "asianEnrollment": 2660,
-      "rank": 89,
       "vigils": [
         "r-bf4f4feb",
         "r-db3dc0c6"
@@ -3916,9 +3702,6 @@
       "state": "CT",
       "address": "Woodbridge Hall, New Haven, CT 06520",
       "website": "https://www.yale.edu/",
-      "asianEnrollment": 2584,
-      "rank": 90,
-      "usNewsRank": 4,
       "vigils": [
         "r-db3dc0c6",
         "r-bf4f4feb"
@@ -3963,9 +3746,6 @@
       "state": "MA",
       "address": "77 Massachusetts Avenue, Cambridge, MA 02139-4301",
       "website": "https://web.mit.edu/",
-      "asianEnrollment": 2550,
-      "rank": 91,
-      "usNewsRank": 1,
       "vigils": [
         "boston"
       ],
@@ -4011,9 +3791,6 @@
       "state": "DC",
       "address": "37th and O St NW, Washington, DC 20057-0001",
       "website": "https://www.georgetown.edu/",
-      "asianEnrollment": 2537,
-      "rank": 92,
-      "usNewsRank": 23,
       "vigils": [
         "washington-dc"
       ],
@@ -4059,8 +3836,6 @@
       "state": "CA",
       "address": "25800 Carlos Bee Blvd, Hayward, CA 94542",
       "website": "https://www.csueastbay.edu/",
-      "asianEnrollment": 2523,
-      "rank": 93,
       "vigils": [
         "fremont",
         "dublin"
@@ -4086,14 +3861,15 @@
       "id": 201885,
       "name": "University of Cincinnati",
       "aliases": [
-        "University of Cincinnati-Main Campus"
+        "University of Cincinnati-Main Campus",
+        "UC Cincinnati",
+        "Cincy",
+        "Cincinnati"
       ],
       "city": "Cincinnati",
       "state": "OH",
       "address": "2624 Clifton Avenue, Cincinnati, OH 45221-0063",
       "website": "https://www.uc.edu/",
-      "asianEnrollment": 2478,
-      "rank": 94,
       "vigils": [],
       "offices": {
         "president": {
@@ -4131,9 +3907,6 @@
       "state": "NC",
       "address": "103 Allen Bldg, Durham, NC 27708",
       "website": "https://www.duke.edu/",
-      "asianEnrollment": 2432,
-      "rank": 95,
-      "usNewsRank": 8,
       "vigils": [
         "r-9117f774"
       ],
@@ -4201,8 +3974,6 @@
       "state": "CO",
       "address": "Regent Drive at Broadway, Boulder, CO 80309-0017",
       "website": "https://www.colorado.edu/",
-      "asianEnrollment": 2373,
-      "rank": 96,
       "vigils": [
         "denver"
       ],
@@ -4245,8 +4016,6 @@
       "state": "IL",
       "address": "1 E Jackson Blvd, Chicago, IL 60604",
       "website": "https://www.depaul.edu/",
-      "asianEnrollment": 2366,
-      "rank": 97,
       "vigils": [
         "chicago"
       ],
@@ -4285,9 +4054,6 @@
       "state": "NJ",
       "address": "University Heights, Newark, NJ 07102",
       "website": "https://www.njit.edu/",
-      "asianEnrollment": 2357,
-      "rank": 98,
-      "usNewsRank": 85,
       "vigils": [
         "r-cf0928df",
         "livingston-nj"
@@ -4328,8 +4094,6 @@
       "state": "CA",
       "address": "5151 State University Dr, Los Angeles, CA 90032-8506",
       "website": "https://www.calstatela.edu/",
-      "asianEnrollment": 2354,
-      "rank": 99,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -4374,9 +4138,6 @@
       "state": "MO",
       "address": "1 Brookings Drive, St. Louis, MO 63130",
       "website": "https://washu.edu/",
-      "asianEnrollment": 2293,
-      "rank": 100,
-      "usNewsRank": 16,
       "vigils": [
         "r-f6a4f43a"
       ],
@@ -4415,7 +4176,6 @@
       "state": "NJ",
       "address": "1 Nassau Hall, Princeton, NJ 08544-0070",
       "website": "https://www.princeton.edu/",
-      "usNewsRank": 2,
       "vigils": [
         "princeton-nj",
         "r-a958df02"
@@ -4454,7 +4214,6 @@
       "state": "CA",
       "address": "1200 E California Blvd, Pasadena, CA 91125",
       "website": "https://www.caltech.edu/",
-      "usNewsRank": 5,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -4494,7 +4253,6 @@
       "state": "NH",
       "address": "207 Parkhurst Hall, Hanover, NH 03755-3529",
       "website": "https://dartmouth.edu/",
-      "usNewsRank": 12,
       "vigils": [
         "r-9ef708c4"
       ],
@@ -4533,7 +4291,6 @@
       "state": "RI",
       "address": "One Prospect Street, Providence, RI 02912",
       "website": "https://www.brown.edu/",
-      "usNewsRank": 16,
       "vigils": [
         "boston"
       ],
@@ -4576,7 +4333,6 @@
       "state": "TX",
       "address": "6100 S Main St, Houston, TX 77005-1827",
       "website": "https://www.rice.edu/",
-      "usNewsRank": 16,
       "vigils": [
         "houston"
       ],
@@ -4614,13 +4370,13 @@
       "name": "Vanderbilt University",
       "aliases": [
         "Vanderbilt University",
-        "Vanderbilt"
+        "Vanderbilt",
+        "Vandy"
       ],
       "city": "Nashville",
       "state": "TN",
       "address": "2101 West End Avenue, Nashville, TN 37240",
       "website": "https://www.vanderbilt.edu/",
-      "usNewsRank": 16,
       "vigils": [
         "r-e2c4d9a8"
       ],
@@ -4666,7 +4422,6 @@
       "state": "IN",
       "address": "400 Main Building, Notre Dame, IN 46556",
       "website": "https://www.nd.edu/",
-      "usNewsRank": 20,
       "vigils": [],
       "offices": {
         "president": {
@@ -4708,7 +4463,6 @@
       "state": "MA",
       "address": "140 Commonwealth Avenue, Chestnut Hill, MA 02467",
       "website": "https://www.bc.edu/",
-      "usNewsRank": 31,
       "vigils": [
         "boston"
       ],
@@ -4743,7 +4497,6 @@
       "state": "MA",
       "address": " , Medford, MA 02155-5555",
       "website": "https://www.tufts.edu/",
-      "usNewsRank": 31,
       "vigils": [
         "boston"
       ],
@@ -4784,13 +4537,14 @@
       "id": 199847,
       "name": "Wake Forest University",
       "aliases": [
-        "Wake Forest University"
+        "Wake Forest University",
+        "WFU",
+        "Wake Forest"
       ],
       "city": "Winston-Salem",
       "state": "NC",
       "address": "1834 Wake Forest Road, Winston-Salem, NC 27106",
       "website": "https://www.wfu.edu/",
-      "usNewsRank": 34,
       "vigils": [],
       "offices": {
         "president": {
@@ -4823,13 +4577,14 @@
       "id": 216597,
       "name": "Villanova University",
       "aliases": [
-        "Villanova University"
+        "Villanova University",
+        "Nova",
+        "Villanova"
       ],
       "city": "Villanova",
       "state": "PA",
       "address": "800 Lancaster Avenue, Villanova, PA 19085-1699",
       "website": "https://www.villanova.edu/",
-      "usNewsRank": 42,
       "vigils": [
         "princeton-nj",
         "r-a958df02"
@@ -4869,7 +4624,6 @@
       "state": "PA",
       "address": "27 Memorial Drive West, Bethlehem, PA 18015",
       "website": "https://www.lehigh.edu/",
-      "usNewsRank": 44,
       "vigils": [
         "princeton-nj",
         "r-419ebf9f"
@@ -4915,7 +4669,6 @@
       "state": "NY",
       "address": "Wilson Blvd. - Wallis Hall, Rochester, NY 14627-0011",
       "website": "https://www.rochester.edu/",
-      "usNewsRank": 49,
       "vigils": [],
       "offices": {
         "president": {
@@ -4950,7 +4703,6 @@
       "state": "VA",
       "address": "200 Richmond Road, Williamsburg, VA 23187-8795",
       "website": "https://www.wm.edu/",
-      "usNewsRank": 52,
       "vigils": [],
       "offices": {
         "president": {
@@ -4983,7 +4735,6 @@
       "state": "CA",
       "address": "500 El Camino Real, Santa Clara, CA 95053",
       "website": "https://www.scu.edu/",
-      "usNewsRank": 55,
       "vigils": [
         "san-jose",
         "cupertino"
@@ -5029,7 +4780,6 @@
       "state": "FL",
       "address": "University of Miami, Coral Gables, FL 33146",
       "website": "https://www.miami.edu/",
-      "usNewsRank": 55,
       "vigils": [
         "miami"
       ],
@@ -5068,7 +4818,6 @@
       "state": "MA",
       "address": "415 South St, Waltham, MA 02454-9110",
       "website": "https://www.brandeis.edu/",
-      "usNewsRank": 59,
       "vigils": [
         "boston"
       ],
@@ -5134,7 +4883,6 @@
       "state": "FL",
       "address": "222 S. Copeland Street, Tallahassee, FL 32306-1037",
       "website": "https://www.fsu.edu/",
-      "usNewsRank": 59,
       "vigils": [
         "r-68308dad"
       ],
@@ -5169,13 +4917,13 @@
       "name": "Stevens Institute of Technology",
       "aliases": [
         "Stevens Institute of Technology",
-        "Stevens"
+        "Stevens",
+        "SIT"
       ],
       "city": "Hoboken",
       "state": "NJ",
       "address": "Castle Point On Hudson, Hoboken, NJ 07030-5991",
       "website": "https://www.stevens.edu/",
-      "usNewsRank": 59,
       "vigils": [
         "sub-2fe76c0d",
         "r-cf0928df"
@@ -5219,7 +4967,6 @@
       "state": "LA",
       "address": "6823 St. Charles Avenue, New Orleans, LA 70118-5698",
       "website": "https://tulane.edu/",
-      "usNewsRank": 59,
       "vigils": [],
       "offices": {
         "president": {
@@ -5262,7 +5009,6 @@
       "state": "NY",
       "address": "110 8th St, Troy, NY 12180-3590",
       "website": "https://www.rpi.edu/",
-      "usNewsRank": 69,
       "vigils": [],
       "offices": {
         "provost": {
@@ -5295,7 +5041,6 @@
       "state": "CA",
       "address": "5200 North Lake Road, Merced, CA 95343-5603",
       "website": "https://ucmerced.edu/",
-      "usNewsRank": 69,
       "vigils": [],
       "offices": {
         "president": {
@@ -5325,13 +5070,14 @@
       "id": 196413,
       "name": "Syracuse University",
       "aliases": [
-        "Syracuse University"
+        "Syracuse University",
+        "SU",
+        "Cuse"
       ],
       "city": "Syracuse",
       "state": "NY",
       "address": "900 South Crouse Ave., Syracuse, NY 13244",
       "website": "https://www.syracuse.edu/",
-      "usNewsRank": 72,
       "vigils": [],
       "offices": {
         "provost": {
@@ -5362,7 +5108,6 @@
       "state": "DC",
       "address": "2400 Sixth St NW, Washington, DC 20059",
       "website": "https://www.howard.edu/",
-      "usNewsRank": 73,
       "vigils": [
         "washington-dc"
       ],
@@ -5395,13 +5140,14 @@
       "name": "Rutgers University–Newark",
       "aliases": [
         "Rutgers University-Newark",
-        "Rutgers, The State University of New Jersey; Rutgers, The State University; Rutgers University; Rutgers U; Rutgers; Rutgers–Newark; Rutgers, Newark; Rutgers Newark"
+        "Rutgers, The State University of New Jersey; Rutgers, The State University; Rutgers University; Rutgers U; Rutgers; Rutgers–Newark; Rutgers, Newark; Rutgers Newark",
+        "Rutgers Newark",
+        "RU–Newark"
       ],
       "city": "Newark",
       "state": "NJ",
       "address": "249 University Avenue, Blumenthal Hall, Newark, NJ 07102",
       "website": "https://www.newark.rutgers.edu/",
-      "usNewsRank": 73,
       "vigils": [
         "r-cf0928df",
         "livingston-nj"
@@ -5452,7 +5198,6 @@
       "state": "MA",
       "address": "100 Institute Road, Worcester, MA 01609-2280",
       "website": "https://www.wpi.edu/",
-      "usNewsRank": 73,
       "vigils": [
         "boston"
       ],
@@ -5486,7 +5231,6 @@
       "state": "SC",
       "address": "201 Sikes Hall, Clemson, SC 29634",
       "website": "https://www.clemson.edu/",
-      "usNewsRank": 80,
       "vigils": [],
       "offices": {
         "president": {
@@ -5521,7 +5265,6 @@
       "state": "CO",
       "address": "1500 Illinois St, Golden, CO 80401",
       "website": "https://www.mines.edu/",
-      "usNewsRank": 80,
       "vigils": [
         "denver"
       ],
@@ -5564,7 +5307,6 @@
       "state": "CA",
       "address": "24255 Pacific Coast Hwy, Malibu, CA 90263",
       "website": "https://www.pepperdine.edu/",
-      "usNewsRank": 80,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -5603,7 +5345,6 @@
       "state": "NY",
       "address": "441 E Fordham Rd, Bronx, NY 10458",
       "website": "https://www.fordham.edu/",
-      "usNewsRank": 85,
       "vigils": [
         "r-bf4f4feb",
         "sub-2fe76c0d"
@@ -5639,7 +5380,6 @@
       "state": "TX",
       "address": "6425 Boaz St, Dallas, TX 75275-0221",
       "website": "https://www.smu.edu/",
-      "usNewsRank": 85,
       "vigils": [
         "dallas"
       ],
@@ -5683,7 +5423,6 @@
       "state": "DE",
       "address": "104 Hullihen Hall, Newark, DE 19716",
       "website": "https://www.udel.edu/",
-      "usNewsRank": 85,
       "vigils": [],
       "offices": {
         "president": {
@@ -5723,7 +5462,6 @@
       "state": "TX",
       "address": "1320 S. 7th Street, Waco, TX 76798",
       "website": "https://www.baylor.edu/",
-      "usNewsRank": 90,
       "vigils": [],
       "offices": {
         "president": {
@@ -5756,7 +5494,6 @@
       "state": "WA",
       "address": "E 502 Boone Ave, Spokane, WA 99258-0001",
       "website": "https://www.gonzaga.edu/",
-      "usNewsRank": 90,
       "vigils": [],
       "offices": {
         "president": {
@@ -5786,13 +5523,14 @@
       "id": 239105,
       "name": "Marquette University",
       "aliases": [
-        "Marquette University"
+        "Marquette University",
+        "Marquette",
+        "MU"
       ],
       "city": "Milwaukee",
       "state": "WI",
       "address": "1250 W Wisconsin Avenue, Milwaukee, WI 53233",
       "website": "https://www.marquette.edu/",
-      "usNewsRank": 90,
       "vigils": [],
       "offices": {
         "president": {
@@ -5834,7 +5572,6 @@
       "state": "TX",
       "address": "2800 S University Dr, Fort Worth, TX 76129",
       "website": "https://www.tcu.edu/",
-      "usNewsRank": 90,
       "vigils": [
         "dallas"
       ],
@@ -5867,13 +5604,13 @@
       "id": 197708,
       "name": "Yeshiva University",
       "aliases": [
-        "Yeshiva University"
+        "Yeshiva University",
+        "YU"
       ],
       "city": "New York",
       "state": "NY",
       "address": "500 W 185th St, New York, NY 10033-3299",
       "website": "https://www.yu.edu/",
-      "usNewsRank": 90,
       "vigils": [
         "sub-2fe76c0d",
         "r-bf4f4feb"
@@ -5913,7 +5650,6 @@
       "state": "DC",
       "address": "4400 Massachusetts Ave NW, Washington, DC 20016-8001",
       "website": "https://www.american.edu/",
-      "usNewsRank": 95,
       "vigils": [
         "washington-dc"
       ],
@@ -5954,7 +5690,6 @@
       "state": "NY",
       "address": "1 Lomb Memorial Dr, Rochester, NY 14623-5603",
       "website": "https://www.rit.edu/",
-      "usNewsRank": 95,
       "vigils": [
         "r-fcede1f9"
       ],
@@ -5979,13 +5714,14 @@
       "name": "Rutgers University–Camden",
       "aliases": [
         "Rutgers University-Camden",
-        "Rutgers, The State University of New Jersey; Rutgers, The State University; Rutgers University; Rutgers U; Rutgers; Rutgers–Camden; Rutgers, Camden; Rutgers Camden"
+        "Rutgers, The State University of New Jersey; Rutgers, The State University; Rutgers University; Rutgers U; Rutgers; Rutgers–Camden; Rutgers, Camden; Rutgers Camden",
+        "Rutgers Camden",
+        "RU–Camden"
       ],
       "city": "Camden",
       "state": "NJ",
       "address": "406 Penn Street, Camden, NJ 08102",
       "website": "https://camden.rutgers.edu/",
-      "usNewsRank": 95,
       "vigils": [
         "princeton-nj",
         "r-a958df02"
@@ -6037,7 +5773,6 @@
       "state": "MO",
       "address": "105 Jesse Hall, Columbia, MO 65211",
       "website": "https://missouri.edu/",
-      "usNewsRank": 95,
       "vigils": [],
       "offices": {
         "president": {
@@ -6073,13 +5808,14 @@
       "id": 100858,
       "name": "Auburn University",
       "aliases": [
-        "Auburn University"
+        "Auburn University",
+        "Auburn",
+        "AU"
       ],
       "city": "Auburn",
       "state": "AL",
       "address": " , Auburn, AL 36849",
       "website": "https://www.auburn.edu/",
-      "usNewsRank": 100,
       "vigils": [],
       "offices": {
         "president": {
@@ -6117,7 +5853,6 @@
       "state": "CA",
       "address": "One University Dr., Orange, CA 92866",
       "website": "https://www.chapman.edu/",
-      "usNewsRank": 100,
       "vigils": [
         "los-angeles",
         "r-4460fe75"
@@ -6151,7 +5886,6 @@
       "state": "NE",
       "address": "2500 California Plaza, Omaha, NE 68178",
       "website": "https://www.creighton.edu/",
-      "usNewsRank": 100,
       "vigils": [],
       "offices": {
         "president": {
@@ -6187,7 +5921,6 @@
       "state": "NC",
       "address": "100 Campus Drive, Elon, NC 27244-2010",
       "website": "https://www.elon.edu/",
-      "usNewsRank": 100,
       "vigils": [
         "r-9117f774"
       ],
@@ -6227,7 +5960,6 @@
       "state": "FL",
       "address": "11200 S. W. 8 Street, Miami, FL 33199",
       "website": "https://www.fiu.edu/",
-      "usNewsRank": 100,
       "vigils": [
         "miami"
       ],
@@ -6263,13 +5995,13 @@
       "id": 179159,
       "name": "Saint Louis University",
       "aliases": [
-        "Saint Louis University"
+        "Saint Louis University",
+        "SLU"
       ],
       "city": "Saint Louis",
       "state": "MO",
       "address": "One North Grand Blvd, Saint Louis, MO 63103-2097",
       "website": "https://www.slu.edu/",
-      "usNewsRank": 100,
       "vigils": [
         "r-f6a4f43a"
       ],
@@ -6315,7 +6047,6 @@
       "state": "IA",
       "address": "101 Jessup Hall, Iowa City, IA 52242-1316",
       "website": "https://uiowa.edu/",
-      "usNewsRank": 100,
       "vigils": [],
       "offices": {
         "president": {
@@ -6356,7 +6087,6 @@
       "state": "CA",
       "address": "5998 Alcala Park, San Diego, CA 92110-2492",
       "website": "https://www.sandiego.edu/",
-      "usNewsRank": 100,
       "vigils": [],
       "offices": {
         "president": {

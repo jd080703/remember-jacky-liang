@@ -65,6 +65,9 @@
     .hero-action > p { font-size: clamp(1.03rem, 1.65vw, 1.2rem); line-height: 1.55; color: #e1ebe3; }
     .hero-action h2 { font-size: clamp(1.7rem, 2.7vw, 2.25rem); margin-bottom: .6rem; }
     .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.2rem; margin-top: 1.2rem; }
+    .outreach-fallback { margin-top: .85rem; }
+    .outreach-fallback-label { color: #becac3; font-size: .84rem; }
+    .outreach-fallback .actions { margin-top: .2rem; }
     .button { display: inline-flex; min-height: 2.75rem; padding: .52rem .95rem; justify-content: center; align-items: center; border: 1px solid transparent; border-radius: .28rem; font-size: .94rem; font-weight: 650; text-decoration: none; cursor: pointer; }
     .button-bright { background: var(--gold); color: #292b1e; }
     .button-bright:hover { background: #ffdda5; }
@@ -99,7 +102,6 @@
     .school-sources ul { padding-left: 1.15rem; margin: .45rem 0; }
     .school-sources li { font-size: .91rem; margin-block: .28rem; overflow-wrap: anywhere; }
     .school-draft-title p { margin-top: .6rem; font-size: .9rem; }
-    .school-draft-title .school-ranks { font-size: .83rem; }
     .school-contact-note { margin-top: .7rem; font-size: .87rem; color: var(--muted); }
     .share-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; margin-top: .85rem; }
     .share-label { color: #c2d3c8; font-size: .84rem; margin-right: .3rem; }
@@ -233,9 +235,12 @@
             <ul id="school-matches" aria-label="Matching universities"></ul>
           </div>
         </div>
-        <div class="actions">
-          <a class="secondary-link" href="#agent-prompt">Use the agent prompt</a>
-          <a class="secondary-link" href="#email-template">Use the email template</a>
+        <div class="outreach-fallback">
+          <p class="outreach-fallback-label">Can’t find your school?</p>
+          <div class="actions">
+            <a class="secondary-link" href="#agent-prompt">Use the agent prompt</a>
+            <a class="secondary-link" href="#email-template">Use the email template</a>
+          </div>
         </div>
         <div class="share-actions" id="share-actions" role="group" aria-label="Share this guide" hidden>
           <span class="share-label">Share</span>
@@ -272,7 +277,6 @@
       <div class="school-draft-title">
         <h2 id="school-draft-title" tabindex="-1">Your campus draft</h2>
         <p id="school-campus" class="muted"></p>
-        <p id="school-ranks" class="muted school-ranks"></p>
         <p><a href="#school-query">Choose another school</a></p>
       </div>
       <div class="section-body">
