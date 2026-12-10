@@ -11,6 +11,7 @@ const campusAddress = document.getElementById('school-campus');
 const contactsList = document.getElementById('school-contacts');
 const resourceList = document.getElementById('school-resources');
 const eventList = document.getElementById('school-events');
+const vigilDirectory = document.getElementById('school-vigil-directory');
 const contactNote = document.getElementById('school-contact-note');
 const draft = document.getElementById('school-letter');
 const composeLink = document.getElementById('school-compose');
@@ -35,6 +36,13 @@ const resourceRequests = {
   student: ['Dean of Students or student affairs care team', 'for check-ins, academic flexibility, and help supporting a friend'],
   international: ['International student support', 'including language-access assistance where available'],
   reporting: ['Campus harassment and discrimination reporting', 'along with Stop AAPI Hate (https://stopaapihate.org/) for off-campus incidents'],
+};
+const ukResourceRequests = {
+  ...resourceRequests,
+  counseling: ['Counselling and crisis support', 'including culturally responsive counselling or support groups'],
+  community: ['Asian student societies or peer support', 'as a place for students to connect with peers and staff'],
+  student: ['Student Services or the campus wellbeing team', 'for check-ins, academic flexibility, and help supporting a friend'],
+  reporting: ['Campus harassment and discrimination reporting', 'for students who experience harassment or discrimination'],
 };
 
 let directory = [];
@@ -138,7 +146,8 @@ function describeAffiliation(affiliation, schoolName) {
 
 function updateDraft() {
   if (!selectedSchool) return;
-  const { name, offices } = selectedSchool;
+  const { name, offices, state } = selectedSchool;
+  const isUK = state === 'UK';
   const affiliation = senderAffiliation.value.trim();
   const to = [...new Set(contactRoles.map(role => offices[role]?.email).filter(Boolean))];
   const communityEmail = offices.community?.email;
@@ -150,7 +159,7 @@ function updateDraft() {
   const namedLeaders = [...new Set(contactRoles.map(role => offices[role]?.leader?.greeting).filter(Boolean))];
   const greeting = namedLeaders.length ? greetingList.format(namedLeaders) : `${name} leadership`;
 
-  const resources = Object.entries(resourceRequests).map(([role, [fallback, purpose]]) => {
+  const resources = Object.entries(isUK ? ukResourceRequests : resourceRequests).map(([role, [fallback, purpose]]) => {
     const resource = offices[role];
     const nameAndLink = resource ? `${resource.name} (${resource.url})` : fallback;
     return `• ${nameAndLink}, ${purpose}.`;
@@ -160,15 +169,16 @@ function updateDraft() {
   let eventRequest = 'If you hear about any upcoming local remembrance gatherings, please consider sharing those details with students.';
   if (vigils.length) {
     eventRequest = `Please also consider sharing these local gatherings in memory of Jacky Liang. The linked announcements have more details.\n\n${vigils.join('\n')}`;
-  } else if (Date.now() < vigilWeekendEnd) {
+  } else if (!isUK && Date.now() < vigilWeekendEnd) {
     eventRequest = `Please also consider sharing any local National Jacky Liang Day vigils or remembrance gatherings listed by United Chinese Americans (${organizerUrl}).`;
   }
 
+  const studentCommunities = isUK ? 'students of Asian heritage' : 'Asian and Asian American students';
   const body = `Dear ${greeting},
 
 I’m ${describeAffiliation(affiliation, name)}, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
 
-This news has been painful for many students, including Asian and Asian American students, international students, and those who work late or rely on public transit. It can also bring up fear for anyone who has faced harassment or violence. A campus message would help students feel seen and make it easier to reach someone if they need support. As of December 9, no hate-crime charge had been reported, and the investigation was ongoing. My request is for the university to acknowledge the loss and support students while investigators do their work.
+This news has been painful for many students, including ${studentCommunities}, international students, and those who work late or rely on public transit. It can also bring up fear for anyone who has faced harassment or violence. A campus message would help students feel seen and make it easier to reach someone if they need support. As of December 9, no hate-crime charge had been reported, and the investigation was ongoing. My request is for the university to acknowledge the loss and support students while investigators do their work.
 
 Could the university send students a brief acknowledgment and point them to the following resources?
 
@@ -196,6 +206,7 @@ ${senderEmail.value.trim() || '[Your email address]'}`;
 function selectSchool(school) {
   selectedSchool = school;
   visibleEvents = upcomingFor(school);
+  const isUK = school.state === 'UK';
   queryInput.value = school.name;
   closeResults();
   draftHeading.textContent = school.name;
@@ -204,6 +215,7 @@ function selectSchool(school) {
   contactsList.replaceChildren();
   resourceList.replaceChildren();
   eventList.replaceChildren();
+  vigilDirectory.hidden = isUK;
 
   const { offices } = school;
   const mailingOffices = contactRoles.filter(role => offices[role]?.email);
@@ -232,7 +244,8 @@ function selectSchool(school) {
   }
   if (!visibleEvents.length) {
     const item = document.createElement('li');
-    item.textContent = 'See the directory below for upcoming gatherings and location updates.';
+    item.textContent = isUK ? 'No nearby remembrance events are listed yet.'
+      : 'See the directory below for upcoming gatherings and location updates.';
     eventList.append(item);
   }
 

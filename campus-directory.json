@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 165,
+  "schoolCount": 183,
   "schools": [
     {
       "id": 186380,
@@ -9389,7 +9389,7 @@
           "url": "https://info.lse.ac.uk/current-students/student-services",
           "leader": {
             "name": "Victoria Frost",
-              "greeting": "Victoria Frost",
+            "greeting": "Victoria Frost",
             "source": "https://info.lse.ac.uk/staff/ESE/People-and-groups"
           }
         },
@@ -9409,6 +9409,1056 @@
         "reporting": {
           "name": "LSE Report + Support",
           "url": "https://reportandsupport.lse.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007784,
+      "name": "University College London",
+      "aliases": [
+        "UCL",
+        "UCL London"
+      ],
+      "city": "London",
+      "state": "UK",
+      "address": "Gower Street, London WC1E 6BT, United Kingdom",
+      "website": "https://www.ucl.ac.uk/",
+      "vigils": [
+        "london-memorial-march"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Provost",
+          "url": "https://www.ucl.ac.uk/about/leadership/organisation/president-provosts-team",
+          "email": "president.provost@ucl.ac.uk",
+          "leader": {
+            "name": "Michael Spence",
+            "greeting": "President Spence",
+            "source": "https://www.ucl.ac.uk/about/leadership/organisation/president-provosts-team"
+          }
+        },
+        "provost": {
+          "name": "Pro-Vice-Provost for Student Academic Experience",
+          "url": "https://www.ucl.ac.uk/teaching-learning/about-us/meet-team-office-vice-provost-education-student-experience/senior-education-leadership",
+          "email": "p.chaudhury@ucl.ac.uk",
+          "leader": {
+            "name": "Parama Chaudhury",
+            "greeting": "Professor Chaudhury",
+            "source": "https://www.ucl.ac.uk/teaching-learning/about-us/meet-team-office-vice-provost-education-student-experience/senior-education-leadership"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice-Provost for Education and Student Experience",
+          "url": "https://www.ucl.ac.uk/teaching-learning/about-us/meet-team-office-vice-provost-education-student-experience/senior-education-leadership",
+          "leader": {
+            "name": "Jennie Shaw",
+            "greeting": "Vice-Provost Shaw",
+            "source": "https://www.ucl.ac.uk/teaching-learning/about-us/meet-team-office-vice-provost-education-student-experience/senior-education-leadership"
+          }
+        },
+        "counseling": {
+          "name": "Counselling Services",
+          "url": "https://www.ucl.ac.uk/study/support-and-wellbeing/mental-health-and-wellbeing/counselling-services"
+        },
+        "community": {
+          "name": "Students’ Union UCL cultural societies",
+          "url": "https://studentsunionucl.org/clubs-societies/"
+        },
+        "international": {
+          "name": "Student Immigration Advice",
+          "url": "https://www.ucl.ac.uk/study/international/immigration-and-visas/student-immigration-advice"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://report-support.ucl.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007788,
+      "name": "University of Cambridge",
+      "aliases": [
+        "Cambridge",
+        "Cambridge University",
+        "Cantab"
+      ],
+      "city": "Cambridge",
+      "state": "UK",
+      "address": "The Old Schools, Trinity Lane, Cambridge CB2 1TN, United Kingdom",
+      "website": "https://www.cam.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Vice-Chancellor’s Office",
+          "url": "https://www.cam.ac.uk/about-the-university/how-the-university-and-colleges-work/people/vice-chancellor",
+          "email": "vice-chancellor@admin.cam.ac.uk",
+          "leader": {
+            "name": "Deborah Prentice",
+            "greeting": "Vice-Chancellor Prentice",
+            "source": "https://www.cam.ac.uk/about-the-university/how-the-university-and-colleges-work/people/vice-chancellor"
+          }
+        },
+        "provost": {
+          "name": "Pro-Vice-Chancellor for Education and Environmental Sustainability",
+          "url": "https://www.cam.ac.uk/about-the-university/how-the-university-and-colleges-work/people/pro-vice-chancellors",
+          "email": "PVCE@admin.cam.ac.uk",
+          "leader": {
+            "name": "Bhaskar Vira",
+            "greeting": "Pro-Vice-Chancellor Vira",
+            "source": "https://www.cam.ac.uk/about-the-university/how-the-university-and-colleges-work/people/pro-vice-chancellors"
+          }
+        },
+        "student": {
+          "name": "Student Support",
+          "url": "https://www.academic.admin.cam.ac.uk/education-services/student-support"
+        },
+        "counseling": {
+          "name": "University Counselling Service",
+          "url": "https://www.academic.admin.cam.ac.uk/education-services/student-support"
+        },
+        "community": {
+          "name": "Cambridge SU Chinese Students Society",
+          "url": "https://www.cambridgesu.co.uk/organisation/8031/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.internationalstudents.cam.ac.uk/moving-cambridge/support"
+        },
+        "reporting": {
+          "name": "Office of Student Conduct, Complaints and Appeals",
+          "url": "https://www.studentcomplaints.admin.cam.ac.uk/student-and-staff-behaviour"
+        }
+      }
+    },
+    {
+      "id": 10007774,
+      "name": "University of Oxford",
+      "aliases": [
+        "Oxford",
+        "Oxford University",
+        "Oxon"
+      ],
+      "city": "Oxford",
+      "state": "UK",
+      "address": "University Offices, Wellington Square, Oxford OX1 2JD, United Kingdom",
+      "website": "https://www.ox.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Vice-Chancellor’s Office",
+          "url": "https://www.ox.ac.uk/about/our-people/university-officers/vice-chancellor",
+          "email": "vice-chancellor@admin.ox.ac.uk",
+          "leader": {
+            "name": "Irene Tracey",
+            "greeting": "Vice-Chancellor Tracey",
+            "source": "https://www.ox.ac.uk/about/our-people/university-officers/vice-chancellor"
+          }
+        },
+        "provost": {
+          "name": "Pro-Vice-Chancellor for Education",
+          "url": "https://www.ox.ac.uk/about/our-people/university-officers",
+          "leader": {
+            "name": "Freya Johnston",
+            "greeting": "Pro-Vice-Chancellor Johnston",
+            "source": "https://www.ox.ac.uk/about/our-people/university-officers"
+          }
+        },
+        "student": {
+          "name": "Student Welfare and Support Services",
+          "url": "https://www.ox.ac.uk/students/welfare"
+        },
+        "counseling": {
+          "name": "University Counselling Service",
+          "url": "https://www.ox.ac.uk/students/welfare/counselling"
+        },
+        "international": {
+          "name": "Student Immigration",
+          "url": "https://www.ox.ac.uk/students/visa"
+        },
+        "reporting": {
+          "name": "Harassment reporting and support",
+          "url": "https://www.ox.ac.uk/about/how-we-are-run/policies-and-statements/harassment-and-sexual-misconduct"
+        }
+      }
+    },
+    {
+      "id": 10003270,
+      "name": "Imperial College London",
+      "aliases": [
+        "Imperial",
+        "Imperial College",
+        "ICL"
+      ],
+      "city": "London",
+      "state": "UK",
+      "address": "South Kensington Campus, Exhibition Road, London SW7 2AZ, United Kingdom",
+      "website": "https://www.imperial.ac.uk/",
+      "vigils": [
+        "london-memorial-march"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.imperial.ac.uk/about/leadership-and-strategy/president/",
+          "email": "president@imperial.ac.uk",
+          "leader": {
+            "name": "Hugh Brady",
+            "greeting": "President Brady",
+            "source": "https://www.imperial.ac.uk/about/leadership-and-strategy/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Deputy President",
+          "url": "https://profiles.imperial.ac.uk/p.haynes",
+          "email": "p.haynes@imperial.ac.uk",
+          "leader": {
+            "name": "Peter Haynes",
+            "greeting": "Provost Haynes",
+            "source": "https://www.imperial.ac.uk/about/leadership-and-strategy/provost/"
+          }
+        },
+        "student": {
+          "name": "Vice-Provost for Education and Student Experience",
+          "url": "https://www.imperial.ac.uk/about/leadership-and-strategy/provost/vice-provost-education/the-central-education-office/education-and-student-experience-committee-/",
+          "leader": {
+            "name": "Alan Spivey",
+            "greeting": "Vice-Provost Spivey",
+            "source": "https://www.imperial.ac.uk/about/leadership-and-strategy/provost/vice-provost-education/the-central-education-office/education-and-student-experience-committee-/"
+          }
+        },
+        "counseling": {
+          "name": "Student Counselling and Mental Health Advice Service",
+          "url": "https://www.imperial.ac.uk/counselling/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.imperial.ac.uk/students/international-students/"
+        },
+        "reporting": {
+          "name": "Report and Support",
+          "url": "https://report-and-support.imperial.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10003645,
+      "name": "King’s College London",
+      "aliases": [
+        "KCL",
+        "King's College London",
+        "Kings College London",
+        "King's London"
+      ],
+      "city": "London",
+      "state": "UK",
+      "address": "Strand Campus, Strand, London WC2R 2LS, United Kingdom",
+      "website": "https://www.kcl.ac.uk/",
+      "vigils": [
+        "london-memorial-march"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the Vice-Chancellor and President",
+          "url": "https://www.kcl.ac.uk/people/shitij-kapur",
+          "email": "vice-chancellor@kcl.ac.uk",
+          "leader": {
+            "name": "Shitij Kapur",
+            "greeting": "President Kapur",
+            "source": "https://www.kcl.ac.uk/people/shitij-kapur"
+          }
+        },
+        "provost": {
+          "name": "Senior Vice President (Academic)",
+          "url": "https://www.kcl.ac.uk/jobs/role/director-of-communications",
+          "email": "rachel.mills@kcl.ac.uk",
+          "leader": {
+            "name": "Rachel Mills",
+            "greeting": "Professor Mills",
+            "source": "https://www.kcl.ac.uk/jobs/role/director-of-communications"
+          }
+        },
+        "student": {
+          "name": "Vice President (Education and Student Success)",
+          "url": "https://www.kcl.ac.uk/people/adam-fagan",
+          "email": "adam.fagan@kcl.ac.uk",
+          "leader": {
+            "name": "Adam Fagan",
+            "greeting": "Vice President Fagan",
+            "source": "https://www.kcl.ac.uk/people/adam-fagan"
+          }
+        },
+        "counseling": {
+          "name": "Counselling and Mental Health Support",
+          "url": "https://www.kcl.ac.uk/student-life/counselling"
+        },
+        "international": {
+          "name": "Student Advice and International Student Support",
+          "url": "https://www.kcl.ac.uk/abroad/pre-arrival-support/advice-for-offer-holders"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.kcl.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007790,
+      "name": "University of Edinburgh",
+      "aliases": [
+        "Edinburgh",
+        "Edinburgh University",
+        "UoE"
+      ],
+      "city": "Edinburgh",
+      "state": "UK",
+      "address": "Old College, South Bridge, Edinburgh EH8 9YL, United Kingdom",
+      "website": "https://www.ed.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Principal’s Office",
+          "url": "https://principals-office.ed.ac.uk/contact-us",
+          "email": "principal@ed.ac.uk",
+          "leader": {
+            "name": "Peter Mathieson",
+            "greeting": "Principal Mathieson",
+            "source": "https://principals-office.ed.ac.uk/contact-us"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://governance-strategic-planning.ed.ac.uk/governance/university-committees/othercommitteesandgroups/university-executive/membership",
+          "leader": {
+            "name": "Kim Graham",
+            "greeting": "Provost Graham",
+            "source": "https://governance-strategic-planning.ed.ac.uk/governance/university-committees/othercommitteesandgroups/university-executive/membership"
+          }
+        },
+        "student": {
+          "name": "Associate Principal and Deputy Secretary, Students",
+          "url": "https://governance-strategic-planning.ed.ac.uk/governance/university-committees/othercommitteesandgroups/university-executive/membership",
+          "leader": {
+            "name": "Lucy Evans",
+            "greeting": "Ms Evans",
+            "source": "https://governance-strategic-planning.ed.ac.uk/governance/university-committees/othercommitteesandgroups/university-executive/membership"
+          }
+        },
+        "counseling": {
+          "name": "Student Counselling Service",
+          "url": "https://student-counselling.ed.ac.uk/contact"
+        },
+        "community": {
+          "name": "Edinburgh University Chinese Students Association",
+          "url": "https://www.eusa.ed.ac.uk/activities/view/eucsa"
+        },
+        "international": {
+          "name": "Student Immigration Service",
+          "url": "https://registryservices.ed.ac.uk/immigration"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.ed.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007798,
+      "name": "University of Manchester",
+      "aliases": [
+        "Manchester",
+        "Manchester University",
+        "UoM"
+      ],
+      "city": "Manchester",
+      "state": "UK",
+      "address": "Oxford Road, Manchester M13 9PL, United Kingdom",
+      "website": "https://www.manchester.ac.uk/",
+      "vigils": [
+        "manchester-memorial-vigil"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.manchester.ac.uk/about/people/university-executive-team/",
+          "email": "president@manchester.ac.uk",
+          "leader": {
+            "name": "Duncan Ivison",
+            "greeting": "President Ivison",
+            "source": "https://www.manchester.ac.uk/about/people/university-executive-team/"
+          }
+        },
+        "student": {
+          "name": "Vice-President for Teaching, Learning and Students",
+          "url": "https://www.manchester.ac.uk/about/people/university-executive-team/",
+          "email": "jennifer.hallam@manchester.ac.uk",
+          "leader": {
+            "name": "Jenn Hallam",
+            "greeting": "Vice-President Hallam",
+            "source": "https://www.manchester.ac.uk/about/people/university-executive-team/"
+          }
+        },
+        "counseling": {
+          "name": "Counselling and Mental Health Service",
+          "url": "https://www.mentalhealthsupport.manchester.ac.uk/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.manchester.ac.uk/study/international/why-manchester/student-support/"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://www.reportandsupport.manchester.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007163,
+      "name": "University of Warwick",
+      "aliases": [
+        "Warwick",
+        "Warwick University",
+        "UoW"
+      ],
+      "city": "Coventry",
+      "state": "UK",
+      "address": "University of Warwick, Coventry CV4 7AL, United Kingdom",
+      "website": "https://warwick.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Vice-Chancellor and President’s Office",
+          "url": "https://warwick.ac.uk/services/vco/vc/",
+          "email": "vcpa@warwick.ac.uk",
+          "leader": {
+            "name": "Stuart Croft",
+            "greeting": "Vice-Chancellor Croft",
+            "source": "https://warwick.ac.uk/services/vco/vc/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://warwick.ac.uk/services/gov/committees/senate/",
+          "leader": {
+            "name": "Caroline Meyer",
+            "greeting": "Provost Meyer",
+            "source": "https://warwick.ac.uk/services/gov/committees/senate/"
+          }
+        },
+        "student": {
+          "name": "Pro-Vice-Chancellor for Education",
+          "url": "https://warwick.ac.uk/services/vco/execteam/pvceducation/",
+          "email": "PVCEducation.PA@warwick.ac.uk",
+          "leader": {
+            "name": "Lorenzo Frigerio",
+            "greeting": "Pro-Vice-Chancellor Frigerio",
+            "source": "https://warwick.ac.uk/services/vco/execteam/pvceducation/"
+          }
+        },
+        "counseling": {
+          "name": "Wellbeing and Student Support",
+          "url": "https://warwick.ac.uk/services/wss/"
+        },
+        "community": {
+          "name": "Warwick Mandarin Chinese Society",
+          "url": "https://www.warwicksu.com/societies-sports/societies/58888/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://warwick.ac.uk/students/together/welcome/internationalstudents/"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.warwick.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007786,
+      "name": "University of Bristol",
+      "aliases": [
+        "Bristol",
+        "Bristol University",
+        "UoB Bristol"
+      ],
+      "city": "Bristol",
+      "state": "UK",
+      "address": "Beacon House, Queens Road, Bristol BS8 1QU, United Kingdom",
+      "website": "https://www.bristol.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Vice-Chancellor and President’s Office",
+          "url": "https://vice-chancellor.blogs.bristol.ac.uk/",
+          "email": "vc-team@bristol.ac.uk",
+          "leader": {
+            "name": "Evelyn Welch",
+            "greeting": "Vice-Chancellor Welch",
+            "source": "https://vice-chancellor.blogs.bristol.ac.uk/"
+          }
+        },
+        "provost": {
+          "name": "Deputy Vice-Chancellor and Provost",
+          "url": "https://www.bristol.ac.uk/news/2026/july/university-of-bristol-appoint-professor-michael-luck-as-deputy-vice-chancellor.html",
+          "leader": {
+            "name": "Michael Luck",
+            "greeting": "Professor Luck",
+            "source": "https://www.bristol.ac.uk/news/2026/july/university-of-bristol-appoint-professor-michael-luck-as-deputy-vice-chancellor.html"
+          }
+        },
+        "student": {
+          "name": "Pro Vice-Chancellor for Education and Students",
+          "url": "https://www.bristol.ac.uk/university/governance/executive/organisational-structure/academic/",
+          "leader": {
+            "name": "Tansy Jessop",
+            "greeting": "Pro Vice-Chancellor Jessop",
+            "source": "https://www.bristol.ac.uk/university/governance/executive/organisational-structure/academic/"
+          }
+        },
+        "counseling": {
+          "name": "Student Counselling Service",
+          "url": "https://www.bristol.ac.uk/students/support/managing-student-life/counselling/"
+        },
+        "community": {
+          "name": "Bristol SU Chinese Lion Dance Troupe",
+          "url": "https://www.bristolsu.org.uk/groups/university-of-bristol-chinese-lion-dance-troupe-2c70"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.bristol.ac.uk/international/why/support/"
+        },
+        "reporting": {
+          "name": "Report anonymously",
+          "url": "https://enquiry.bristol.ac.uk/uob-srs-anonymous-report/"
+        }
+      }
+    },
+    {
+      "id": 10007143,
+      "name": "Durham University",
+      "aliases": [
+        "Durham",
+        "University of Durham",
+        "Dunelm"
+      ],
+      "city": "Durham",
+      "state": "UK",
+      "address": "The Palatine Centre, Stockton Road, Durham DH1 3LE, United Kingdom",
+      "website": "https://www.durham.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the Vice-Chancellor and Warden",
+          "url": "https://www.durham.ac.uk/about-us/governance/senior-leadership-team/professor-karen-obrien/",
+          "email": "vice.chancellor@durham.ac.uk",
+          "leader": {
+            "name": "Karen O’Brien",
+            "greeting": "Vice-Chancellor O’Brien",
+            "source": "https://www.durham.ac.uk/about-us/governance/senior-leadership-team/professor-karen-obrien/"
+          }
+        },
+        "provost": {
+          "name": "Deputy Vice-Chancellor and Provost",
+          "url": "https://www.durham.ac.uk/about-us/governance/council/member-profiles/",
+          "leader": {
+            "name": "Mike Shipman",
+            "greeting": "Provost Shipman",
+            "source": "https://www.durham.ac.uk/about-us/governance/council/member-profiles/"
+          }
+        },
+        "student": {
+          "name": "Pro-Vice-Chancellor for Education",
+          "url": "https://www.durham.ac.uk/about-us/governance/senior-leadership-team/",
+          "leader": {
+            "name": "Tony Fawcett",
+            "greeting": "Pro-Vice-Chancellor Fawcett",
+            "source": "https://www.durham.ac.uk/about-us/governance/senior-leadership-team/"
+          }
+        },
+        "counseling": {
+          "name": "Counselling and Mental Health Service",
+          "url": "https://www.durham.ac.uk/colleges-and-student-experience/student-support-and-wellbeing/counselling/"
+        },
+        "international": {
+          "name": "Student Immigration and Funding Service",
+          "url": "https://www.durham.ac.uk/colleges-and-student-experience/student-support-and-wellbeing/student-immigration-and-funding-service/"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.durham.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007794,
+      "name": "University of Glasgow",
+      "aliases": [
+        "Glasgow",
+        "Glasgow University",
+        "UofG",
+        "UoG Glasgow"
+      ],
+      "city": "Glasgow",
+      "state": "UK",
+      "address": "University Avenue, Glasgow G12 8QQ, United Kingdom",
+      "website": "https://www.gla.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Principal’s Office",
+          "url": "https://www.gla.ac.uk/stafflist/search/person/4ed9ebed8390/",
+          "email": "principal@glasgow.ac.uk",
+          "leader": {
+            "name": "Andy Schofield",
+            "greeting": "Principal Schofield",
+            "source": "https://www.gla.ac.uk/stafflist/search/person/4ed9ebed8390/"
+          }
+        },
+        "provost": {
+          "name": "Senior Vice-Principal and Deputy Vice-Chancellor (Academic)",
+          "url": "https://www.gla.ac.uk/myglasgow/policy/regulations-current/general/officers/",
+          "leader": {
+            "name": "Iain Gordon",
+            "greeting": "Professor Gordon",
+            "source": "https://www.gla.ac.uk/myglasgow/policy/regulations-current/general/officers/"
+          }
+        },
+        "student": {
+          "name": "Vice-Principal for Learning and Teaching",
+          "url": "https://www.gla.ac.uk/explore/whoswho/",
+          "leader": {
+            "name": "Moira Fischbacher-Smith",
+            "greeting": "Professor Fischbacher-Smith",
+            "source": "https://www.gla.ac.uk/explore/whoswho/"
+          }
+        },
+        "counseling": {
+          "name": "Counselling Service",
+          "url": "https://www.gla.ac.uk/myglasgow/counselling/contact/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.gla.ac.uk/international/support/"
+        },
+        "reporting": {
+          "name": "Reporting harassment, bullying or sexual violence",
+          "url": "https://www.gla.ac.uk/myglasgow/students/wellbeing/report/"
+        }
+      }
+    },
+    {
+      "id": 10006840,
+      "name": "University of Birmingham",
+      "aliases": [
+        "Birmingham",
+        "Birmingham University",
+        "UoB Birmingham"
+      ],
+      "city": "Birmingham",
+      "state": "UK",
+      "address": "Edgbaston, Birmingham B15 2TT, United Kingdom",
+      "website": "https://www.birmingham.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the Vice-Chancellor and Principal",
+          "url": "https://www.birmingham.ac.uk/about/leadership/executive-office-contacts",
+          "email": "vc@bham.ac.uk",
+          "leader": {
+            "name": "Adam Tickell",
+            "greeting": "Vice-Chancellor Tickell",
+            "source": "https://www.birmingham.ac.uk/about/leadership/governance/senate"
+          }
+        },
+        "provost": {
+          "name": "Provost and Vice-Principal",
+          "url": "https://www.birmingham.ac.uk/about/leadership/governance/senate",
+          "leader": {
+            "name": "Nick Vaughan-Williams",
+            "greeting": "Provost Vaughan-Williams",
+            "source": "https://www.birmingham.ac.uk/about/leadership/governance/senate"
+          }
+        },
+        "student": {
+          "name": "Deputy Pro-Vice-Chancellor for Student Experience",
+          "url": "https://www.birmingham.ac.uk/about/leadership/governance/senate",
+          "leader": {
+            "name": "Matthew Leeke",
+            "greeting": "Professor Leeke",
+            "source": "https://www.birmingham.ac.uk/about/leadership/governance/senate"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health and Wellbeing Services",
+          "url": "https://intranet.birmingham.ac.uk/student/your-wellbeing/mental-health/university-services.aspx"
+        },
+        "community": {
+          "name": "Chinese Students and Scholars Association",
+          "url": "https://www.guildofstudents.com/studentgroups/societies/chinese/"
+        },
+        "international": {
+          "name": "International Student Team",
+          "url": "https://intranet.birmingham.ac.uk/student/international/services/index.aspx"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.birmingham.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007795,
+      "name": "University of Leeds",
+      "aliases": [
+        "Leeds",
+        "Leeds University"
+      ],
+      "city": "Leeds",
+      "state": "UK",
+      "address": "University of Leeds, Woodhouse Lane, Leeds LS2 9JT, United Kingdom",
+      "website": "https://www.leeds.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Vice-Chancellor and President’s Office",
+          "url": "https://www.leeds.ac.uk/university-executive/dir-record/profiles/22832/professor-shearer-west",
+          "email": "shearer.west@leeds.ac.uk",
+          "leader": {
+            "name": "Shearer West",
+            "greeting": "Vice-Chancellor West",
+            "source": "https://www.leeds.ac.uk/university-executive/dir-record/profiles/22832/professor-shearer-west"
+          }
+        },
+        "provost": {
+          "name": "Provost and Deputy Vice-Chancellor",
+          "url": "https://www.leeds.ac.uk/senior-lay-officers-executive",
+          "leader": {
+            "name": "Hai Sui Yu",
+            "greeting": "Provost Yu",
+            "source": "https://www.leeds.ac.uk/senior-lay-officers-executive"
+          }
+        },
+        "student": {
+          "name": "Pro-Vice-Chancellor for Student Education and Experience",
+          "url": "https://www.leeds.ac.uk/senior-lay-officers-executive",
+          "leader": {
+            "name": "Wendy Robinson",
+            "greeting": "Pro-Vice-Chancellor Robinson",
+            "source": "https://www.leeds.ac.uk/senior-lay-officers-executive"
+          }
+        },
+        "counseling": {
+          "name": "Student Counselling and Wellbeing",
+          "url": "https://students.leeds.ac.uk/counselling-wellbeing-support"
+        },
+        "community": {
+          "name": "Leeds University Union cultural societies",
+          "url": "https://engage.luu.org.uk/groups/Culture"
+        },
+        "international": {
+          "name": "International Student Office",
+          "url": "https://www.leeds.ac.uk/international-students/doc/international-students-contact-us"
+        },
+        "reporting": {
+          "name": "Reporting harassment and misconduct",
+          "url": "https://students.leeds.ac.uk/harassment-misconduct-disclosing/doc/formal-reporting-routes"
+        }
+      }
+    },
+    {
+      "id": 10007850,
+      "name": "University of Bath",
+      "aliases": [
+        "Bath",
+        "Bath University"
+      ],
+      "city": "Bath",
+      "state": "UK",
+      "address": "Claverton Down, Bath BA2 7AY, United Kingdom",
+      "website": "https://www.bath.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Vice-Chancellor’s Office",
+          "url": "https://www.bath.ac.uk/person/1",
+          "email": "vice-chancellor@bath.ac.uk",
+          "leader": {
+            "name": "Phil Taylor",
+            "greeting": "Vice-Chancellor Taylor",
+            "source": "https://www.bath.ac.uk/offices/vice-chancellors-office/"
+          }
+        },
+        "provost": {
+          "name": "Deputy Vice-Chancellor and Provost",
+          "url": "https://www.bath.ac.uk/offices/vice-chancellors-office/",
+          "leader": {
+            "name": "Marcus Munafò",
+            "greeting": "Provost Munafò",
+            "source": "https://www.bath.ac.uk/offices/vice-chancellors-office/"
+          }
+        },
+        "student": {
+          "name": "Pro-Vice-Chancellor for Student Experience and Sport",
+          "url": "https://www.bath.ac.uk/offices/vice-chancellors-office/",
+          "leader": {
+            "name": "Cassie Wilson",
+            "greeting": "Pro-Vice-Chancellor Wilson",
+            "source": "https://www.bath.ac.uk/offices/vice-chancellors-office/"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health and Wellbeing Service",
+          "url": "https://www.bath.ac.uk/guides/mental-health-wellbeing-service/"
+        },
+        "community": {
+          "name": "Bath Association of British and Chinese University Students",
+          "url": "https://www.thesubath.com/abacus/?skin=VirtualFair2020&template=Fair+Group"
+        },
+        "international": {
+          "name": "Student Immigration Service",
+          "url": "https://www.bath.ac.uk/teams/student-immigration-service/"
+        },
+        "reporting": {
+          "name": "Support and Report",
+          "url": "https://www.bath.ac.uk/campaigns/support-and-report/"
+        }
+      }
+    },
+    {
+      "id": 10007814,
+      "name": "Cardiff University",
+      "aliases": [
+        "Cardiff",
+        "University of Cardiff",
+        "Prifysgol Caerdydd"
+      ],
+      "city": "Cardiff",
+      "state": "UK",
+      "address": "Main Building, Park Place, Cardiff CF10 3AT, United Kingdom",
+      "website": "https://www.cardiff.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.cardiff.ac.uk/about/organisation/university-executive-board",
+          "leader": {
+            "name": "Wendy Larner",
+            "greeting": "Vice-Chancellor Larner",
+            "source": "https://www.cardiff.ac.uk/about/organisation/university-executive-board"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Deputy Vice-Chancellor",
+          "url": "https://www.cardiff.ac.uk/about/organisation/university-executive-board/deputy-vice-chancellor",
+          "email": "deputyvc@cardiff.ac.uk",
+          "leader": {
+            "name": "Damian Walford Davies",
+            "greeting": "Provost Walford Davies",
+            "source": "https://www.cardiff.ac.uk/about/organisation/university-executive-board/deputy-vice-chancellor"
+          }
+        },
+        "student": {
+          "name": "Pro Vice-Chancellor for Education and Student Experience",
+          "url": "https://www.cardiff.ac.uk/about/organisation/university-executive-board",
+          "leader": {
+            "name": "Mandy Tonks",
+            "greeting": "Pro Vice-Chancellor Tonks",
+            "source": "https://www.cardiff.ac.uk/about/organisation/university-executive-board"
+          }
+        },
+        "counseling": {
+          "name": "Counselling, Wellbeing and Mental Health",
+          "url": "https://www.cardiff.ac.uk/study/student-life/student-support/counselling-and-wellbeing"
+        },
+        "community": {
+          "name": "Cardiff University Chinese Society",
+          "url": "https://www.cardiffstudents.com/activities/society/scss/"
+        },
+        "international": {
+          "name": "International Student Visa Support",
+          "url": "https://www.cardiff.ac.uk/study/student-life/student-support/international-student-support"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.cardiff.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10005343,
+      "name": "Queen’s University Belfast",
+      "aliases": [
+        "QUB",
+        "Queen's Belfast",
+        "Queens University Belfast",
+        "The Queen's University of Belfast"
+      ],
+      "city": "Belfast",
+      "state": "UK",
+      "address": "University Road, Belfast BT7 1NN, United Kingdom",
+      "website": "https://www.qub.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.qub.ac.uk/about/Leadership-and-structure/president-and-vice-chancellor/",
+          "email": "vc.pa@qub.ac.uk",
+          "leader": {
+            "name": "Ian Greer",
+            "greeting": "President Greer",
+            "source": "https://www.qub.ac.uk/about/Leadership-and-structure/president-and-vice-chancellor/"
+          }
+        },
+        "provost": {
+          "name": "Provost and Deputy Vice-Chancellor",
+          "url": "https://www.qub.ac.uk/about/Leadership-and-structure/Faculties-and-Schools/Arts-Humanities-and-Social-Sciences/",
+          "email": "provost.ea@qub.ac.uk",
+          "leader": {
+            "name": "Richard Miles",
+            "greeting": "Provost Miles",
+            "source": "https://www.qub.ac.uk/sites/StaffGateway/News/NewsArchive/2026/institute-peace-security-justice-marks-ten-years-research-impact.html"
+          }
+        },
+        "student": {
+          "name": "Pro-Vice-Chancellor for Education and Students",
+          "url": "https://www.qub.ac.uk/about/Leadership-and-structure/",
+          "leader": {
+            "name": "Judith Williams",
+            "greeting": "Pro-Vice-Chancellor Williams",
+            "source": "https://www.qub.ac.uk/about/Leadership-and-structure/"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellbeing Service",
+          "url": "https://www.qub.ac.uk/directorates/sgc/wellbeing/"
+        },
+        "international": {
+          "name": "Immigration Support Service",
+          "url": "https://www.qub.ac.uk/sites/iss/"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.qub.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007803,
+      "name": "University of St Andrews",
+      "aliases": [
+        "St Andrews",
+        "St Andrews University",
+        "Saint Andrews University",
+        "University of Saint Andrews"
+      ],
+      "city": "St Andrews",
+      "state": "UK",
+      "address": "College Gate, North Street, St Andrews KY16 9AJ, United Kingdom",
+      "website": "https://www.st-andrews.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Principal’s Office",
+          "url": "https://www.st-andrews.ac.uk/about/governance/principal/contact/",
+          "email": "principal@st-andrews.ac.uk",
+          "leader": {
+            "name": "Sally Mapstone",
+            "greeting": "Principal Mapstone",
+            "source": "https://www.st-andrews.ac.uk/about/governance/principal/principals-office/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Deputy Principal",
+          "url": "https://www.st-andrews.ac.uk/about/governance/principal/principals-office/",
+          "leader": {
+            "name": "Brad MacKay",
+            "greeting": "Professor MacKay",
+            "source": "https://www.st-andrews.ac.uk/about/governance/principal/principals-office/"
+          }
+        },
+        "student": {
+          "name": "Vice-Principal Education (Proctor)",
+          "url": "https://www.st-andrews.ac.uk/about/governance/principal/principals-office/",
+          "leader": {
+            "name": "Clare Peddie",
+            "greeting": "Professor Peddie",
+            "source": "https://www.st-andrews.ac.uk/about/governance/principal/principals-office/"
+          }
+        },
+        "counseling": {
+          "name": "Student Services Wellbeing Support",
+          "url": "https://www.st-andrews.ac.uk/guides/support-wellbeing/"
+        },
+        "community": {
+          "name": "Students’ Association cultural societies",
+          "url": "https://www.yourunion.net/activities/societies/"
+        },
+        "international": {
+          "name": "Student Immigration Service",
+          "url": "https://www.st-andrews.ac.uk/study/support/international-students/"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.st-andrews.ac.uk/"
+        }
+      }
+    },
+    {
+      "id": 10007154,
+      "name": "University of Nottingham",
+      "aliases": [
+        "Nottingham",
+        "Nottingham University",
+        "UoN Nottingham"
+      ],
+      "city": "Nottingham",
+      "state": "UK",
+      "address": "University Park, Nottingham NG7 2RD, United Kingdom",
+      "website": "https://www.nottingham.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.nottingham.ac.uk/about/structure/university-executive-board/university-executive-board.aspx",
+          "leader": {
+            "name": "Jane Norman",
+            "greeting": "Vice-Chancellor Norman",
+            "source": "https://www.nottingham.ac.uk/about/structure/university-executive-board/university-executive-board.aspx"
+          }
+        },
+        "provost": {
+          "name": "Provost and Deputy Vice-Chancellor",
+          "url": "https://www.nottingham.ac.uk/about/structure/university-executive-board/university-executive-board.aspx",
+          "leader": {
+            "name": "Sam Kingman",
+            "greeting": "Provost Kingman",
+            "source": "https://www.nottingham.ac.uk/about/structure/university-executive-board/university-executive-board.aspx"
+          }
+        },
+        "student": {
+          "name": "Pro-Vice-Chancellor for Education and Student Experience",
+          "url": "https://www.nottingham.ac.uk/educational-excellence/useful-contacts/index.aspx",
+          "email": "Katherine.Linehan@nottingham.ac.uk",
+          "leader": {
+            "name": "Katherine Linehan",
+            "greeting": "Pro-Vice-Chancellor Linehan",
+            "source": "https://www.nottingham.ac.uk/educational-excellence/useful-contacts/index.aspx"
+          }
+        },
+        "counseling": {
+          "name": "University Counselling Service",
+          "url": "https://www.nottingham.ac.uk/studentservices/wellbeing/counselling.aspx"
+        },
+        "community": {
+          "name": "Nottingham Association of British and Chinese University Students",
+          "url": "https://su.nottingham.ac.uk/activities/view/abacus/home"
+        },
+        "international": {
+          "name": "Immigration Advice Service",
+          "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/visa-help/adviser.aspx"
+        },
+        "reporting": {
+          "name": "Report + Support",
+          "url": "https://reportandsupport.nottingham.ac.uk/"
         }
       }
     }
@@ -9764,6 +10814,14 @@
       "when": "Sun, Dec 13 · 1:00–5:00 PM GMT",
       "address": "Assemble near the U.S. Embassy, Nine Elms Lane; vigil at Richmond Terrace, Whitehall",
       "url": "https://www.eventbrite.co.uk/e/justice-for-jacky-london-memorial-march-stop-asian-hate-tickets-2006254041846",
+      "expires": "2026-12-14T00:00:00Z"
+    },
+    "manchester-memorial-vigil": {
+      "title": "Manchester memorial vigil for Jacky Liang",
+      "city": "Manchester, UK",
+      "when": "Sun, Dec 13 · 1:00–3:00 PM GMT",
+      "address": "St Peter’s Square, outside Manchester Central Library, M2 5PD",
+      "url": "https://livinintheuk.com/archives/19210/jacky-liang-london-manchester-memorials/",
       "expires": "2026-12-14T00:00:00Z"
     }
   }
