@@ -18,11 +18,15 @@ const draftStatus = document.getElementById('school-copy-status');
 const senderName = document.getElementById('school-sender-name');
 const senderAffiliation = document.getElementById('school-sender-affiliation');
 const senderEmail = document.getElementById('school-sender-email');
+const requestForm = document.getElementById('school-request');
+const requestName = document.getElementById('school-request-name');
+const requestStatus = document.getElementById('school-request-status');
 
 const organizerUrl = 'https://www.ucausa.org/national-rally';
 const vigilWeekendEnd = Date.parse('2026-12-14T12:00:00Z');
 const subject = 'Request for a university acknowledgment of Jacky Jie Cai Liang and support for students';
 const contactRoles = ['president', 'provost', 'student'];
+const greetingList = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
 const nameConnectors = new Set(['of', 'the', 'at', 'and']);
 const resourceRequests = {
   counseling: ['Counseling and crisis support', 'including culturally responsive counseling or support groups'],
@@ -128,6 +132,9 @@ function updateDraft() {
   if (cc) recipientLines.push(`Cc: ${cc}`);
   recipientLines.push(`Subject: ${subject}`);
 
+  const namedLeaders = [...new Set(contactRoles.map(role => offices[role]?.leader?.greeting).filter(Boolean))];
+  const greeting = namedLeaders.length ? greetingList.format(namedLeaders) : `${name} leadership`;
+
   const resources = Object.entries(resourceRequests).map(([role, [fallback, purpose]]) => {
     const resource = offices[role];
     const nameAndLink = resource ? `${resource.name} (${resource.url})` : fallback;
@@ -142,7 +149,7 @@ function updateDraft() {
     eventRequest = `Please also consider sharing any local National Jacky Liang Day vigils or remembrance gatherings listed by United Chinese Americans (${organizerUrl}).`;
   }
 
-  const body = `Dear ${name} leadership,
+  const body = `Dear ${greeting},
 
 I’m part of the ${name} community, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
 
@@ -187,7 +194,10 @@ function selectSchool(school) {
   const mailingOffices = contactRoles.filter(role => offices[role]?.email);
   for (const role of [...contactRoles, 'community']) {
     const office = offices[role];
-    if (office) listLink(contactsList, office.name, office.url, office.email || 'Official office page');
+    if (office) {
+      const label = office.leader ? `${office.leader.name}, ${office.name}` : office.name;
+      listLink(contactsList, label, office.url, office.email || 'Official office page');
+    }
   }
   listLink(contactsList, `${school.name} official website`, school.website);
   for (const role of ['counseling', 'international', 'reporting']) {
@@ -242,7 +252,50 @@ document.addEventListener('click', event => {
 });
 document.getElementById('school-fields').addEventListener('input', updateDraft);
 
+requestForm.addEventListener('submit', async event => {
+  event.preventDefault();
+  const schoolName = requestName.value.trim();
+  const matches = directory.filter(school => school.searchNames.includes(normalizeSearch(schoolName)));
+  if (matches.length === 1) {
+    requestStatus.textContent = 'This school is already listed. Here is your campus draft.';
+    selectSchool(matches[0]);
+    return;
+  }
+  if (matches.length > 1) {
+    queryInput.value = schoolName;
+    showMatches();
+    queryInput.focus();
+    requestStatus.textContent = 'Several campuses match. Choose your campus from the search results above.';
+    return;
+  }
+
+  const button = requestForm.querySelector('button');
+  if (button.disabled) return;
+  button.disabled = true;
+  requestStatus.textContent = 'Submitting school request…';
+  try {
+    const response = await fetch('/api/school-request', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ schoolName }),
+    });
+    if (response.status === 400) {
+      requestStatus.textContent = 'Enter the school name and, if needed, its city.';
+    } else if (response.ok) {
+      requestForm.reset();
+      requestStatus.textContent = 'Request received. You can use the general email template or agent prompt while we check the school details.';
+    } else {
+      throw new Error('School request failed');
+    }
+  } catch {
+    requestStatus.textContent = 'Couldn’t submit your request. Try again or use the options below.';
+  } finally {
+    button.disabled = false;
+  }
+});
+
 finder.hidden = false;
+requestForm.hidden = false;
 fetch('campus-directory.json')
   .then(response => {
     if (!response.ok) throw new Error('Could not load the campus directory');

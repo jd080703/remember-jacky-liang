@@ -73,6 +73,8 @@
     .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.2rem; margin-top: 1.2rem; }
     .outreach-fallback { margin-top: .85rem; }
     .outreach-fallback-label { color: #becac3; font-size: .84rem; }
+    .school-request-form { margin: .5rem 0 .65rem; }
+    .school-request-status { margin: .35rem 0 0; color: #e1ebe3; font-size: .84rem; }
     .outreach-fallback .actions { margin-top: .2rem; }
     .button { display: inline-flex; min-height: 2.75rem; padding: .52rem .95rem; justify-content: center; align-items: center; border: 1px solid transparent; border-radius: .28rem; font-size: .94rem; font-weight: 650; text-decoration: none; cursor: pointer; }
     .button-bright { background: var(--gold); color: #292b1e; }
@@ -244,7 +246,14 @@
           </div>
         </div>
         <div class="outreach-fallback">
-          <p class="outreach-fallback-label">Can’t find your school?</p>
+          <p class="outreach-fallback-label" id="school-request-label">Can’t find your school?</p>
+          <form class="school-search school-request-form" id="school-request" aria-labelledby="school-request-label" hidden>
+            <div class="school-search-row">
+              <input id="school-request-name" name="school" type="text" aria-label="School name and campus city if needed" placeholder="School name (and city if needed)" required minlength="2" maxlength="120">
+              <button class="button share-trigger" type="submit">Request school</button>
+            </div>
+            <p class="school-request-status" id="school-request-status" role="status"></p>
+          </form>
           <div class="actions">
             <a class="secondary-link" href="#agent-prompt">Use the agent prompt</a>
             <a class="secondary-link" href="#email-template">Use the email template</a>

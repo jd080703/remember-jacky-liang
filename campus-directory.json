@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 149,
+  "schoolCount": 161,
   "schools": [
     {
       "id": 186380,
@@ -77,12 +77,22 @@
         "president": {
           "name": "Office of the President",
           "url": "https://president.gatech.edu/",
-          "email": "president@gatech.edu"
+          "email": "president@gatech.edu",
+          "leader": {
+            "name": "Timothy C. Lieuwen",
+            "greeting": "President Lieuwen",
+            "source": "https://www.gatech.edu/about/leadership"
+          }
         },
         "provost": {
           "name": "Provost's Office",
           "url": "https://provost.gatech.edu/contact",
-          "email": "provost@gatech.edu"
+          "email": "provost@gatech.edu",
+          "leader": {
+            "name": "Raheem Beyah",
+            "greeting": "Provost Beyah",
+            "source": "https://www.gatech.edu/about/leadership"
+          }
         },
         "student": {
           "name": "Dean of Students",
@@ -124,12 +134,22 @@
         "president": {
           "name": "Office of the Chancellor",
           "url": "https://chancellor.berkeley.edu/our-departments",
-          "email": "chancellor@berkeley.edu"
+          "email": "chancellor@berkeley.edu",
+          "leader": {
+            "name": "Rich Lyons",
+            "greeting": "Chancellor Lyons",
+            "source": "https://www.berkeley.edu/about/leadership/"
+          }
         },
         "provost": {
           "name": "Office of the Executive Vice Chancellor and Provost",
           "url": "https://evcp.berkeley.edu/depts/reducing-bureaucracy",
-          "email": "evcp@berkeley.edu"
+          "email": "evcp@berkeley.edu",
+          "leader": {
+            "name": "Benjamin Hermalin",
+            "greeting": "Provost Hermalin",
+            "source": "https://www.berkeley.edu/about/leadership/"
+          }
         },
         "student": {
           "name": "Office of the Associate Vice Chancellor and Dean of Students",
@@ -296,7 +316,12 @@
         "president": {
           "name": "UCLA Office of the Chancellor",
           "url": "https://chancellor.ucla.edu/contact",
-          "email": "chancellor@ucla.edu"
+          "email": "chancellor@ucla.edu",
+          "leader": {
+            "name": "Julio Frenk",
+            "greeting": "Chancellor Frenk",
+            "source": "https://www.ucla.edu/about/leadership"
+          }
         },
         "student": {
           "name": "Office of the Dean of Students",
@@ -314,6 +339,15 @@
         "reporting": {
           "name": "Civil Rights Office",
           "url": "https://civilrights.ucla.edu/supportive-measures/accommodations"
+        },
+        "provost": {
+          "name": "Office of the Executive Vice Chancellor and Provost",
+          "url": "https://evcp.ucla.edu/",
+          "leader": {
+            "name": "Darnell Hunt",
+            "greeting": "Provost Hunt",
+            "source": "https://www.ucla.edu/about/leadership"
+          }
         }
       }
     },
@@ -336,17 +370,32 @@
         "president": {
           "name": "The University of Texas at Austin Office of the President",
           "url": "https://president.utexas.edu/",
-          "email": "president@utexas.edu"
+          "email": "president@utexas.edu",
+          "leader": {
+            "name": "Jim Davis",
+            "greeting": "President Davis",
+            "source": "https://www.utexas.edu/about/leadership"
+          }
         },
         "provost": {
           "name": "Staff, units and programs within the Office of the Executive Vice President and Provost",
           "url": "https://provost.utexas.edu/directory/",
-          "email": "provost.office@utexas.edu"
+          "email": "provost.office@utexas.edu",
+          "leader": {
+            "name": "William Inboden",
+            "greeting": "Provost Inboden",
+            "source": "https://www.utexas.edu/about/leadership"
+          }
         },
         "student": {
-          "name": "Student Life",
-          "url": "https://studentlife.utexas.edu/",
-          "email": "studentlife@austin.utexas.edu"
+          "name": "Texas Student Experience",
+          "url": "https://www.utexas.edu/about/leadership",
+          "email": "miguelw@austin.utexas.edu",
+          "leader": {
+            "name": "Miguel Wasielewski",
+            "greeting": "Vice President Wasielewski",
+            "source": "https://www.utexas.edu/about/leadership"
+          }
         },
         "counseling": {
           "name": "Virtual Mental Health Services",
@@ -381,16 +430,31 @@
         "president": {
           "name": "Office of the President",
           "url": "https://www.washington.edu/president/",
-          "email": "president@uw.edu"
+          "email": "president@uw.edu",
+          "leader": {
+            "name": "Robert J. Jones",
+            "greeting": "President Jones",
+            "source": "https://www.washington.edu/leadership/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://www.washington.edu/leadership/",
-          "email": "provost@uw.edu"
+          "email": "provost@uw.edu",
+          "leader": {
+            "name": "Tricia R. Serio",
+            "greeting": "Provost Serio",
+            "source": "https://www.washington.edu/leadership/"
+          }
         },
         "student": {
-          "name": "Vice Chancellor for Student Affairs",
-          "url": "https://www.tacoma.washington.edu/student-affairs/vc"
+          "name": "Division of Student Life",
+          "url": "https://studentlife.uw.edu/",
+          "leader": {
+            "name": "Denzil J. Suite",
+            "greeting": "Vice President Suite",
+            "source": "https://www.washington.edu/leadership/"
+          }
         },
         "counseling": {
           "name": "[Button: UW Counseling Center for an individual]",
@@ -487,12 +551,22 @@
         "president": {
           "name": "Office of the Chancellor",
           "url": "https://chancellor.illinois.edu/",
-          "email": "chancellor@illinois.edu"
+          "email": "chancellor@illinois.edu",
+          "leader": {
+            "name": "Charles L. Isbell Jr.",
+            "greeting": "Chancellor Isbell",
+            "source": "https://chancellor.illinois.edu/about/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.illinois.edu/",
-          "email": "provost@illinois.edu"
+          "email": "provost@illinois.edu",
+          "leader": {
+            "name": "John Coleman",
+            "greeting": "Provost Coleman",
+            "source": "https://provost.illinois.edu/about/about-the-provost/"
+          }
         },
         "student": {
           "name": "Student Affairs",
@@ -629,6 +703,24 @@
         "reporting": {
           "name": "Bias Incident Reporting Form",
           "url": "https://www.law.nyu.edu/students/community-access-leadership/bias-incident-reporting-form"
+        },
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.nyu.edu/about/leadership-university-administration/office-of-the-president.html",
+          "leader": {
+            "name": "Linda G. Mills",
+            "greeting": "President Mills",
+            "source": "https://nyuad.nyu.edu/en/about/leadership-and-people/nyu-new-york-leadership.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.nyu.edu/about/leadership-university-administration/office-of-the-provost.html",
+          "leader": {
+            "name": "Georgina Dopico",
+            "greeting": "Provost Dopico",
+            "source": "https://steinhardt.nyu.edu/news/nyu-steinhardts-julia-wolfe-named-nyu-university-professor"
+          }
         }
       }
     },
@@ -685,17 +777,32 @@
         "president": {
           "name": "Office of the President",
           "url": "https://www.president.usc.edu/",
-          "email": "president@usc.edu"
+          "email": "president@usc.edu",
+          "leader": {
+            "name": "Beong-Soo Kim",
+            "greeting": "President Kim",
+            "source": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
-          "url": "https://www.provost.usc.edu/a-message-from-interim-provost-elizabeth-graddy/",
-          "email": "uscprovost@usc.edu"
+          "url": "https://www.provost.usc.edu/",
+          "email": "uscprovost@usc.edu",
+          "leader": {
+            "name": "David Madigan",
+            "greeting": "Provost Madigan",
+            "source": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/"
+          }
         },
         "student": {
           "name": "Student Life",
           "url": "https://studentlife.usc.edu/",
-          "email": "studentlife@usc.edu"
+          "email": "studentlife@usc.edu",
+          "leader": {
+            "name": "Monique S. Allard",
+            "greeting": "Vice President Allard",
+            "source": "https://www.usc.edu/we-are-usc/the-university/leadership/senior-administration/"
+          }
         },
         "counseling": {
           "name": "USC Counseling & Mental Health Services",
@@ -825,12 +932,21 @@
       "offices": {
         "provost": {
           "name": "U-M Office of the Provost",
-          "url": "https://provost.umich.edu/"
+          "url": "https://provost.umich.edu/",
+          "leader": {
+            "name": "Laurie McCauley",
+            "greeting": "Provost McCauley",
+            "source": "https://regents.umich.edu/governance/university-leadership/"
+          }
         },
         "student": {
-          "name": "Dean of Students Office",
-          "url": "https://deanofstudents.umich.edu/",
-          "email": "deanofstudents@umich.edu"
+          "name": "Student Life",
+          "url": "https://studentlife.umich.edu/",
+          "leader": {
+            "name": "Martino Harmon",
+            "greeting": "Vice President Harmon",
+            "source": "https://regents.umich.edu/governance/university-leadership/"
+          }
         },
         "counseling": {
           "name": "Counseling & Psychological Services",
@@ -843,6 +959,15 @@
         "reporting": {
           "name": "Equity, Civil Rights, and Title IX Offices",
           "url": "https://report.ecrt.umich.edu/"
+        },
+        "president": {
+          "name": "Office of the President",
+          "url": "https://president.umich.edu/",
+          "leader": {
+            "name": "C. Cybele Raver",
+            "greeting": "President Raver",
+            "source": "https://regents.umich.edu/governance/university-leadership/"
+          }
         }
       }
     },
@@ -1354,17 +1479,32 @@
         "president": {
           "name": "Office of the President",
           "url": "https://www.bu.edu/president/about-the-office/contact-us/",
-          "email": "president@bu.edu"
+          "email": "president@bu.edu",
+          "leader": {
+            "name": "Melissa Gilliam",
+            "greeting": "President Gilliam",
+            "source": "https://www.bu.edu/about/admin/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://www.bu.edu/provost/",
-          "email": "provost@bu.edu"
+          "email": "provost@bu.edu",
+          "leader": {
+            "name": "Colin Duckett",
+            "greeting": "Provost Duckett",
+            "source": "https://www.bu.edu/about/admin/"
+          }
         },
         "student": {
           "name": "Dean of Students",
           "url": "https://www.bu.edu/dos/connect/",
-          "email": "dos@bu.edu"
+          "email": "dos@bu.edu",
+          "leader": {
+            "name": "Jason Campbell-Foster",
+            "greeting": "Dean Campbell-Foster",
+            "source": "https://www.bu.edu/about/admin/"
+          }
         },
         "international": {
           "name": "Global Services : TechWeb : Boston University",
@@ -1464,11 +1604,21 @@
         "president": {
           "name": "Office of the President",
           "url": "https://president.upenn.edu/",
-          "email": "president@upenn.edu"
+          "email": "president@upenn.edu",
+          "leader": {
+            "name": "Larry Jameson",
+            "greeting": "President Jameson",
+            "source": "https://www.upenn.edu/about/trustees-and-administration"
+          }
         },
         "provost": {
-          "name": "Provost’s Councils",
-          "url": "https://provost.upenn.edu/who-we-are/provost-councils/"
+          "name": "Office of the Provost",
+          "url": "https://provost.upenn.edu/",
+          "leader": {
+            "name": "John L. Jackson, Jr.",
+            "greeting": "Provost Jackson",
+            "source": "https://www.upenn.edu/about/trustees-and-administration"
+          }
         },
         "counseling": {
           "name": "Student Health and Counseling",
@@ -1481,6 +1631,15 @@
         "reporting": {
           "name": "Equal Opportunity Policies and Resources",
           "url": "https://centerforcivilrights.upenn.edu/policies/equal-opportunity"
+        },
+        "student": {
+          "name": "University Life",
+          "url": "https://universitylife.upenn.edu/administrative-team-2/",
+          "leader": {
+            "name": "Hikaru “Karu” Kozuma",
+            "greeting": "Vice Provost Kozuma",
+            "source": "https://universitylife.upenn.edu/administrative-team-2/"
+          }
         }
       }
     },
@@ -1572,17 +1731,32 @@
         "president": {
           "name": "Office of the President",
           "url": "https://president.cornell.edu/",
-          "email": "president@cornell.edu"
+          "email": "president@cornell.edu",
+          "leader": {
+            "name": "Michael I. Kotlikoff",
+            "greeting": "President Kotlikoff",
+            "source": "https://courses.cornell.edu/general-information/university-officials-academic-leadership/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.cornell.edu/",
-          "email": "provost@cornell.edu"
+          "email": "provost@cornell.edu",
+          "leader": {
+            "name": "Kavita Bala",
+            "greeting": "Provost Bala",
+            "source": "https://courses.cornell.edu/general-information/university-officials-academic-leadership/"
+          }
         },
         "student": {
           "name": "Office of the Dean of Students",
           "url": "https://scl.cornell.edu/sub/DOS",
-          "email": "dean_of_students@cornell.edu"
+          "email": "dean_of_students@cornell.edu",
+          "leader": {
+            "name": "Marla Love",
+            "greeting": "Dean Love",
+            "source": "https://scl.cornell.edu/sub/sub/about-scl/meet-leadership/marla-love"
+          }
         },
         "counseling": {
           "name": "Individual Counseling",
@@ -1859,16 +2033,31 @@
       "offices": {
         "president": {
           "name": "Office of the President",
-          "url": "https://president.jhu.edu/contact-us/"
+          "url": "https://president.jhu.edu/contact-us/",
+          "leader": {
+            "name": "Ronald J. Daniels",
+            "greeting": "President Daniels",
+            "source": "https://president.jhu.edu/university-leadership/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
-          "url": "https://provost.jhu.edu/offices/"
+          "url": "https://provost.jhu.edu/offices/",
+          "leader": {
+            "name": "Lainie Rutkow",
+            "greeting": "Provost Rutkow",
+            "source": "https://president.jhu.edu/university-leadership/"
+          }
         },
         "student": {
           "name": "Vice Provost for Student Affairs",
           "url": "https://students.jhu.edu/vice-provost-for-student-affairs/",
-          "email": "studentaffairs@jhu.edu"
+          "email": "studentaffairs@jhu.edu",
+          "leader": {
+            "name": "Rachelle Hernandez",
+            "greeting": "Vice Provost Hernandez",
+            "source": "https://students.jhu.edu/vice-provost-for-student-affairs/"
+          }
         },
         "counseling": {
           "name": "Mental Health Services Updates",
@@ -1897,12 +2086,22 @@
         "president": {
           "name": "Office of the Chancellor",
           "url": "https://chancellor.wisc.edu/",
-          "email": "chancellor@wisc.edu"
+          "email": "chancellor@wisc.edu",
+          "leader": {
+            "name": "Eric Wilcots",
+            "greeting": "Chancellor Wilcots",
+            "source": "https://www.wisc.edu/about/leadership/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.wisc.edu/",
-          "email": "provost@provost.wisc.edu"
+          "email": "provost@provost.wisc.edu",
+          "leader": {
+            "name": "John Zumbrunnen",
+            "greeting": "Provost Zumbrunnen",
+            "source": "https://www.wisc.edu/about/leadership/"
+          }
         },
         "student": {
           "name": "Student Affairs",
@@ -2146,11 +2345,23 @@
       "offices": {
         "president": {
           "name": "Office of the President",
-          "url": "https://www.harvard.edu/president/"
+          "url": "https://www.harvard.edu/president/contact/",
+          "email": "president@harvard.edu",
+          "leader": {
+            "name": "Alan M. Garber",
+            "greeting": "President Garber",
+            "source": "https://www.harvard.edu/about/leadership-and-governance/officers-and-deans/"
+          }
         },
         "provost": {
-          "name": "Academic Affairs",
-          "url": "https://www.fas.harvard.edu/academic-affairs"
+          "name": "Office of the Provost",
+          "url": "https://provost.harvard.edu/pages/contact",
+          "email": "provostsoffice@harvard.edu",
+          "leader": {
+            "name": "John F. Manning",
+            "greeting": "Provost Manning",
+            "source": "https://www.harvard.edu/about/leadership-and-governance/officers-and-deans/"
+          }
         },
         "student": {
           "name": "Student Affairs",
@@ -2180,18 +2391,33 @@
       ],
       "offices": {
         "president": {
-          "name": "Office of the President: Thomas Bailey",
-          "url": "https://www.tc.columbia.edu/president/",
-          "email": "presidentsoffice@tc.columbia.edu"
+          "name": "Office of the President",
+          "url": "https://president.columbia.edu/",
+          "leader": {
+            "name": "Jennifer L. Mnookin",
+            "greeting": "President Mnookin",
+            "source": "https://provost.columbia.edu/index.php/news/welcome-back-updates-provost-start-academic-year"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.columbia.edu/content/contact-us-0",
-          "email": "provost@columbia.edu"
+          "email": "provost@columbia.edu",
+          "leader": {
+            "name": "Angela V. Olinto",
+            "greeting": "Provost Olinto",
+            "source": "https://president.columbia.edu/university-leadership"
+          }
         },
         "student": {
-          "name": "MS Student Affairs To-Do Items",
-          "url": "https://academics.business.columbia.edu/admitted/ms/student-affairs"
+          "name": "University Life",
+          "url": "https://universitylife.columbia.edu/directory",
+          "email": "universitylife@columbia.edu",
+          "leader": {
+            "name": "Melanie J. Bernitz",
+            "greeting": "Executive Vice President Bernitz",
+            "source": "https://president.columbia.edu/university-leadership"
+          }
         },
         "counseling": {
           "name": "Counseling and Psychological Services at Columbia University",
@@ -2514,17 +2740,32 @@
         "president": {
           "name": "Office of the President",
           "url": "https://president.stanford.edu/contact",
-          "email": "president@stanford.edu"
+          "email": "president@stanford.edu",
+          "leader": {
+            "name": "Jonathan Levin",
+            "greeting": "President Levin",
+            "source": "https://www.stanford.edu/about/leadership-and-governance"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.stanford.edu/contact",
-          "email": "provost@stanford.edu"
+          "email": "provost@stanford.edu",
+          "leader": {
+            "name": "Jenny Martinez",
+            "greeting": "Provost Martinez",
+            "source": "https://www.stanford.edu/about/leadership-and-governance"
+          }
         },
         "student": {
           "name": "Dean of Students",
           "url": "https://deanofstudents.stanford.edu/",
-          "email": "deanofstudents@stanford.edu"
+          "email": "deanofstudents@stanford.edu",
+          "leader": {
+            "name": "Mona Hicks",
+            "greeting": "Dean Hicks",
+            "source": "https://deanofstudents.stanford.edu/people/mona-hicks-hicks"
+          }
         },
         "counseling": {
           "name": "Counseling and Psychological Services (CAPS)",
@@ -2653,15 +2894,30 @@
       "offices": {
         "president": {
           "name": "Homepage : Office of the Chancellor : UMass Amherst",
-          "url": "https://www.umass.edu/chancellor/homepage"
+          "url": "https://www.umass.edu/chancellor/homepage",
+          "leader": {
+            "name": "Javier Reyes",
+            "greeting": "Chancellor Reyes",
+            "source": "https://www.umass.edu/chancellor/about/meet-the-chancellor"
+          }
         },
         "provost": {
           "name": "Office of the Provost : Office of the Provost : UMass Amherst",
-          "url": "https://www.umass.edu/provost/"
+          "url": "https://www.umass.edu/provost/",
+          "leader": {
+            "name": "Fouad Abd-El-Khalick",
+            "greeting": "Provost Abd-El-Khalick",
+            "source": "https://www.umass.edu/chancellor/about/leadership-team"
+          }
         },
         "student": {
           "name": "Departments and Services : Student Affairs : UMass Amherst",
-          "url": "https://www.umass.edu/student-life/about/departments-and-services"
+          "url": "https://www.umass.edu/student-life/about/departments-and-services",
+          "leader": {
+            "name": "Shelly Perdomo-Ahmed",
+            "greeting": "Vice Chancellor Perdomo-Ahmed",
+            "source": "https://www.umass.edu/chancellor/about/leadership-team"
+          }
         },
         "counseling": {
           "name": "HOME : Center for Counseling and Psychological Health : UMass Amherst",
@@ -2691,17 +2947,32 @@
         "president": {
           "name": "Contact: Office of the President",
           "url": "https://www.northwestern.edu/president/contact/",
-          "email": "nupresident@northwestern.edu"
+          "email": "nupresident@northwestern.edu",
+          "leader": {
+            "name": "Mung Chiang",
+            "greeting": "President Chiang",
+            "source": "https://www.northwestern.edu/about/university-leadership/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://www.northwestern.edu/provost/",
-          "email": "officeoftheprovost@northwestern.edu"
+          "email": "officeoftheprovost@northwestern.edu",
+          "leader": {
+            "name": "Erik Luijten",
+            "greeting": "Provost Luijten",
+            "source": "https://www.northwestern.edu/about/university-leadership/"
+          }
         },
         "student": {
           "name": "Student Affairs",
           "url": "https://www.northwestern.edu/studentaffairs/",
-          "email": "vpsa@northwestern.edu"
+          "email": "vpsa@northwestern.edu",
+          "leader": {
+            "name": "Susan Davis",
+            "greeting": "Vice President Davis",
+            "source": "https://www.northwestern.edu/studentaffairs/leadership/"
+          }
         },
         "counseling": {
           "name": "Online Master of Arts in Counseling",
@@ -2804,15 +3075,30 @@
       "offices": {
         "president": {
           "name": "The President",
-          "url": "https://www.cmu.edu/leadership/president/"
+          "url": "https://www.cmu.edu/leadership/president/",
+          "leader": {
+            "name": "Farnam Jahanian",
+            "greeting": "President Jahanian",
+            "source": "https://www.cmu.edu/sites/default/files/documents/cmu-leadership-org-chart.pdf#page=1"
+          }
         },
         "provost": {
           "name": "Office of the Provost and Chief Academic Officer",
-          "url": "https://www.cmu.edu/leadership/the-provost/"
+          "url": "https://www.cmu.edu/leadership/the-provost/",
+          "leader": {
+            "name": "James H. Garrett Jr.",
+            "greeting": "Provost Garrett",
+            "source": "https://www.cmu.edu/sites/default/files/documents/cmu-leadership-org-chart.pdf#page=1"
+          }
         },
         "student": {
           "name": "Office of the Dean of Students",
-          "url": "https://www.cmu.edu/student-affairs/dean/"
+          "url": "https://www.cmu.edu/student-affairs/dean/",
+          "leader": {
+            "name": "Gina Casalegno",
+            "greeting": "Dean Casalegno",
+            "source": "https://www.cmu.edu/sites/default/files/documents/cmu-leadership-org-chart.pdf#page=1"
+          }
         },
         "counseling": {
           "name": "CaPS",
@@ -3259,17 +3545,31 @@
         "president": {
           "name": "From the President",
           "url": "https://president.uchicago.edu/from-the-president",
-          "email": "president@uchicago.edu"
+          "email": "president@uchicago.edu",
+          "leader": {
+            "name": "Paul Alivisatos",
+            "greeting": "President Alivisatos",
+            "source": "https://president.uchicago.edu/from-the-president"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.uchicago.edu/announcements/preparing-autumn-quarter",
-          "email": "officeoftheprovost@uchicago.edu"
+          "email": "officeoftheprovost@uchicago.edu",
+          "leader": {
+            "name": "Katherine Baicker",
+            "greeting": "Provost Baicker",
+            "source": "https://provost.uchicago.edu/about"
+          }
         },
         "student": {
-          "name": "Dean of Students",
-          "url": "https://physicalsciences.uchicago.edu/current-students/dean-of-students/",
-          "email": "psd-dos@lists.uchicago.edu"
+          "name": "Dean of Students in the University",
+          "url": "https://provost.uchicago.edu/about",
+          "leader": {
+            "name": "Michele Rasmussen",
+            "greeting": "Dean Rasmussen",
+            "source": "https://provost.uchicago.edu/about"
+          }
         },
         "counseling": {
           "name": "Mental Health Services",
@@ -3713,15 +4013,32 @@
         "president": {
           "name": "Office of the President",
           "url": "https://president.yale.edu/contact-us",
-          "email": "president@yale.edu"
+          "email": "president@yale.edu",
+          "leader": {
+            "name": "Maurie McInnis",
+            "greeting": "President McInnis",
+            "source": "https://catalog.yale.edu/ycps/administrative-officers/"
+          }
         },
         "provost": {
-          "name": "| Office of the Provost",
-          "url": "https://provost.yale.edu/frontpage"
+          "name": "Office of the Provost",
+          "url": "https://provost.yale.edu/contact-us",
+          "email": "scott.strobel@yale.edu",
+          "leader": {
+            "name": "Scott A. Strobel",
+            "greeting": "Provost Strobel",
+            "source": "https://provost.yale.edu/people/scott-strobel"
+          }
         },
         "student": {
-          "name": "Office of Student Affairs",
-          "url": "https://college.yale.edu/get-to-know-yale-college/directory/office-of-student-affairs"
+          "name": "Dean of Students",
+          "url": "https://college.yale.edu/get-to-know-yale-college/directory/office-of-student-affairs",
+          "email": "melanie.boyd@yale.edu",
+          "leader": {
+            "name": "Melanie Boyd",
+            "greeting": "Dean Boyd",
+            "source": "https://college.yale.edu/get-to-know-yale-college/office-of-the-dean/yale-college-leadership"
+          }
         },
         "counseling": {
           "name": "Associate Chief Medical Officer of Mental Health Services",
@@ -3756,12 +4073,22 @@
         "president": {
           "name": "MIT Office of the President",
           "url": "https://president.mit.edu/contact",
-          "email": "president@mit.edu"
+          "email": "president@mit.edu",
+          "leader": {
+            "name": "Sally Kornbluth",
+            "greeting": "President Kornbluth",
+            "source": "https://orgchart.mit.edu/senior-leadership"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.mit.edu/people/",
-          "email": "provost-reply@mit.edu"
+          "email": "provost-reply@mit.edu",
+          "leader": {
+            "name": "Anantha P. Chandrakasan",
+            "greeting": "Provost Chandrakasan",
+            "source": "https://orgchart.mit.edu/senior-leadership"
+          }
         },
         "student": {
           "name": "Student Support Services (S3)",
@@ -3918,17 +4245,32 @@
         "president": {
           "name": "Office of the President",
           "url": "https://president.duke.edu/",
-          "email": "president@duke.edu"
+          "email": "president@duke.edu",
+          "leader": {
+            "name": "Vincent Price",
+            "greeting": "President Price",
+            "source": "https://www.duke.edu/leadership/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.duke.edu/about/direct-reports/offices-and-people/",
-          "email": "provost@duke.edu"
+          "email": "provost@duke.edu",
+          "leader": {
+            "name": "Alec Gallimore",
+            "greeting": "Provost Gallimore",
+            "source": "https://www.duke.edu/leadership/"
+          }
         },
         "student": {
           "name": "Duke Student Affairs",
           "url": "https://students.duke.edu/about/who-we-are/",
-          "email": "studentaffairs@duke.edu"
+          "email": "studentaffairs@duke.edu",
+          "leader": {
+            "name": "Mary Pat McMahon",
+            "greeting": "Vice Provost McMahon",
+            "source": "https://students.duke.edu/about/who-we-are/"
+          }
         },
         "counseling": {
           "name": "Counseling & Psychological Services",
@@ -4187,15 +4529,30 @@
       "offices": {
         "president": {
           "name": "Office of the President",
-          "url": "https://president.princeton.edu/about-office"
+          "url": "https://president.princeton.edu/about-office",
+          "leader": {
+            "name": "Christopher L. Eisgruber",
+            "greeting": "President Eisgruber",
+            "source": "https://www.princeton.edu/meet-princeton/our-leadership"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
-          "url": "https://provost.princeton.edu/about/directory"
+          "url": "https://provost.princeton.edu/about/directory",
+          "leader": {
+            "name": "Jennifer Rexford",
+            "greeting": "Provost Rexford",
+            "source": "https://www.princeton.edu/meet-princeton/our-leadership"
+          }
         },
         "student": {
           "name": "Office of the Dean of Undergraduate Students",
-          "url": "https://odus.princeton.edu/about-us"
+          "url": "https://odus.princeton.edu/about-us",
+          "leader": {
+            "name": "Regan Crotty",
+            "greeting": "Dean Crotty",
+            "source": "https://odus.princeton.edu/people/regan-crotty"
+          }
         },
         "counseling": {
           "name": "Counseling and Psychological Services",
@@ -4225,15 +4582,30 @@
       "offices": {
         "president": {
           "name": "Office of the President",
-          "url": "https://president.caltech.edu/contact"
+          "url": "https://president.caltech.edu/contact",
+          "leader": {
+            "name": "Ray Jayawardhana",
+            "greeting": "President Jayawardhana",
+            "source": "https://inauguration.caltech.edu/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
-          "url": "https://provost.caltech.edu/"
+          "url": "https://provost.caltech.edu/",
+          "leader": {
+            "name": "David A. Tirrell",
+            "greeting": "Provost Tirrell",
+            "source": "https://provost.caltech.edu/"
+          }
         },
         "student": {
-          "name": "Announcements for Student Affairs",
-          "url": "https://studentaffairs.caltech.edu/campus-announcements?section_id=84"
+          "name": "Student Affairs",
+          "url": "https://studentaffairs.caltech.edu/leadership",
+          "leader": {
+            "name": "Kevin M. Gilmartin",
+            "greeting": "Dean Gilmartin",
+            "source": "https://studentaffairs.caltech.edu/leadership"
+          }
         },
         "counseling": {
           "name": "Counseling Services",
@@ -4263,16 +4635,30 @@
       "offices": {
         "president": {
           "name": "Office of the President",
-          "url": "https://president.dartmouth.edu/"
+          "url": "https://president.dartmouth.edu/",
+          "leader": {
+            "name": "Sian Leah Beilock",
+            "greeting": "President Beilock",
+            "source": "https://home.dartmouth.edu/about/leadership"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
-          "url": "https://provost.dartmouth.edu/contact-us"
+          "url": "https://provost.dartmouth.edu/contact-us",
+          "leader": {
+            "name": "Matthew Delmont",
+            "greeting": "Provost Delmont",
+            "source": "https://home.dartmouth.edu/about/leadership"
+          }
         },
         "student": {
-          "name": "Office of Student Life",
-          "url": "https://student-life.dartmouth.edu/contact-us",
-          "email": "student.life@dartmouth.edu"
+          "name": "Undergraduate Student Affairs",
+          "url": "https://student-affairs.dartmouth.edu/",
+          "leader": {
+            "name": "John McKnight",
+            "greeting": "Dean McKnight",
+            "source": "https://home.dartmouth.edu/about/leadership"
+          }
         },
         "counseling": {
           "name": "Counseling Center",
@@ -4302,15 +4688,30 @@
         "president": {
           "name": "Office of the President",
           "url": "https://president.brown.edu/about/contact-information",
-          "email": "president@brown.edu"
+          "email": "president@brown.edu",
+          "leader": {
+            "name": "Christina H. Paxson",
+            "greeting": "President Paxson",
+            "source": "https://corporation.brown.edu/20th-presidential-search"
+          }
         },
         "provost": {
           "name": "Office of the Provost Staff",
-          "url": "https://provost.brown.edu/about/office-provost-staff"
+          "url": "https://provost.brown.edu/about/office-provost-staff",
+          "leader": {
+            "name": "Frank Doyle",
+            "greeting": "Provost Doyle",
+            "source": "https://president.brown.edu/about/presidents-cabinet"
+          }
         },
         "student": {
-          "name": "Student Affairs",
-          "url": "https://studentaffairs.med.brown.edu/about/people"
+          "name": "Division of Campus Life",
+          "url": "https://campus-life.brown.edu/",
+          "leader": {
+            "name": "Patricia Poitevien",
+            "greeting": "Vice President Poitevien",
+            "source": "https://president.brown.edu/about/presidents-cabinet"
+          }
         },
         "counseling": {
           "name": "Counseling and Psychological Services",
@@ -4344,16 +4745,31 @@
         "president": {
           "name": "President",
           "url": "https://president.rice.edu/about",
-          "email": "president@rice.edu"
+          "email": "president@rice.edu",
+          "leader": {
+            "name": "Reginald DesRoches",
+            "greeting": "President DesRoches",
+            "source": "https://ga.rice.edu/administration-faculty/administration/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
           "url": "https://provost.rice.edu/",
-          "email": "provost@rice.edu"
+          "email": "provost@rice.edu",
+          "leader": {
+            "name": "Amy Dittmar",
+            "greeting": "Provost Dittmar",
+            "source": "https://ga.rice.edu/administration-faculty/administration/"
+          }
         },
         "student": {
-          "name": "Student Life Resources",
-          "url": "https://studentlife.rice.edu/dou/student-resources/student-life-resources"
+          "name": "Dean of Undergraduates and Vice Provost for Student Life",
+          "url": "https://ga.rice.edu/administration-faculty/administration/",
+          "leader": {
+            "name": "Bridget K. Gorman",
+            "greeting": "Dean Gorman",
+            "source": "https://ga.rice.edu/administration-faculty/administration/"
+          }
         },
         "counseling": {
           "name": "Wellbeing and Counseling Center",
@@ -4387,12 +4803,22 @@
       "offices": {
         "president": {
           "name": "Office of the Chancellor",
-          "url": "https://www.vanderbilt.edu/chancellor/contact/"
+          "url": "https://www.vanderbilt.edu/chancellor/contact/",
+          "leader": {
+            "name": "Daniel Diermeier",
+            "greeting": "Chancellor Diermeier",
+            "source": "https://www.vanderbilt.edu/about/"
+          }
         },
         "provost": {
           "name": "Office of the Provost",
-          "url": "https://www.vanderbilt.edu/provost/shared-governance/provost-office-initiatives/",
-          "email": "provost@vanderbilt.edu"
+          "url": "https://www.vanderbilt.edu/provost/",
+          "email": "provost@vanderbilt.edu",
+          "leader": {
+            "name": "Tiffiny Tung",
+            "greeting": "Provost Tung",
+            "source": "https://www.vanderbilt.edu/provost/"
+          }
         },
         "student": {
           "name": "Student Affairs",
@@ -5700,8 +6126,13 @@
       "offices": {
         "president": {
           "name": "Office of the President",
-          "url": "https://www.rit.edu/president",
-          "email": "sanders@rit.edu"
+          "url": "https://www.rit.edu/universitycouncil/members",
+          "email": "sanders@rit.edu",
+          "leader": {
+            "name": "William H. Sanders",
+            "greeting": "President Sanders",
+            "source": "https://www.rit.edu/universitycouncil/members"
+          }
         },
         "counseling": {
           "name": "Counseling and Psychological Services",
@@ -5710,6 +6141,26 @@
         "international": {
           "name": "International Student Information",
           "url": "https://www.rit.edu/admissions/international"
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.rit.edu/universitycouncil/members",
+          "email": "pxdpro@rit.edu",
+          "leader": {
+            "name": "Prabu David",
+            "greeting": "Provost David",
+            "source": "https://www.rit.edu/universitycouncil/members"
+          }
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.rit.edu/universitycouncil/members",
+          "email": "ssjvsa@rit.edu",
+          "leader": {
+            "name": "Sandra Johnson",
+            "greeting": "Senior Vice President Johnson",
+            "source": "https://www.rit.edu/universitycouncil/members"
+          }
         }
       }
     },
@@ -6114,6 +6565,640 @@
           "url": "https://www.sandiego.edu/international/oiss/"
         }
       }
+    },
+    {
+      "id": 194578,
+      "name": "Pratt Institute",
+      "aliases": [
+        "Pratt Institute",
+        "Pratt",
+        "Pratt Brooklyn"
+      ],
+      "city": "Brooklyn",
+      "state": "NY",
+      "address": "200 Willoughby Avenue, Brooklyn, NY 11205",
+      "website": "https://www.pratt.edu/",
+      "vigils": [
+        "brooklyn-family-vigil",
+        "sub-2fe76c0d",
+        "r-bf4f4feb"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.pratt.edu/people/frances-bronet/",
+          "email": "president@pratt.edu",
+          "leader": {
+            "name": "Frances Bronet",
+            "greeting": "President Bronet",
+            "source": "https://www.pratt.edu/about/leadership-governance/officers-and-deans/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.pratt.edu/people/donna-heiland/",
+          "email": "dheiland@pratt.edu",
+          "leader": {
+            "name": "Donna Heiland",
+            "greeting": "Provost Heiland",
+            "source": "https://www.pratt.edu/about/leadership-governance/officers-and-deans/"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.pratt.edu/administrative-departments/student-affairs/meet-the-dean-of-students/",
+          "email": "dean-ofstudents@pratt.edu",
+          "leader": {
+            "name": "Justin Kelley",
+            "greeting": "Dean Kelley",
+            "source": "https://www.pratt.edu/administrative-departments/student-affairs/meet-the-dean-of-students/"
+          }
+        },
+        "counseling": {
+          "name": "The Counseling Center",
+          "url": "https://www.pratt.edu/administrative-departments/student-affairs/health-wellness/the-counseling-center/"
+        },
+        "international": {
+          "name": "Office of International Affairs",
+          "url": "https://www.pratt.edu/administrative-departments/office-of-the-provost/office-of-international-affairs/about-the-office-of-international-affairs/"
+        }
+      }
+    },
+    {
+      "id": 217493,
+      "name": "Rhode Island School of Design",
+      "aliases": [
+        "Rhode Island School of Design",
+        "RISD"
+      ],
+      "city": "Providence",
+      "state": "RI",
+      "address": "20 Washington Place, Providence, RI 02903",
+      "website": "https://www.risd.edu/",
+      "vigils": [
+        "boston"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.risd.edu/about/leadership",
+          "email": "president@risd.edu",
+          "leader": {
+            "name": "Crystal Williams",
+            "greeting": "President Williams",
+            "source": "https://www.risd.edu/about/leadership"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.risd.edu/about/directory/provosts-office",
+          "email": "provost@risd.edu",
+          "leader": {
+            "name": "Touba Ghadessi",
+            "greeting": "Provost Ghadessi",
+            "source": "https://www.risd.edu/about/directory/provosts-office"
+          }
+        },
+        "student": {
+          "name": "Student Life Division",
+          "url": "https://www.risd.edu/about/directory/student-life-division",
+          "email": "studentlife@risd.edu",
+          "leader": {
+            "name": "Ray Quirolgico",
+            "greeting": "Vice President Quirolgico",
+            "source": "https://www.risd.edu/about/directory/student-life-division"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://www.risd.edu/about/directory/counseling-and-psychological-services-caps"
+        },
+        "international": {
+          "name": "International Student and Scholar Affairs",
+          "url": "https://www.risd.edu/about/directory/international-student-and-scholar-affairs-issa"
+        }
+      }
+    },
+    {
+      "id": 193654,
+      "name": "The New School (Parsons School of Design)",
+      "aliases": [
+        "The New School (Parsons School of Design)",
+        "The New School",
+        "New School",
+        "Parsons",
+        "Parsons School of Design",
+        "Parsons The New School for Design",
+        "TNS"
+      ],
+      "city": "New York",
+      "state": "NY",
+      "address": "66 West 12th Street, New York, NY 10011",
+      "website": "https://www.newschool.edu/parsons/",
+      "vigils": [
+        "sub-2fe76c0d",
+        "r-bf4f4feb"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.newschool.edu/about/university-leadership/president/",
+          "leader": {
+            "name": "Joel Towers",
+            "greeting": "President Towers",
+            "source": "https://www.newschool.edu/about/university-leadership/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.newschool.edu/provost/",
+          "email": "provost@newschool.edu",
+          "leader": {
+            "name": "Richard Kessler",
+            "greeting": "Provost Kessler",
+            "source": "https://www.newschool.edu/provost/"
+          }
+        },
+        "student": {
+          "name": "Student Support",
+          "url": "https://www.newschool.edu/student-support/",
+          "email": "studentsupport@newschool.edu"
+        },
+        "counseling": {
+          "name": "Student Health Services",
+          "url": "https://www.newschool.edu/health-services/"
+        },
+        "international": {
+          "name": "International Student and Scholar Services",
+          "url": "https://www.newschool.edu/international-students-scholars/health-resources/"
+        }
+      }
+    },
+    {
+      "id": 143048,
+      "name": "School of the Art Institute of Chicago",
+      "aliases": [
+        "School of the Art Institute of Chicago",
+        "SAIC",
+        "Art Institute of Chicago",
+        "Chicago Art Institute"
+      ],
+      "city": "Chicago",
+      "state": "IL",
+      "address": "36 South Wabash Avenue, Chicago, IL 60603",
+      "website": "https://www.saic.edu/",
+      "vigils": [
+        "chicago"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.saic.edu/contact",
+          "email": "president@saic.edu",
+          "leader": {
+            "name": "Jiseon Lee Isbara",
+            "greeting": "President Lee Isbara",
+            "source": "https://www.saic.edu/magazine/fall24/woven-in-creating-a-shared-vision"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.saic.edu/leadership-governance/office-provost",
+          "email": "provost@saic.edu",
+          "leader": {
+            "name": "Martin Berger",
+            "greeting": "Provost Berger",
+            "source": "https://www.saic.edu/leadership-governance/office-provost"
+          }
+        },
+        "student": {
+          "name": "Office of Student Affairs",
+          "url": "https://www.saic.edu/contact",
+          "email": "studenthelp@saic.edu",
+          "leader": {
+            "name": "Rob Flot",
+            "greeting": "Dean Flot",
+            "source": "https://www.saic.edu/leadership-governance/office-president/presidents-cabinet"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.saic.edu/wellness/counseling-services"
+        },
+        "international": {
+          "name": "International Student Affairs",
+          "url": "https://www.saic.edu/contact"
+        }
+      }
+    },
+    {
+      "id": 140951,
+      "name": "Savannah College of Art and Design",
+      "aliases": [
+        "Savannah College of Art and Design",
+        "SCAD",
+        "SCAD Savannah",
+        "Savannah College of Art & Design"
+      ],
+      "city": "Savannah",
+      "state": "GA",
+      "address": "342 Bull Street, Savannah, GA 31402",
+      "website": "https://www.scad.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.scad.edu/about/contact",
+          "leader": {
+            "name": "Paula Wallace",
+            "greeting": "President Wallace",
+            "source": "https://www.scad.edu/content/paula-wallace"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.scad.edu/about/contact",
+          "email": "deanofstudents@scad.edu"
+        },
+        "counseling": {
+          "name": "Counseling and Student Support Services",
+          "url": "https://www.scad.edu/content/mental-health-support"
+        },
+        "international": {
+          "name": "International Student Services Office",
+          "url": "https://www.scad.edu/about/contact"
+        }
+      }
+    },
+    {
+      "id": 197151,
+      "name": "School of Visual Arts",
+      "aliases": [
+        "School of Visual Arts",
+        "SVA",
+        "SVA NYC"
+      ],
+      "city": "New York",
+      "state": "NY",
+      "address": "209 East 23rd Street, New York, NY 10010",
+      "website": "https://sva.edu/",
+      "vigils": [
+        "sub-2fe76c0d",
+        "r-bf4f4feb"
+      ],
+      "offices": {
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://assets.sva.edu/download/spring-2026-welcome-week-schedule-12-4-1764970407.pdf#page=1",
+          "email": "studentaffairs@sva.edu"
+        },
+        "counseling": {
+          "name": "Student Health and Counseling Services",
+          "url": "https://titanium.sva.edu/titanium_web/"
+        },
+        "international": {
+          "name": "International Student Office",
+          "url": "https://assets.sva.edu/download/mfavn-cheat-sheet-r3-1606859291.pdf#page=3"
+        }
+      }
+    },
+    {
+      "id": 111081,
+      "name": "California Institute of the Arts",
+      "aliases": [
+        "California Institute of the Arts",
+        "CalArts",
+        "Cal Arts"
+      ],
+      "city": "Valencia",
+      "state": "CA",
+      "address": "24700 McBean Parkway, Valencia, CA 91355",
+      "website": "https://calarts.edu/",
+      "vigils": [
+        "r-4460fe75",
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://calarts.edu/directory/office-president",
+          "email": "president@calarts.edu",
+          "leader": {
+            "name": "Ravi S. Rajan",
+            "greeting": "President Rajan",
+            "source": "https://calarts.edu/leadership"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://calarts.edu/leadership",
+          "email": "provost@calarts.edu",
+          "leader": {
+            "name": "Michael Bryant",
+            "greeting": "Provost Bryant",
+            "source": "https://calarts.edu/leadership"
+          }
+        },
+        "student": {
+          "name": "Division of Student Affairs",
+          "url": "https://calarts.edu/directory/division-student-affairs?page=0",
+          "email": "studentaffairs@calarts.edu",
+          "leader": {
+            "name": "Anthony Garrison-Engbrecht",
+            "greeting": "Vice President Garrison-Engbrecht",
+            "source": "https://calarts.edu/leadership"
+          }
+        },
+        "counseling": {
+          "name": "Counseling",
+          "url": "https://calarts.edu/life-calarts/student-services/health-and-well-being/counseling"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://calarts.edu/life-calarts/student-services/international-student-services"
+        }
+      }
+    },
+    {
+      "id": 109651,
+      "name": "ArtCenter College of Design",
+      "aliases": [
+        "ArtCenter College of Design",
+        "ArtCenter",
+        "Art Center",
+        "Art Center College of Design",
+        "ACCD"
+      ],
+      "city": "Pasadena",
+      "state": "CA",
+      "address": "1700 Lida Street, Pasadena, CA 91103",
+      "website": "https://www.artcenter.edu/",
+      "vigils": [
+        "r-4460fe75",
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://cms.artcenter.edu/about/contact.html",
+          "email": "president@artcenter.edu",
+          "leader": {
+            "name": "Karen Hofmann",
+            "greeting": "President Hofmann",
+            "source": "https://www.artcenter.edu/about/get-to-know-artcenter/people/leadership.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.artcenter.edu/academics/academic-resources/academic-affairs-staff.html",
+          "email": "provost@artcenter.edu",
+          "leader": {
+            "name": "Anne Burdick",
+            "greeting": "Provost Burdick",
+            "source": "https://www.artcenter.edu/about/get-to-know-artcenter/people/leadership.html"
+          }
+        },
+        "student": {
+          "name": "Center for the Student Experience",
+          "url": "https://www.artcenter.edu/student-life/student-experience/overview.html",
+          "email": "cse@artcenter.edu",
+          "leader": {
+            "name": "Jessica Krause",
+            "greeting": "Dean Krause",
+            "source": "https://www.artcenter.edu/about/get-to-know-artcenter/people/leadership.html"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Wellness",
+          "url": "https://www.artcenter.edu/student-life/student-experience/counseling-and-wellness.html"
+        },
+        "international": {
+          "name": "International Student Advising",
+          "url": "https://www.artcenter.edu/student-life/student-experience/overview.html"
+        }
+      }
+    },
+    {
+      "id": 110370,
+      "name": "California College of the Arts",
+      "aliases": [
+        "California College of the Arts",
+        "CCA",
+        "California College of Arts"
+      ],
+      "city": "San Francisco",
+      "state": "CA",
+      "address": "145 Hooper Street, San Francisco, CA 94107",
+      "website": "https://www.cca.edu/",
+      "vigils": [
+        "sub-9ed3db34",
+        "san-francisco"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.cca.edu/about/",
+          "leader": {
+            "name": "David C. Howse",
+            "greeting": "President Howse",
+            "source": "https://www.cca.edu/about/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.cca.edu/about/",
+          "leader": {
+            "name": "TT Takemoto",
+            "greeting": "Provost Takemoto",
+            "source": "https://www.cca.edu/about/"
+          }
+        },
+        "student": {
+          "name": "Office of the Dean of Students",
+          "url": "https://portal.cca.edu/thriving/dean-students/",
+          "email": "deanofstudents@cca.edu",
+          "leader": {
+            "name": "Jeannine Szamreta",
+            "greeting": "Vice President Szamreta",
+            "source": "https://www.cca.edu/about/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://portal.cca.edu/thriving/caps/"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://portal.cca.edu/thriving/international-student-services/about-international-student-services/"
+        }
+      }
+    },
+    {
+      "id": 163295,
+      "name": "Maryland Institute College of Art",
+      "aliases": [
+        "Maryland Institute College of Art",
+        "MICA",
+        "Maryland Institute of Art"
+      ],
+      "city": "Baltimore",
+      "state": "MD",
+      "address": "1300 Mount Royal Avenue, Baltimore, MD 21217",
+      "website": "https://www.mica.edu/",
+      "vigils": [
+        "washington-dc"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.mica.edu/about-mica/offices-divisions/office-of-the-president/",
+          "leader": {
+            "name": "Cecilia M. McCormick",
+            "greeting": "President McCormick",
+            "source": "https://www.mica.edu/about-mica/leadership/cecilia-mccormick/"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs and Office of the Provost",
+          "url": "https://www.mica.edu/about-mica/leadership/administration/dr-ray-barclay/",
+          "leader": {
+            "name": "Raymond Barclay",
+            "greeting": "Provost Barclay",
+            "source": "https://www.mica.edu/about-mica/leadership/administration/dr-ray-barclay/"
+          }
+        },
+        "student": {
+          "name": "Office of Student Affairs",
+          "url": "https://www.mica.edu/about-mica/offices-divisions/office-of-student-affairs/",
+          "email": "studentaffairs@mica.edu"
+        },
+        "counseling": {
+          "name": "Student Counseling",
+          "url": "https://www.mica.edu/about-mica/offices-divisions/office-of-student-affairs/"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.mica.edu/academics/global-education-office/iss/"
+        }
+      }
+    },
+    {
+      "id": 120403,
+      "name": "Otis College of Art and Design",
+      "aliases": [
+        "Otis College of Art and Design",
+        "Otis",
+        "Otis College",
+        "Otis College of Art & Design"
+      ],
+      "city": "Los Angeles",
+      "state": "CA",
+      "address": "9045 Lincoln Boulevard, Los Angeles, CA 90045",
+      "website": "https://www.otis.edu/",
+      "vigils": [
+        "r-4460fe75",
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.otis.edu/offices/",
+          "email": "otispresident@otis.edu",
+          "leader": {
+            "name": "Charles Hirschhorn",
+            "greeting": "President Hirschhorn",
+            "source": "https://www.otis.edu/about/leadership/index.html"
+          }
+        },
+        "provost": {
+          "name": "Academic Administration",
+          "url": "https://www.otis.edu/about/leadership/academic-administration.html",
+          "email": "provost@otis.edu",
+          "leader": {
+            "name": "Colette Veasey-Cullors",
+            "greeting": "Provost Veasey-Cullors",
+            "source": "https://www.otis.edu/about/leadership/academic-administration.html"
+          }
+        },
+        "student": {
+          "name": "Office of Student Affairs",
+          "url": "https://www.otis.edu/life-otis/student-support-services/student-affairs/staff.html",
+          "email": "studentaffairs@otis.edu",
+          "leader": {
+            "name": "Nick Vela-Negrete",
+            "greeting": "Vice President Vela-Negrete",
+            "source": "https://www.otis.edu/life-otis/student-support-services/student-affairs/staff.html"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://www.otis.edu/offices/"
+        },
+        "international": {
+          "name": "International Students and Visiting Scholars",
+          "url": "https://www.otis.edu/offices/"
+        },
+        "reporting": {
+          "name": "Bias Incident Response Team",
+          "url": "https://www.otis.edu/life-otis/diversity-equity-inclusion/bias-incident-response-team.html"
+        }
+      }
+    },
+    {
+      "id": 191126,
+      "name": "Fashion Institute of Technology",
+      "aliases": [
+        "Fashion Institute of Technology",
+        "FIT",
+        "FIT NYC",
+        "SUNY FIT"
+      ],
+      "city": "New York",
+      "state": "NY",
+      "address": "227 West 27th Street, New York, NY 10001",
+      "website": "https://www.fitnyc.edu/",
+      "vigils": [
+        "sub-2fe76c0d",
+        "r-bf4f4feb"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.fitnyc.edu/about/administration/president/",
+          "leader": {
+            "name": "Jason S. Schupbach",
+            "greeting": "President Schupbach",
+            "source": "https://www.fitnyc.edu/about/administration/"
+          }
+        },
+        "provost": {
+          "name": "Office of Academic Affairs",
+          "url": "https://www.fitnyc.edu/about/administration/",
+          "leader": {
+            "name": "Yasemin Jones",
+            "greeting": "Vice President Jones",
+            "source": "https://www.fitnyc.edu/about/administration/"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.fitnyc.edu/about/administration/emss/dean-of-students/",
+          "email": "dean_of_students@fitnyc.edu",
+          "leader": {
+            "name": "Corie A. McCallum",
+            "greeting": "Dean McCallum",
+            "source": "https://www.fitnyc.edu/about/administration/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://www.fitnyc.edu/life-at-fit/health-and-wellness/counseling/index.php"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.fitnyc.edu/about/administration/emss/directory.php"
+        }
+      }
     }
   ],
   "vigils": {
@@ -6451,6 +7536,14 @@
       "when": "Sat, Dec 12 · 11:00 AM –12:00 PM Pacific Time",
       "address": "10201 NE 4th St, Bellevue, WA 98004",
       "url": "https://www.ucausa.org/national-rally#rally-r-9db0ccf4",
+      "expires": "2026-12-13T12:00:00+00:00"
+    },
+    "brooklyn-family-vigil": {
+      "title": "Family-organized candlelight vigil for Jacky Liang",
+      "city": "Brooklyn, NY",
+      "when": "Sat, Dec 12 · 4:00 PM EST",
+      "address": "44th Street and Fort Hamilton Parkway",
+      "url": "https://www.aaartsalliance.org/events/artmaking-for-community-candlelight-vigil",
       "expires": "2026-12-13T12:00:00+00:00"
     }
   }
