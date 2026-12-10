@@ -81,6 +81,7 @@
     .button-dark:hover { background: #2d5149; }
     .secondary-link { color: #e3efe6; font-size: .94rem; font-weight: 600; }
     .school-finder { position: relative; margin-top: 1.15rem; }
+    .visitor-count { margin: 0 0 .5rem; color: #c2d3c8; font-size: .875rem; }
     .school-search label { display: block; color: var(--white); font-size: .9rem; font-weight: 700; margin-bottom: .35rem; }
     .school-search-row { display: flex; align-items: stretch; gap: .5rem; }
     .school-search input { flex: 1; min-width: 0; min-height: 2.85rem; border: 1px solid #829e90; border-radius: .3rem; padding: .55rem .75rem; background: var(--white); color: var(--ink); font: inherit; font-size: .95rem; }
@@ -228,6 +229,7 @@
         <h2>Ask your university</h2>
         <p>Jacky was a chef and father who died after an attack on his way home from work. Students, faculty, staff, and alumni can ask their university to acknowledge his death and share support for students who are grieving.</p>
         <div class="school-finder" id="school-finder" hidden>
+          <p class="visitor-count" id="visitor-count" hidden></p>
           <form class="school-search" id="school-search" role="search" aria-label="Find a university">
             <label for="school-query">Find your university</label>
             <div class="school-search-row">
@@ -626,5 +628,6 @@ The request focuses on acknowledgment and practical support, leaving questions a
     document.getElementById('share-actions').hidden = typeof shareDialog.showModal !== 'function';
   </script>
   <script src="university-search.js" defer></script>
+  <script src="visitor-count.js" defer></script>
 </body>
 </html>
