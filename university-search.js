@@ -14,6 +14,7 @@ const resourceList = document.getElementById('school-resources');
 const eventList = document.getElementById('school-events');
 const contactNote = document.getElementById('school-contact-note');
 const draft = document.getElementById('school-letter');
+const composeLink = document.getElementById('school-compose');
 const draftStatus = document.getElementById('school-copy-status');
 const senderName = document.getElementById('school-sender-name');
 const senderAffiliation = document.getElementById('school-sender-affiliation');
@@ -118,9 +119,10 @@ function updateDraft() {
   if (!selectedSchool) return;
   const { name, offices } = selectedSchool;
   const to = [...new Set(contactRoles.map(role => offices[role]?.email).filter(Boolean))];
-  const cc = offices.community?.email;
+  const communityEmail = offices.community?.email;
+  const cc = to.includes(communityEmail) ? undefined : communityEmail;
   const recipientLines = [`To: ${to.length ? to.join(', ') : 'Campus leadership (see official contact links)'}`];
-  if (cc && !to.includes(cc)) recipientLines.push(`Cc: ${cc}`);
+  if (cc) recipientLines.push(`Cc: ${cc}`);
   recipientLines.push(`Subject: ${subject}`);
 
   const resources = Object.entries(resourceRequests).map(([role, [fallback, purpose]]) => {
@@ -137,9 +139,7 @@ function updateDraft() {
     eventRequest = `Please also consider sharing any local National Jacky Liang Day vigils or remembrance gatherings listed by United Chinese Americans (${organizerUrl}).`;
   }
 
-  draft.textContent = `${recipientLines.join('\n')}
-
-Dear ${name} leadership,
+  const body = `Dear ${name} leadership,
 
 I’m part of the ${name} community, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
 
@@ -159,6 +159,13 @@ Sincerely,
 ${senderName.value.trim() || '[Your name]'}
 ${senderAffiliation.value.trim() || '[Your affiliation]'}
 ${senderEmail.value.trim() || '[Your email address]'}`;
+
+  draft.textContent = `${recipientLines.join('\n')}\n\n${body}`;
+
+  const recipients = to.map(email => encodeURIComponent(email).replace('%40', '@')).join(',');
+  const headers = new URLSearchParams({ subject, body: body.replace(/\n/g, '\r\n') });
+  if (cc) headers.set('cc', cc);
+  composeLink.href = `mailto:${recipients}?${headers.toString().replace(/\+/g, '%20')}`;
 }
 
 function selectSchool(school) {
@@ -187,7 +194,7 @@ function selectSchool(school) {
   }
   resourceList.hidden = !resourceList.children.length;
   if (!mailingOffices.length) {
-    contactNote.textContent = 'Use the official office pages below to choose an email address or contact form.';
+    contactNote.textContent = 'Add a recipient using the official office pages below, or paste the draft into a campus contact form.';
   } else if (mailingOffices.length < contactRoles.length) {
     contactNote.textContent = 'The draft uses the available office emails. Open the campus contacts below for other recipient options.';
   } else {

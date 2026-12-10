@@ -89,7 +89,11 @@
     .school-field { display: grid; gap: .25rem; }
     .school-field label { font-size: .9rem; font-weight: 650; }
     .school-field input { width: 100%; min-height: 2.65rem; border: 1px solid #8da095; border-radius: .3rem; padding: .45rem .7rem; background: var(--white); color: var(--ink); font: inherit; }
-    .school-draft .draft-heading { flex-wrap: wrap; }
+    .school-draft .draft-heading { align-items: flex-start; flex-direction: column; gap: .65rem; }
+    .school-draft-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; }
+    .school-compose { gap: .5rem; }
+    .school-compose svg { width: 1.05rem; height: 1.05rem; }
+    .school-draft .draft-heading .school-compose-note { font-size: .84rem; margin: 0; }
     .school-draft .draft-text { max-height: 23rem; overflow-y: auto; border-top: 1px solid var(--line); margin: 0; padding-top: .9rem; }
     .school-sources { margin-top: 1rem; }
     .school-sources ul { padding-left: 1.15rem; margin: .45rem 0; }
@@ -282,7 +286,17 @@
         <article class="draft" aria-labelledby="school-letter-title">
           <div class="draft-heading">
             <h3 id="school-letter-title">Your email draft</h3>
-            <button class="button button-dark" type="button" data-copy="school-letter" data-copy-status="school-copy-status" data-copy-success="Campus email draft copied to clipboard." hidden>Copy draft</button>
+            <div class="school-draft-actions">
+              <a class="button button-dark school-compose" id="school-compose" aria-describedby="school-compose-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <path d="m4 7 8 6 8-6"/>
+                </svg>
+                Open email app
+              </a>
+              <button class="button share-copy-link" type="button" data-copy="school-letter" data-copy-status="school-copy-status" data-copy-success="Campus email draft copied to clipboard." hidden>Copy draft</button>
+              <p class="school-compose-note" id="school-compose-note">Opens your default email app. Check that the From address is your school email.</p>
+            </div>
           </div>
           <pre class="draft-text" id="school-letter" tabindex="0" aria-label="Customized campus email draft"></pre>
         </article>
