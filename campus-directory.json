@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 161,
+  "schoolCount": 162,
   "schools": [
     {
       "id": 186380,
@@ -7197,6 +7197,63 @@
         "international": {
           "name": "International Student Services",
           "url": "https://www.fitnyc.edu/about/administration/emss/directory.php"
+        }
+      }
+    },
+    {
+      "id": 166674,
+      "name": "Massachusetts College of Art and Design",
+      "aliases": [
+        "Massachusetts College of Art and Design",
+        "Massachusetts College of Art & Design",
+        "MassArt",
+        "Mass Art"
+      ],
+      "city": "Boston",
+      "state": "MA",
+      "address": "621 Huntington Avenue, Boston, MA 02115",
+      "website": "https://massart.edu/",
+      "vigils": [
+        "boston"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://massart.edu/about/leadership/board-of-trustees/",
+          "email": "presidentsoffice@massart.edu",
+          "leader": {
+            "name": "Mary K. Grant",
+            "greeting": "President Grant",
+            "source": "https://massart.edu/about/leadership/cabinet/"
+          }
+        },
+        "provost": {
+          "name": "Office of Academic Affairs",
+          "url": "https://massart.edu/directory/departments?department=academic-affairs",
+          "email": "bmolife@massart.edu",
+          "leader": {
+            "name": "Brenda Molife",
+            "greeting": "Provost Molife",
+            "source": "https://massart.edu/about/leadership/cabinet/"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://massart.edu/directory/departments/?department=student-success",
+          "email": "jamie.costello@massart.edu",
+          "leader": {
+            "name": "Jamie Costello",
+            "greeting": "Dean Costello",
+            "source": "https://massart.edu/about/leadership/cabinet/"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health & Counseling",
+          "url": "https://massart.edu/student-life/health-and-well-being/mental-health-counseling"
+        },
+        "international": {
+          "name": "MassArt International Education",
+          "url": "https://massart.edu/student-life/international-student-support/massart-international-education/"
         }
       }
     }
