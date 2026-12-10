@@ -389,13 +389,9 @@ Sincerely,
         <h3 id="chinese-share-title">中文文案</h3>
         <button class="button button-dark" type="button" data-copy="chinese-message" data-copy-success="已复制中文文案。" data-copied-label="已复制" hidden>复制中文</button>
       </div>
-      <pre id="chinese-message" tabindex="0" aria-label="中文分享文案">到目前为止，我还没看到有大学就梁杰财（Jacky Liang）遇害一事发布官方公告，或向全体学生发送相关邮件。如果你想做点什么，可以从这里开始。
+      <pre id="chinese-message" tabindex="0" aria-label="中文分享文案">希望所有学生/教职工/校友可以一键复制给 AI 助手的提示词或邮件模板并发送邮件，向自己学校礼貌请求倡议正式表达哀思，为受影响的学生提供支持。恳请扩散转发。
 
-👉 https://remember-jacky-liang.vercel.app/
-
-学生、教职员工和校友都可以一键复制给 AI 助手的提示词或邮件模板，写信礼貌地请自己的学校正式表达哀思，为受影响的学生提供支持。恳请转发。
-
-这封信的诉求很简单，请校方表达哀悼、提供支持资源。事件的定性交由有关部门。如果你一直担心这样做会太政治化，希望这次能让你更愿意迈出一小步。</pre>
+这封信的诉求很简单，请校方表达哀悼、提供支持资源。事件的定性交由有关部门。如果你一直担心为Jacky发声会太政治化，希望这次能让你更愿意迈出一小步。</pre>
     </section>
 
     <section class="share-caption" id="english-share" aria-labelledby="english-share-title" hidden>
@@ -471,15 +467,13 @@ The request focuses on acknowledgment and practical support, leaving questions a
         poster: { source: 'jacky-liang-xiaohongshu.png', height: 1440 },
         filename: 'jacky-liang-xiaohongshu.png',
         showChinese: true,
-        chineseCaption: `希望所有学生/教职工/校友可以一键复制给 AI 助手的提示词或邮件模板并发送邮件，向自己学校礼貌请求倡议正式表达哀思，为受影响的学生提供支持。恳请扩散转发。
-
-这封信的诉求很简单，请校方表达哀悼、提供支持资源。事件的定性交由有关部门。如果你一直担心为Jacky发声会太政治化，希望这次能让你更愿意迈出一小步。`,
       },
       text: {
         title: 'Share by text',
         description: 'Copy the Chinese or English message and paste it into a text or group chat.',
         showChinese: true,
         showEnglish: true,
+        includeMessageLink: true,
       },
     };
 
@@ -493,7 +487,8 @@ The request focuses on acknowledgment and practical support, leaving questions a
     const shareLinkBlock = document.getElementById('share-link-block');
     const chineseShare = document.getElementById('chinese-share');
     const chineseMessage = document.getElementById('chinese-message');
-    const textChineseCaption = chineseMessage.textContent;
+    const chineseCaption = chineseMessage.textContent;
+    const websiteUrl = document.getElementById('share-url').href;
     const englishShare = document.getElementById('english-share');
 
     for (const trigger of document.querySelectorAll('[data-share]')) {
@@ -504,7 +499,9 @@ The request focuses on acknowledgment and practical support, leaving questions a
         sharePoster.hidden = !option.poster;
         shareLinkBlock.hidden = !option.showLink;
         chineseShare.hidden = !option.showChinese;
-        chineseMessage.textContent = option.chineseCaption ?? textChineseCaption;
+        chineseMessage.textContent = option.includeMessageLink
+          ? `${chineseCaption}\n\n${websiteUrl}`
+          : chineseCaption;
         englishShare.hidden = !option.showEnglish;
         shareStatus.textContent = '';
 
