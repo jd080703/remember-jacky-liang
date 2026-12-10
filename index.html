@@ -473,7 +473,7 @@ The request focuses on acknowledgment and practical support, leaving questions a
         description: 'Copy the Chinese or English message and paste it into a text or group chat.',
         showChinese: true,
         showEnglish: true,
-        includeMessageLink: true,
+        includeMessageIntro: true,
       },
     };
 
@@ -489,6 +489,7 @@ The request focuses on acknowledgment and practical support, leaving questions a
     const chineseMessage = document.getElementById('chinese-message');
     const chineseCaption = chineseMessage.textContent;
     const websiteUrl = document.getElementById('share-url').href;
+    const chineseTextMessage = `到目前为止，我还没看到有大学就梁杰财（Jacky Liang）遇害一事发布官方公告，或向全体学生发送相关邮件。如果你想做点什么，可以从这里开始。\n\n👉 ${websiteUrl}\n\n${chineseCaption}`;
     const englishShare = document.getElementById('english-share');
 
     for (const trigger of document.querySelectorAll('[data-share]')) {
@@ -499,8 +500,8 @@ The request focuses on acknowledgment and practical support, leaving questions a
         sharePoster.hidden = !option.poster;
         shareLinkBlock.hidden = !option.showLink;
         chineseShare.hidden = !option.showChinese;
-        chineseMessage.textContent = option.includeMessageLink
-          ? `${chineseCaption}\n\n${websiteUrl}`
+        chineseMessage.textContent = option.includeMessageIntro
+          ? chineseTextMessage
           : chineseCaption;
         englishShare.hidden = !option.showEnglish;
         shareStatus.textContent = '';
