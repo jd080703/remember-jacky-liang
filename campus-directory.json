@@ -3911,6 +3911,7 @@
       "address": "103 Allen Bldg, Durham, NC 27708",
       "website": "https://www.duke.edu/",
       "vigils": [
+        "duke-candlelight-vigil",
         "r-9117f774"
       ],
       "offices": {
@@ -6116,6 +6117,14 @@
     }
   ],
   "vigils": {
+    "duke-candlelight-vigil": {
+      "title": "Duke candlelight vigil for Jacky Liang",
+      "city": "Durham, NC",
+      "when": "Fri, Dec 11 · 9:00–10:00 PM EST",
+      "address": "Bryan Center Plaza, Duke University",
+      "url": "https://xhslink.com/o/9MZ3ald3eum",
+      "expires": "2026-12-12T12:00:00+00:00"
+    },
     "yale-candlelight-vigil": {
       "title": "Yale candlelight vigil",
       "city": "New Haven, CT",
