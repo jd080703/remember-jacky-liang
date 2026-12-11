@@ -39,7 +39,7 @@ function recordEmailDraft(schoolId) {
 }
 
 function updateActivityView() {
-  const showList = reducedMotion.matches || activityPaused;
+  const showList = campusMessages.length > 0 && (reducedMotion.matches || activityPaused);
   campusActivityCurrent.hidden = showList;
   campusActivityList.hidden = !showList;
   campusActivityToggle.hidden = reducedMotion.matches || campusMessages.length < 2;
@@ -55,8 +55,8 @@ function renderCampusActivity(campuses) {
     ? `Someone from ${name} has drafted their email.`
     : `${formatEmailDraftCount.format(visitors)} people from ${name} have drafted their email.`);
   currentCampus = Math.max(0, campusMessages.indexOf(lastMessage));
-  campusActivity.hidden = !campusMessages.length;
-  campusActivityCurrent.textContent = campusMessages[currentCampus] || '';
+  campusActivity.hidden = false;
+  campusActivityCurrent.textContent = campusMessages[currentCampus] || 'Campus activity will appear here as people prepare school drafts.';
   campusActivityList.replaceChildren(...campusMessages.map(message => {
     const item = document.createElement('li');
     item.textContent = message;
