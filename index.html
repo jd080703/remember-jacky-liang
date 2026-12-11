@@ -115,6 +115,9 @@
     .school-sources ul { padding-left: 1.15rem; margin: .45rem 0; }
     .school-sources li { font-size: .91rem; margin-block: .28rem; overflow-wrap: anywhere; }
     .school-draft-title p { margin-top: .6rem; font-size: .9rem; }
+    .school-response-notice { margin-top: 1rem; border-inline-start: .2rem solid #517168; padding: .75rem; background: #e7eee6; }
+    .school-response-notice h3 { font: 700 .95rem/1.35 var(--body); letter-spacing: normal; }
+    .school-draft-title .school-response-notice p { margin-top: .35rem; }
     .school-contact-note { margin-top: .7rem; font-size: .87rem; color: var(--muted); }
     .share-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; margin-top: .85rem; }
     .share-label { color: #c2d3c8; font-size: .84rem; margin-right: .3rem; }
@@ -176,6 +179,7 @@
     .status { color: var(--muted); font-size: .875rem; }
     .status:not(:empty) { margin-top: .75rem; }
     .response-date { color: var(--muted); font-size: .875rem; margin-bottom: .45rem; }
+    .response-update + .response-update { margin-top: 1.75rem; border-top: 1px solid var(--line); padding-top: 1.75rem; }
     .response-update h3 { margin-bottom: .65rem; }
     .response-update ul { padding-left: 1.15rem; }
     .response-update li + li { margin-top: .35rem; }
@@ -326,6 +330,10 @@
       <div class="school-draft-title">
         <h2 id="school-draft-title" tabindex="-1">Your campus draft</h2>
         <p id="school-campus" class="muted"></p>
+        <aside class="school-response-notice" id="school-ucsd-response" aria-labelledby="school-ucsd-response-title" hidden>
+          <h3 id="school-ucsd-response-title">UC San Diego has responded</h3>
+          <p>Students are invited to join a conversation with UCSD administrators. <a href="#ucsd-response">See how to take part</a>.</p>
+        </aside>
         <p><a href="#school-query">Choose another school</a></p>
       </div>
       <div class="section-body">
@@ -473,39 +481,92 @@ Sincerely,
 
     <section class="section" id="university-responses" aria-labelledby="university-responses-title">
       <h2 id="university-responses-title">University response updates</h2>
-      <article class="section-body response-update" aria-labelledby="princeton-response-title">
-        <p class="response-date"><time datetime="2026-12-10">December 10, 2026</time></p>
-        <h3 id="princeton-response-title">Princeton University</h3>
-        <p>Princeton’s Graduate School replied to a campus outreach request. According to the update shared with us, Princeton sent graduate students a December 10 check-in with support resources and two listening circles organized by Counseling and Psychological Services (CPS) after Jacky Liang’s death. In its reply, the Graduate School also said it shared the circles with Graduate Student Government and graduate student organization leaders.</p>
-        <ul>
-          <li><strong>Mandarin listening circle.</strong> Friday, December 11, 5–6 p.m. at McLain Pavilion, Frist Health Center.</li>
-          <li><strong>English listening circle.</strong> Monday, December 14, 5–6 p.m. in the Campus Club Living Room.</li>
-        </ul>
-        <p>The circles center Asian and Asian American students and welcome all students affected. Princeton also offers <a href="https://uhs.princeton.edu/counseling-psychological-services/counseling/individual-counseling#drop-in-hours">CPS drop-in hours</a> and <a href="https://uhs.princeton.edu/counseling-psychological-services/counseling/group-counseling-support">group counseling and support</a>.</p>
-        <details class="example">
-          <summary>See Princeton’s reply and listening circle flyers</summary>
-          <div class="response-gallery">
-            <figure>
-              <div class="response-image" style="--crop-ratio: 864 / 1170; --image-width: 109.26%; --crop-x: -4.24%; --crop-y: -24.9%">
-                <img src="university-responses/princeton-reply.jpg" width="944" height="2048" loading="lazy" alt="Princeton’s Graduate School reply describing the listening circles and the graduate-student email with support resources.">
-              </div>
-              <figcaption>Graduate School reply to a campus outreach email</figcaption>
-            </figure>
-            <figure>
-              <div class="response-image" style="--crop-ratio: 1080 / 1541; --image-width: 111.67%; --crop-x: -5.22%; --crop-y: -14.38%">
-                <img src="university-responses/princeton-listening-circle-en.jpg" width="1206" height="2622" loading="lazy" alt="Princeton Listening Circle flyer in English announcing the December 11 Mandarin session and December 14 English session.">
-              </div>
-              <figcaption>Listening circle flyer in English</figcaption>
-            </figure>
-            <figure>
-              <div class="response-image" style="--crop-ratio: 1080 / 1537; --image-width: 111.67%; --crop-x: -5.22%; --crop-y: -16.51%">
-                <img src="university-responses/princeton-listening-circle-zh.jpg" width="1206" height="2622" loading="lazy" alt="Princeton Listening Circle flyer in Chinese announcing the December 11 Mandarin session and December 14 English session.">
-              </div>
-              <figcaption>Listening circle flyer in Chinese</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
+      <div class="section-body">
+        <article class="response-update" id="ucsd-response" aria-labelledby="ucsd-response-title">
+          <h3 id="ucsd-response-title">UC San Diego</h3>
+          <p>In a reply to a campus outreach email, UC San Diego acknowledged Jacky Liang’s death and the safety concerns students raised. The reply offered to arrange an in-person or Zoom meeting with Vice Chancellor Becky Petitt and welcomed other concerned students to join.</p>
+          <p><strong>We’re looking for UC San Diego students to join the conversation with university administrators.</strong> If you’d like to take part, email <a href="mailto:how035@ucsd.edu?subject=Joining%20the%20UC%20San%20Diego%20discussion">how035@ucsd.edu</a>.</p>
+          <details class="example">
+            <summary>See UC San Diego’s reply</summary>
+            <div class="response-gallery">
+              <figure>
+                <div class="response-image" style="--crop-ratio: 1085 / 1600; --image-width: 108.02%; --crop-x: -3.67%; --crop-y: -1.12%">
+                  <img src="university-responses/ucsd-reply.jpg" width="1172" height="2236" loading="lazy" alt="Excerpt from UC San Diego’s reply acknowledging Jacky Liang’s death and inviting concerned students to meet in person or on Zoom.">
+                </div>
+                <figcaption>UC San Diego’s reply to a campus outreach email</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+
+        <article class="response-update" id="nyu-response" aria-labelledby="nyu-response-title">
+          <p class="response-date">Outreach sent <time datetime="2026-12-09">December 9, 2026</time></p>
+          <h3 id="nyu-response-title">New York University</h3>
+          <p>NYU’s Center for Multicultural Education and Programs (CMEP) and Dean of Students Rafael Rodriguez reached out to leaders of student clubs serving Asian diaspora communities after Jacky Liang’s death. CMEP then shared the message in its newsletter and announced two drop-in sessions open to all NYU students.</p>
+          <ul>
+            <li><strong>Tuesday, December 15, noon–2 p.m. ET.</strong> CMEP Lounge, Kimmel Center, Room 804.</li>
+            <li><strong>Wednesday, December 16, noon–2 p.m. ET.</strong> 2 MetroTech, Room 1038, Brooklyn.</li>
+          </ul>
+          <p>CMEP also invited student leaders to request help organizing a teach-in, gathering, or vigil. NYU students can reach the <a href="https://publichealth.nyu.edu/students/current/safety-health-wellness#wellness-exchange">Wellness Exchange</a> for 24/7 support.</p>
+          <details class="example">
+            <summary>See NYU’s newsletter and outreach email</summary>
+            <div class="response-gallery">
+              <figure>
+                <div class="response-image" style="--crop-ratio: 904 / 1867; --image-width: 133.41%; --crop-x: -12.60%; --crop-y: -12.20%">
+                  <img src="university-responses/nyu-cmep-newsletter.jpg" width="1206" height="2622" loading="lazy" alt="NYU’s CMEP newsletter announcing two community drop-in sessions on December 15 and 16.">
+                </div>
+                <figcaption>CMEP newsletter and drop-in session announcement</figcaption>
+              </figure>
+              <figure>
+                <div class="response-image" style="--crop-ratio: 906 / 1692; --image-width: 133.11%; --crop-x: -12.60%; --crop-y: -14.04%">
+                  <img src="university-responses/nyu-student-leader-email.jpg" width="1206" height="2622" loading="lazy" alt="NYU’s outreach email to Asian diaspora student club leaders expressing condolences and offering support.">
+                </div>
+                <figcaption>NYU outreach to student club leaders</figcaption>
+              </figure>
+              <figure>
+                <div class="response-image" style="--crop-ratio: 919 / 1956; --image-width: 131.23%; --crop-x: -12.52%; --crop-y: -13.08%">
+                  <img src="university-responses/nyu-drop-in-resources.jpg" width="1206" height="2622" loading="lazy" alt="NYU’s outreach email offering help with community gatherings and listing drop-in sessions and Wellness Exchange support.">
+                </div>
+                <figcaption>Drop-in details and student support resources</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+
+        <article class="response-update" aria-labelledby="princeton-response-title">
+          <p class="response-date"><time datetime="2026-12-10">December 10, 2026</time></p>
+          <h3 id="princeton-response-title">Princeton University</h3>
+          <p>Princeton’s Graduate School replied to a campus outreach request. According to the update shared with us, Princeton sent graduate students a December 10 check-in with support resources and two listening circles organized by Counseling and Psychological Services (CPS) after Jacky Liang’s death. In its reply, the Graduate School also said it shared the circles with Graduate Student Government and graduate student organization leaders.</p>
+          <ul>
+            <li><strong>Mandarin listening circle.</strong> Friday, December 11, 5–6 p.m. at McLain Pavilion, Frist Health Center.</li>
+            <li><strong>English listening circle.</strong> Monday, December 14, 5–6 p.m. in the Campus Club Living Room.</li>
+          </ul>
+          <p>The circles center Asian and Asian American students and welcome all students affected. Princeton also offers <a href="https://uhs.princeton.edu/counseling-psychological-services/counseling/individual-counseling#drop-in-hours">CPS drop-in hours</a> and <a href="https://uhs.princeton.edu/counseling-psychological-services/counseling/group-counseling-support">group counseling and support</a>.</p>
+          <details class="example">
+            <summary>See Princeton’s reply and listening circle flyers</summary>
+            <div class="response-gallery">
+              <figure>
+                <div class="response-image" style="--crop-ratio: 864 / 1170; --image-width: 109.26%; --crop-x: -4.24%; --crop-y: -24.9%">
+                  <img src="university-responses/princeton-reply.jpg" width="944" height="2048" loading="lazy" alt="Princeton’s Graduate School reply describing the listening circles and the graduate-student email with support resources.">
+                </div>
+                <figcaption>Graduate School reply to a campus outreach email</figcaption>
+              </figure>
+              <figure>
+                <div class="response-image" style="--crop-ratio: 1080 / 1541; --image-width: 111.67%; --crop-x: -5.22%; --crop-y: -14.38%">
+                  <img src="university-responses/princeton-listening-circle-en.jpg" width="1206" height="2622" loading="lazy" alt="Princeton Listening Circle flyer in English announcing the December 11 Mandarin session and December 14 English session.">
+                </div>
+                <figcaption>Listening circle flyer in English</figcaption>
+              </figure>
+              <figure>
+                <div class="response-image" style="--crop-ratio: 1080 / 1537; --image-width: 111.67%; --crop-x: -5.22%; --crop-y: -16.51%">
+                  <img src="university-responses/princeton-listening-circle-zh.jpg" width="1206" height="2622" loading="lazy" alt="Princeton Listening Circle flyer in Chinese announcing the December 11 Mandarin session and December 14 English session.">
+                </div>
+                <figcaption>Listening circle flyer in Chinese</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+      </div>
     </section>
 
     <section class="section" id="help" aria-labelledby="help-title">

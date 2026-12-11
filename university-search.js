@@ -8,6 +8,7 @@ const resultStatus = document.getElementById('school-search-status');
 const draftSection = document.getElementById('school-draft');
 const draftHeading = document.getElementById('school-draft-title');
 const campusAddress = document.getElementById('school-campus');
+const ucsdResponse = document.getElementById('school-ucsd-response');
 const contactsList = document.getElementById('school-contacts');
 const resourceList = document.getElementById('school-resources');
 const eventList = document.getElementById('school-events');
@@ -218,6 +219,7 @@ function selectSchool(school) {
   draft.dataset.schoolId = String(school.id);
   draftHeading.textContent = school.name;
   campusAddress.textContent = school.address;
+  ucsdResponse.hidden = school.id !== 110680;
   draftStatus.textContent = '';
   contactsList.replaceChildren();
   resourceList.replaceChildren();
