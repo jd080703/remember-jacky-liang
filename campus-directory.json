@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 259,
+  "schoolCount": 262,
   "schools": [
     {
       "id": 186380,
@@ -14471,6 +14471,200 @@
         "reporting": {
           "name": "Resources for Access, Equity, & Opportunity",
           "url": "https://new.sewanee.edu/crss/resources-equity-opportunity/"
+        }
+      }
+    },
+    {
+      "id": 193405,
+      "name": "Icahn School of Medicine at Mount Sinai",
+      "aliases": [
+        "Icahn School of Medicine at Mount Sinai",
+        "Icahn",
+        "ISMMS",
+        "Mount Sinai School of Medicine",
+        "Mount Sinai Medical School",
+        "Icahn Mount Sinai",
+        "Icahn School of Medicine at Mount Sinai New York"
+      ],
+      "city": "New York",
+      "state": "NY",
+      "address": "1 Gustave L. Levy Place, New York, NY 10029",
+      "website": "https://icahn.mssm.edu/",
+      "vigils": [
+        "sub-2fe76c0d",
+        "brooklyn-family-vigil"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the Dean",
+          "url": "https://friedmanbrain.icahn.mssm.edu/meet-the-leadership/",
+          "email": "eric.nestler@mssm.edu",
+          "leader": {
+            "name": "Eric J. Nestler",
+            "greeting": "Dean Nestler",
+            "source": "https://icahn.mssm.edu/about/school-leadership"
+          }
+        },
+        "provost": {
+          "name": "Office of Curricular Affairs",
+          "url": "https://icahn.mssm.edu/education/medical/curriculum-program/office-curricular-affairs",
+          "email": "curricular.affairs@mssm.edu",
+          "leader": {
+            "name": "Rainier P. Soriano",
+            "greeting": "Dean Soriano",
+            "source": "https://icahn.mssm.edu/about/school-leadership"
+          }
+        },
+        "student": {
+          "name": "Office for Medical Student Affairs",
+          "url": "https://icahn.mssm.edu/education/medical/student-affairs",
+          "email": "student.affairs@mssm.edu",
+          "leader": {
+            "name": "Steve Paik",
+            "greeting": "Dean Paik",
+            "source": "https://icahn.mssm.edu/education/medical/student-affairs"
+          }
+        },
+        "counseling": {
+          "name": "Student and Trainee Mental Health Program",
+          "url": "https://icahn.mssm.edu/about/departments-offices/psychiatry/patient-care/stmh"
+        },
+        "international": {
+          "name": "International Personnel Office",
+          "url": "https://icahn.mssm.edu/education/admissions/graduate-education/ms-healthcare-administration/international-applicants"
+        },
+        "reporting": {
+          "name": "Reporting Mistreatment and Unprofessional Behaviors",
+          "url": "https://icahn.mssm.edu/education/students/handbook-policies/mistreatment-policy"
+        },
+        "community": {
+          "name": "Asian Pacific American Medical Student Association",
+          "url": "https://webcommons.mssm.edu/apamsa/"
+        }
+      }
+    },
+    {
+      "id": 159391,
+      "name": "Louisiana State University",
+      "aliases": [
+        "Louisiana State University",
+        "LSU",
+        "LSU Baton Rouge",
+        "Louisiana State University and Agricultural & Mechanical College",
+        "Louisiana State Baton Rouge"
+      ],
+      "city": "Baton Rouge",
+      "state": "LA",
+      "address": "156 Thomas Boyd Hall, Baton Rouge, LA 70803",
+      "website": "https://www.lsu.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the Chancellor",
+          "url": "https://www.lsu.edu/chancellor/",
+          "leader": {
+            "name": "James T. Dalton",
+            "greeting": "Chancellor Dalton",
+            "source": "https://www.lsu.edu/chancellor/about.php"
+          }
+        },
+        "provost": {
+          "name": "Office of Academic Affairs",
+          "url": "https://www.lsu.edu/academicaffairs/about-us/executive-leadership.php",
+          "email": "provost@lsu.edu",
+          "leader": {
+            "name": "Joseph P. Messina",
+            "greeting": "Provost Messina",
+            "source": "https://www.lsu.edu/academicaffairs/about-us/executive-leadership.php"
+          }
+        },
+        "student": {
+          "name": "Division of Student Affairs",
+          "url": "https://lsu.edu/student-affairs/contact/who/index.php",
+          "email": "studentaffairs@lsu.edu",
+          "leader": {
+            "name": "Beth Newell",
+            "greeting": "Dean Newell",
+            "source": "https://lsu.edu/student-affairs/contact/who/index.php"
+          }
+        },
+        "counseling": {
+          "name": "Student Health Center Mental Health Service",
+          "url": "https://www.lsu.edu/shc/mental-health/index.php"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.lsu.edu/global-engagement/about/units/iss.php"
+        },
+        "reporting": {
+          "name": "Office of Civil Rights and Title IX Incident Reporting",
+          "url": "https://www.lsu.edu/ocr-tix/reporting/index.php"
+        },
+        "community": {
+          "name": "Asian Student Union",
+          "url": "https://tigerlink.lsu.edu/club_signup?category_tags=&group_type=11049778"
+        }
+      }
+    },
+    {
+      "id": 123952,
+      "name": "Southern California Institute of Architecture",
+      "aliases": [
+        "Southern California Institute of Architecture",
+        "SCI-Arc",
+        "SCI Arc",
+        "SCIARC",
+        "Southern California Institute of Architecture Los Angeles"
+      ],
+      "city": "Los Angeles",
+      "state": "CA",
+      "address": "960 East 3rd Street, Los Angeles, CA 90013",
+      "website": "https://www.sciarc.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Director’s Office",
+          "url": "https://www.sciarc.edu/institution/people/staff",
+          "email": "sci-arc_directors_office@sciarc.edu",
+          "leader": {
+            "name": "Winka Dubbeldam",
+            "greeting": "Director Dubbeldam",
+            "source": "https://www.sciarc.edu/institution/people/leadership"
+          }
+        },
+        "provost": {
+          "name": "Vice Director and Chief Academic Officer",
+          "url": "https://www.sciarc.edu/institution/people/staff",
+          "email": "darin_johnstone@sciarc.edu",
+          "leader": {
+            "name": "Darin Johnstone",
+            "greeting": "Vice Director Johnstone",
+            "source": "https://www.sciarc.edu/institution/people/leadership"
+          }
+        },
+        "student": {
+          "name": "Student Services",
+          "url": "https://www.sciarc.edu/institution/people/staff",
+          "email": "tea_bogue@sciarc.edu",
+          "leader": {
+            "name": "Tea Bogue",
+            "greeting": "Tea Bogue",
+            "source": "https://www.sciarc.edu/institution/people/staff"
+          }
+        },
+        "counseling": {
+          "name": "Wellness, Health, and Safety",
+          "url": "https://www.sciarc.edu/campus-life/campus-wellness-health-and-safety"
+        },
+        "international": {
+          "name": "International Student Advising",
+          "url": "https://www.sciarc.edu/campus-life/career-academic-advising"
+        },
+        "reporting": {
+          "name": "Equal Opportunity, Harassment, and Nondiscrimination Policy",
+          "url": "https://www.sciarc.edu/institution/resources/policies-and-disclosures/nondiscrimination-policy"
         }
       }
     }
