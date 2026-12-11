@@ -8,7 +8,10 @@ const resultStatus = document.getElementById('school-search-status');
 const draftSection = document.getElementById('school-draft');
 const draftHeading = document.getElementById('school-draft-title');
 const campusAddress = document.getElementById('school-campus');
-const ucsdResponse = document.getElementById('school-ucsd-response');
+const responseNotice = document.getElementById('school-response-notice');
+const responseNoticeTitle = document.getElementById('school-response-notice-title');
+const responseNoticeSummary = document.getElementById('school-response-summary');
+const responseNoticeLink = document.getElementById('school-response-link');
 const contactsList = document.getElementById('school-contacts');
 const resourceList = document.getElementById('school-resources');
 const eventList = document.getElementById('school-events');
@@ -219,7 +222,13 @@ function selectSchool(school) {
   draft.dataset.schoolId = String(school.id);
   draftHeading.textContent = school.name;
   campusAddress.textContent = school.address;
-  ucsdResponse.hidden = school.id !== 110680;
+  const response = document.querySelector(`#university-responses article[id][data-campus-id="${school.id}"]`);
+  responseNotice.hidden = !response;
+  if (response) {
+    responseNoticeTitle.textContent = `${school.name} has responded`;
+    responseNoticeSummary.textContent = response.dataset.draftSummary || '';
+    responseNoticeLink.href = `#${response.id}`;
+  }
   draftStatus.textContent = '';
   contactsList.replaceChildren();
   resourceList.replaceChildren();
