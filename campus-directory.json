@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 201,
+  "schoolCount": 208,
   "schools": [
     {
       "id": 186380,
@@ -2433,7 +2433,11 @@
       "name": "Northeastern University",
       "aliases": [
         "Northeastern University",
-        "NEU"
+        "NEU",
+        "Khoury",
+        "Khoury College",
+        "Khoury College of Computer Sciences",
+        "Northeastern Khoury"
       ],
       "city": "Boston",
       "state": "MA",
@@ -11513,6 +11517,425 @@
           "url": "https://www.concordia.ca/about/policies/spotlight/code-of-rights-and-responsibilities-bd-3.html"
         }
       }
+    },
+    {
+      "id": 19332687812,
+      "name": "Carleton University",
+      "aliases": [
+        "Carleton",
+        "Carleton University Ottawa",
+        "Carleton Ottawa",
+        "Carleton University Ottawa Canada"
+      ],
+      "city": "Ottawa",
+      "state": "ON",
+      "country": "Canada",
+      "address": "1125 Colonel By Drive, Ottawa, ON K1S 5B6, Canada",
+      "website": "https://carleton.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://carleton.ca/president/contact/",
+          "email": "presidents.office@carleton.ca",
+          "leader": {
+            "name": "Wisdom Tettey",
+            "greeting": "President Tettey",
+            "source": "https://carleton.ca/about/governance/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President (Academic)",
+          "url": "https://carleton.ca/provost/",
+          "email": "provost@carleton.ca",
+          "leader": {
+            "name": "L. Pauline Rankin",
+            "greeting": "Provost Rankin",
+            "source": "https://carleton.ca/provost/"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice-President (Students and Enrolment)",
+          "url": "https://carleton.ca/students-enrolment/about/management-listing/",
+          "email": "vpstudents@carleton.ca",
+          "leader": {
+            "name": "Suzanne Blanchard",
+            "greeting": "Vice-President Blanchard",
+            "source": "https://carleton.ca/students-enrolment/about/management-listing/"
+          }
+        },
+        "counseling": {
+          "name": "Health and Counselling Services",
+          "url": "https://students.carleton.ca/services/counselling-services/"
+        },
+        "international": {
+          "name": "Global Opportunities and International Student Services Office",
+          "url": "https://carleton.ca/go-isso/contact-us/"
+        },
+        "reporting": {
+          "name": "Discrimination, Harassment and Accommodation Response",
+          "url": "https://students.carleton.ca/services/human-rights/"
+        }
+      }
+    },
+    {
+      "id": 190761,
+      "name": "Dominican University New York",
+      "aliases": [
+        "DUNY",
+        "Dominican College",
+        "Dominican University NY",
+        "Dominican University Orangeburg",
+        "Dominican College of Blauvelt"
+      ],
+      "city": "Orangeburg",
+      "state": "NY",
+      "address": "470 Western Highway, Orangeburg, NY 10962",
+      "website": "https://www.duny.edu/",
+      "vigils": [
+        "scarsdale-oca-memorial"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.duny.edu/employee/dr-manuel-martinez-ph-d/",
+          "leader": {
+            "name": "Manuel Martínez",
+            "greeting": "President Martínez",
+            "source": "https://www.duny.edu/employee/dr-manuel-martinez-ph-d/"
+          }
+        },
+        "provost": {
+          "name": "Vice President for Academic Affairs",
+          "url": "https://www.duny.edu/college-leadership/",
+          "email": "kevin.hermberg@duny.edu",
+          "leader": {
+            "name": "Kevin Hermberg",
+            "greeting": "Vice President Hermberg",
+            "source": "https://www.duny.edu/college-leadership/"
+          }
+        },
+        "student": {
+          "name": "Vice President for Enrollment and Student Development and Dean of Students",
+          "url": "https://www.duny.edu/campus-life/faculty-staff/",
+          "email": "john.burke@duny.edu",
+          "leader": {
+            "name": "John Burke",
+            "greeting": "Dean Burke",
+            "source": "https://www.duny.edu/campus-life/faculty-staff/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.duny.edu/health-safety-wellness/counseling-services/"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.duny.edu/international-students/"
+        },
+        "reporting": {
+          "name": "Title VI Discrimination, Harassment and Civil Rights",
+          "url": "https://www.duny.edu/health-safety-wellness/title-vi-discrimination-harassment-civil-rights/"
+        }
+      }
+    },
+    {
+      "id": 166489,
+      "name": "Longy School of Music of Bard College",
+      "aliases": [
+        "Longy",
+        "Longy School of Music",
+        "Longy Conservatory",
+        "Longy Bard"
+      ],
+      "city": "Cambridge",
+      "state": "MA",
+      "address": "27 Garden Street, Cambridge, MA 02138",
+      "website": "https://longy.edu/",
+      "vigils": [
+        "boston"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://longy.edu/about/staff/",
+          "email": "president@longy.edu",
+          "leader": {
+            "name": "Karen Zorn",
+            "greeting": "President Zorn",
+            "source": "https://longy.edu/about/leadership/"
+          }
+        },
+        "provost": {
+          "name": "Dean, Academic Affairs",
+          "url": "https://longy.edu/about/staff/",
+          "email": "treece@longy.edu",
+          "leader": {
+            "name": "Tyler Reece",
+            "greeting": "Dean Reece",
+            "source": "https://longy.edu/about/staff/"
+          }
+        },
+        "student": {
+          "name": "Associate Dean and Student Resources",
+          "url": "https://longy.edu/student-resources-page/",
+          "email": "rteeters@longy.edu",
+          "leader": {
+            "name": "Rebecca Teeters",
+            "greeting": "Associate Dean Teeters",
+            "source": "https://longy.edu/about/staff/"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health Support",
+          "url": "https://longy.edu/about/mental-health-professionals/"
+        },
+        "international": {
+          "name": "International Student Resources",
+          "url": "https://longy.edu/about/international-student-resources/"
+        },
+        "reporting": {
+          "name": "Student Handbook and Campus Reporting Procedures",
+          "url": "https://longy.edu/student-handbook/"
+        }
+      }
+    },
+    {
+      "id": 230959,
+      "name": "Middlebury College",
+      "aliases": [
+        "Middlebury",
+        "Middlebury Vermont",
+        "Middlebury VT",
+        "Midd College"
+      ],
+      "city": "Middlebury",
+      "state": "VT",
+      "address": "14 Old Chapel Road, Middlebury, VT 05753",
+      "website": "https://www.middlebury.edu/college",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.middlebury.edu/president/contact-us",
+          "email": "ibaucom@middlebury.edu",
+          "leader": {
+            "name": "Ian Baucom",
+            "greeting": "President Baucom",
+            "source": "https://www.middlebury.edu/about/senior-leadership"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.middlebury.edu/provost/about/staff",
+          "email": "emily@middlebury.edu",
+          "leader": {
+            "name": "Emily Chan",
+            "greeting": "Provost Chan",
+            "source": "https://www.middlebury.edu/about/senior-leadership"
+          }
+        },
+        "student": {
+          "name": "Vice President for Student Affairs",
+          "url": "https://www.middlebury.edu/student-affairs",
+          "email": "sruzicka@middlebury.edu",
+          "leader": {
+            "name": "Smita Ruzicka",
+            "greeting": "Vice President Ruzicka",
+            "source": "https://www.middlebury.edu/about/senior-leadership"
+          }
+        },
+        "counseling": {
+          "name": "Middlebury Counseling",
+          "url": "https://www.middlebury.edu/counseling"
+        },
+        "international": {
+          "name": "International Student and Scholar Services",
+          "url": "https://www.middlebury.edu/international-student-and-scholar-services"
+        },
+        "reporting": {
+          "name": "Civil Rights Reporting",
+          "url": "https://www.middlebury.edu/title-IX/file-report-or-complaint/reporting-middlebury"
+        }
+      }
+    },
+    {
+      "id": 121044,
+      "name": "Pasadena City College",
+      "aliases": [
+        "PCC",
+        "Pasadena CC",
+        "Pasadena Community College",
+        "Pasadena City College Colorado Campus"
+      ],
+      "city": "Pasadena",
+      "state": "CA",
+      "address": "1570 East Colorado Boulevard, Pasadena, CA 91106",
+      "website": "https://pasadena.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the Superintendent-President",
+          "url": "https://pasadena.edu/about/president/",
+          "email": "pccprez@pasadena.edu",
+          "leader": {
+            "name": "José A. Gómez",
+            "greeting": "President Gómez",
+            "source": "https://pasadena.edu/about/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Assistant Superintendent and Vice President of Instruction",
+          "url": "https://pasadena.edu/about/structure/",
+          "leader": {
+            "name": "Laura Ramirez",
+            "greeting": "Vice President Ramirez",
+            "source": "https://pasadena.edu/about/structure/"
+          }
+        },
+        "student": {
+          "name": "Office of the Assistant Superintendent and Vice President of Student Services",
+          "url": "https://pasadena.edu/about/structure/",
+          "leader": {
+            "name": "Ivan Peña-Leon",
+            "greeting": "Vice President Peña-Leon",
+            "source": "https://pasadena.edu/about/structure/"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health and Wellness Services",
+          "url": "https://pasadena.edu/campus-life/mental-health-and-wellness-services/"
+        },
+        "international": {
+          "name": "International Student Center",
+          "url": "https://pasadena.edu/academics/international-students/support-and-pathways/"
+        },
+        "reporting": {
+          "name": "Discrimination and Harassment Complaint Resolution",
+          "url": "https://www.pasadena.edu/hr/eeo/complaint-resolution.php"
+        }
+      }
+    },
+    {
+      "id": 155317,
+      "name": "University of Kansas",
+      "aliases": [
+        "KU",
+        "KU Lawrence",
+        "Kansas University",
+        "Kansas Jayhawks",
+        "University of Kansas Lawrence"
+      ],
+      "city": "Lawrence",
+      "state": "KS",
+      "address": "1450 Jayhawk Boulevard, Lawrence, KS 66045",
+      "website": "https://www.ku.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the Chancellor",
+          "url": "https://chancellor.ku.edu/people/douglas-girod",
+          "email": "kuchancellor@ku.edu",
+          "leader": {
+            "name": "Douglas A. Girod",
+            "greeting": "Chancellor Girod",
+            "source": "https://chancellor.ku.edu/people/douglas-girod"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Executive Vice Chancellor",
+          "url": "https://provost.ku.edu/",
+          "email": "provost@ku.edu",
+          "leader": {
+            "name": "Arash Mafi",
+            "greeting": "Provost Mafi",
+            "source": "https://provost.ku.edu/"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice Provost for Student Affairs",
+          "url": "https://studentaffairs.ku.edu/people/tammara-durham",
+          "email": "studentaffairs@ku.edu",
+          "leader": {
+            "name": "Tammara Durham",
+            "greeting": "Vice Provost Durham",
+            "source": "https://studentaffairs.ku.edu/people/tammara-durham"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://caps.ku.edu/"
+        },
+        "international": {
+          "name": "International Support Services Advising",
+          "url": "https://iss.ku.edu/advising"
+        },
+        "reporting": {
+          "name": "Office of Civil Rights and Title IX",
+          "url": "https://civilrights.ku.edu/contact"
+        }
+      }
+    },
+    {
+      "id": 168218,
+      "name": "Wellesley College",
+      "aliases": [
+        "Wellesley",
+        "Wellesley Massachusetts"
+      ],
+      "city": "Wellesley",
+      "state": "MA",
+      "address": "106 Central Street, Wellesley, MA 02481",
+      "website": "https://www.wellesley.edu/",
+      "vigils": [
+        "boston"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.wellesley.edu/about-us/president",
+          "email": "presidentsoffice@wellesley.edu",
+          "leader": {
+            "name": "Paula A. Johnson",
+            "greeting": "President Johnson",
+            "source": "https://www.wellesley.edu/about-us/president"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Dean of the College",
+          "url": "https://www.wellesley.edu/about-us/president/provost",
+          "email": "provost@wellesley.edu",
+          "leader": {
+            "name": "Courtney Coile",
+            "greeting": "Provost Coile",
+            "source": "https://www.wellesley.edu/about-us/president/provost"
+          }
+        },
+        "student": {
+          "name": "Vice President and Dean of Students",
+          "url": "https://www.wellesley.edu/about-us/president/senior-leadership",
+          "email": "deanofstudentsoffice@wellesley.edu",
+          "leader": {
+            "name": "Sheilah Shaw Horton",
+            "greeting": "Dean Shaw Horton",
+            "source": "https://www.wellesley.edu/about-us/president/senior-leadership"
+          }
+        },
+        "counseling": {
+          "name": "Stone Center Counseling Service",
+          "url": "https://www.wellesley.edu/life-at-wellesley/health-wellness"
+        },
+        "international": {
+          "name": "Slater International Center",
+          "url": "https://www.wellesley.edu/people/tana-ruegamer"
+        },
+        "reporting": {
+          "name": "Office of Nondiscrimination",
+          "url": "https://www.wellesley.edu/about-us/offices-departments/nondiscrimination/notice-of-nondiscrimination"
+        }
+      }
     }
   ],
   "vigils": {
@@ -11891,6 +12314,14 @@
       "address": "Richmond Public Library Plaza, 7700 Minoru Gate, Richmond, BC",
       "url": "https://www.eventbrite.com/e/justice-for-jacky-liang-a-community-candlelight-vigil-tickets-2006245245536",
       "expires": "2026-12-13T10:00:00Z"
+    },
+    "scarsdale-oca-memorial": {
+      "title": "OCA Westchester and Hudson Valley vigil for Jacky Liang",
+      "city": "Scarsdale, NY",
+      "when": "Sat, Dec 12 · 1:30–3:30 PM EST",
+      "address": "Chase Park, 32 Chase Road, Scarsdale, NY 10583",
+      "url": "https://www.oca-whv.org/event-details/jackyliang",
+      "expires": "2026-12-13T06:00:00Z"
     }
   }
 }

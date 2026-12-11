@@ -12,7 +12,7 @@ const campusBaselines = new Map(Object.entries({
   198419: 1, // Duke University
   217493: 1, // Rhode Island School of Design
   145637: 1, // University of Illinois Urbana-Champaign
-  193900: 1, // New York University
+  193900: 2, // New York University: one reported and one already tracked
   194578: 1, // Pratt Institute
   186131: 1, // Princeton University
   166683: 2, // Massachusetts Institute of Technology
