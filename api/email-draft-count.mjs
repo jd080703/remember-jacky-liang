@@ -2,6 +2,7 @@ import campusDirectory from '../campus-directory.json' with { type: 'json' };
 
 const campusPathPrefix = '/email-draft/school/';
 const campusNames = new Map(campusDirectory.schools.map(({ id, name }) => [String(id), name]));
+const campusActivityWindow = 30 * 24 * 60 * 60 * 1000;
 
 function unavailable() {
   return Response.json({ error: 'Email draft count unavailable' }, {
@@ -27,10 +28,13 @@ async function queryVisits(endpoint, params, token) {
 }
 
 async function getCampusActivity(token) {
+  const now = Date.now();
   const rows = await queryVisits('aggregate', {
     by: 'requestPath',
     filter: `startswith(requestPath, '${campusPathPrefix}')`,
     limit: '250',
+    since: new Date(now - campusActivityWindow).toISOString(),
+    until: new Date(now).toISOString(),
   }, token);
   if (!Array.isArray(rows)) throw new Error('Vercel returned an invalid draft activity breakdown');
 
