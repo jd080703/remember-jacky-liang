@@ -4,7 +4,8 @@ const campusPathPrefix = '/email-draft/school/';
 const campusNames = new Map(campusDirectory.schools.map(({ id, name }) => [`${campusPathPrefix}${id}`, name]));
 const campusActivityWindow = 30 * 24 * 60 * 60 * 1000;
 const campusQuerySize = 50;
-const campusBaselineTime = Date.parse('2026-12-11T06:52:27Z');
+const campusBaselineHour = Date.parse('2026-12-11T06:00:00Z');
+const trackedAtBaseline = new Map([[`${campusPathPrefix}193900`, 1]]); // NYU
 const campusBaselines = new Map(Object.entries({
   243744: 3, // Stanford University
   190150: 3, // Columbia University
@@ -69,16 +70,18 @@ async function queryCampusVisits(paths, since, until, token) {
 async function getCampusActivity(token) {
   const now = Date.now();
   const windowStart = now - campusActivityWindow;
-  // Start from the confirmed snapshot to avoid counting tracked activity from before it twice.
+  // The analytics breakdown starts at the hour. Subtract activity already present at the snapshot.
   const [newVisits, otherVisits] = await Promise.all([
-    queryCampusVisits([...campusBaselines.keys()], Math.max(windowStart, campusBaselineTime), now, token),
+    queryCampusVisits([...campusBaselines.keys()], Math.max(windowStart, campusBaselineHour), now, token),
     queryCampusVisits(otherCampusPaths, windowStart, now, token),
   ]);
 
   const totals = new Map(campusBaselines);
+  const includesBaselineHour = windowStart < campusBaselineHour + 60 * 60 * 1000;
   for (const { requestPath, visitors } of [...newVisits, ...otherVisits]) {
     if (campusNames.has(requestPath) && Number.isSafeInteger(visitors) && visitors > 0) {
-      totals.set(requestPath, (totals.get(requestPath) ?? 0) + visitors);
+      const alreadyCounted = includesBaselineHour ? trackedAtBaseline.get(requestPath) ?? 0 : 0;
+      totals.set(requestPath, (totals.get(requestPath) ?? 0) + Math.max(0, visitors - alreadyCounted));
     }
   }
   const campuses = [...totals].map(([path, visitors]) => ({ name: campusNames.get(path), visitors }));
