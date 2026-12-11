@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 208,
+  "schoolCount": 259,
   "schools": [
     {
       "id": 186380,
@@ -11934,6 +11934,2543 @@
         "reporting": {
           "name": "Office of Nondiscrimination",
           "url": "https://www.wellesley.edu/about-us/offices-departments/nondiscrimination/notice-of-nondiscrimination"
+        }
+      }
+    },
+    {
+      "id": 168342,
+      "name": "Williams College",
+      "aliases": [
+        "Williams",
+        "Williams Williamstown"
+      ],
+      "city": "Williamstown",
+      "state": "MA",
+      "address": "880 Main St, Williamstown, MA 01267",
+      "website": "https://www.williams.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://president.williams.edu/profile/msm8/",
+          "email": "msm8@williams.edu",
+          "leader": {
+            "name": "Maud S. Mandel",
+            "greeting": "President Mandel",
+            "source": "https://president.williams.edu/profile/msm8/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://provost.williams.edu/"
+        },
+        "student": {
+          "name": "Dean of the College",
+          "url": "https://dean.williams.edu/",
+          "leader": {
+            "name": "Gretchen Long",
+            "greeting": "Dean Long",
+            "source": "https://dean.williams.edu/"
+          }
+        },
+        "counseling": {
+          "name": "Integrative Wellbeing Services",
+          "url": "https://health.williams.edu/what-is-integrative-wellbeing/"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://iss.williams.edu/about-us/"
+        },
+        "reporting": {
+          "name": "Bias Incident Reporting",
+          "url": "https://diversity.williams.edu/bias-incident-reporting/"
+        }
+      }
+    },
+    {
+      "id": 164465,
+      "name": "Amherst College",
+      "aliases": [
+        "Amherst College MA",
+        "Amherst Liberal Arts College"
+      ],
+      "city": "Amherst",
+      "state": "MA",
+      "address": "Boltwood Avenue, Amherst, MA 01002-5000",
+      "website": "https://www.amherst.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.amherst.edu/about/president-college-leadership/president/contact",
+          "email": "president@amherst.edu",
+          "leader": {
+            "name": "Michael A. Elliott",
+            "greeting": "President Elliott",
+            "source": "https://www.amherst.edu/about/president-college-leadership/president/contact"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Dean of the Faculty",
+          "url": "https://www.amherst.edu/academiclife/provost_dean_faculty"
+        },
+        "student": {
+          "name": "Office of Student Affairs",
+          "url": "https://www.amherst.edu/offices/student-affairs",
+          "email": "studentaffairs@amherst.edu"
+        },
+        "counseling": {
+          "name": "Center for Counseling and Mental Health",
+          "url": "https://www.amherst.edu/campuslife/health-safety-wellness/counseling/"
+        },
+        "international": {
+          "name": "Center for International Student Engagement",
+          "url": "https://www.amherst.edu/campuslife/our-community/international"
+        },
+        "reporting": {
+          "name": "Bias Reporting",
+          "url": "https://www.amherst.edu/about/diversity/for-students-faculty-staff/bias-reporting"
+        }
+      }
+    },
+    {
+      "id": 161004,
+      "name": "Bowdoin College",
+      "aliases": [
+        "Bowdoin"
+      ],
+      "city": "Brunswick",
+      "state": "ME",
+      "address": "255 Maine Street, Brunswick, ME 04011",
+      "website": "https://www.bowdoin.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.bowdoin.edu/president/",
+          "email": "zaki@bowdoin.edu",
+          "leader": {
+            "name": "Safa R. Zaki",
+            "greeting": "President Zaki",
+            "source": "https://www.bowdoin.edu/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Dean for Academic Affairs",
+          "url": "https://www.bowdoin.edu/academic-affairs/index.html"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.bowdoin.edu/dean-of-students/index.html"
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.bowdoin.edu/counseling/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.bowdoin.edu/identity-culture/international-students/index.html"
+        },
+        "reporting": {
+          "name": "Office of Institutional Equity and Compliance",
+          "url": "https://www.bowdoin.edu/institutional-equity-compliance/make-a-report/index.html"
+        }
+      }
+    },
+    {
+      "id": 112260,
+      "name": "Claremont McKenna College",
+      "aliases": [
+        "Claremont McKenna",
+        "CMC Claremont"
+      ],
+      "city": "Claremont",
+      "state": "CA",
+      "address": "500 E 9th St, Claremont, CA 91711-6400",
+      "website": "https://www.cmc.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.cmc.edu/directory/presidents-office",
+          "email": "william.dudley@cmc.edu",
+          "leader": {
+            "name": "William C. Dudley",
+            "greeting": "President Dudley",
+            "source": "https://www.cmc.edu/president"
+          }
+        },
+        "provost": {
+          "name": "Dean of the Faculty",
+          "url": "https://www.cmc.edu/directory/dean-of-the-faculty",
+          "leader": {
+            "name": "Heather Antecol",
+            "greeting": "Dean Antecol",
+            "source": "https://www.cmc.edu/directory/dean-of-the-faculty"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.cmc.edu/directory/dean-of-students",
+          "leader": {
+            "name": "Jimmy Doan",
+            "greeting": "Dean Doan",
+            "source": "https://www.cmc.edu/directory/dean-of-students"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health",
+          "url": "https://www.cmc.edu/student-life/health-and-wellbeing/mental-health"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.cmc.edu/student-life/international-student-services"
+        },
+        "reporting": {
+          "name": "Report a Concern",
+          "url": "https://www.cmc.edu/report-a-concern"
+        }
+      }
+    },
+    {
+      "id": 121345,
+      "name": "Pomona College",
+      "aliases": [
+        "Pomona College Claremont",
+        "Pomona Liberal Arts"
+      ],
+      "city": "Claremont",
+      "state": "CA",
+      "address": "550 N College Ave, Claremont, CA 91711-4434",
+      "website": "https://www.pomona.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "The Office of President G. Gabrielle Starr",
+          "url": "https://www.pomona.edu/administration/president",
+          "email": "president@pomona.edu",
+          "leader": {
+            "name": "G. Gabrielle Starr",
+            "greeting": "President Starr",
+            "source": "https://www.pomona.edu/administration/president"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs Leadership",
+          "url": "https://www.pomona.edu/about/college-leadership"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.pomona.edu/administration/dean-of-students",
+          "email": "studentaffairs@pomona.edu",
+          "leader": {
+            "name": "Avis Hinkson",
+            "greeting": "Dean Hinkson",
+            "source": "https://www.pomona.edu/administration/dean-of-students"
+          }
+        },
+        "counseling": {
+          "name": "Monsour Counseling and Psychological Services",
+          "url": "https://services.claremont.edu/mcaps/"
+        },
+        "international": {
+          "name": "International Student and Scholar Services",
+          "url": "https://www.pomona.edu/international-student-scholar-services"
+        },
+        "reporting": {
+          "name": "Reporting & Responding to Bias-Related Incidents",
+          "url": "https://www.pomona.edu/administration/dean-of-students/student-conduct/bias-report"
+        }
+      }
+    },
+    {
+      "id": 216287,
+      "name": "Swarthmore College",
+      "aliases": [
+        "Swarthmore",
+        "Swat Swarthmore"
+      ],
+      "city": "Swarthmore",
+      "state": "PA",
+      "address": "500 College Ave, Swarthmore, PA 19081",
+      "website": "https://www.swarthmore.edu/",
+      "vigils": [
+        "princeton-nj"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.swarthmore.edu/presidents-office",
+          "leader": {
+            "name": "Valerie Smith",
+            "greeting": "President Smith",
+            "source": "https://www.swarthmore.edu/presidents-office"
+          }
+        },
+        "provost": {
+          "name": "Provost's Office",
+          "url": "https://www.swarthmore.edu/provosts-office"
+        },
+        "student": {
+          "name": "Dean of Students Office",
+          "url": "https://www.swarthmore.edu/dean-students",
+          "email": "deans@swarthmore.edu",
+          "leader": {
+            "name": "Stephanie Ives",
+            "greeting": "Vice President Ives",
+            "source": "https://www.swarthmore.edu/dean-students"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://www.swarthmore.edu/counseling-and-psychological-services"
+        },
+        "international": {
+          "name": "International Student Center",
+          "url": "https://www.swarthmore.edu/international-student-center"
+        },
+        "reporting": {
+          "name": "Office of Equal Opportunity",
+          "url": "https://www.swarthmore.edu/equal-opportunity"
+        }
+      }
+    },
+    {
+      "id": 164155,
+      "name": "United States Naval Academy",
+      "aliases": [
+        "USNA",
+        "U.S. Naval Academy",
+        "Naval Academy",
+        "Annapolis Naval Academy"
+      ],
+      "city": "Annapolis",
+      "state": "MD",
+      "address": "121 Blake Road, Annapolis, MD 21402-1300",
+      "website": "https://www.usna.edu/homepage.php",
+      "vigils": [
+        "washington-dc"
+      ],
+      "offices": {
+        "president": {
+          "name": "Superintendent through the Public Affairs Office",
+          "url": "https://www.usna.edu/PAO/Superintendent/",
+          "email": "pao@usna.edu",
+          "leader": {
+            "name": "Michael J. Borgschulte",
+            "greeting": "Lieutenant General Borgschulte",
+            "source": "https://www.usna.edu/PAO/Superintendent/bio.php"
+          }
+        },
+        "provost": {
+          "name": "Academic Dean and Provost",
+          "url": "https://www.usna.edu/Academics/Academic-Dean/index.php"
+        },
+        "student": {
+          "name": "Commandant of Midshipmen",
+          "url": "https://www.usna.edu/Commandant/index.php"
+        },
+        "counseling": {
+          "name": "Midshipmen Development Center",
+          "url": "https://www.usna.edu/MDC/"
+        },
+        "international": {
+          "name": "International Programs Office",
+          "url": "https://www.usna.edu/InternationalProgram/index.php"
+        },
+        "reporting": {
+          "name": "Command Managed Equal Opportunity",
+          "url": "https://usna.edu/Commandant/CMEO/index.php"
+        }
+      }
+    },
+    {
+      "id": 115409,
+      "name": "Harvey Mudd College",
+      "aliases": [
+        "Harvey Mudd",
+        "HMC"
+      ],
+      "city": "Claremont",
+      "state": "CA",
+      "address": "301 Platt Blvd., Claremont, CA 91711",
+      "website": "https://www.hmc.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "President's Office",
+          "url": "https://www.hmc.edu/presidents-office/",
+          "email": "president@hmc.edu",
+          "leader": {
+            "name": "Harriet B. Nembhard",
+            "greeting": "President Nembhard",
+            "source": "https://www.hmc.edu/presidents-office/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Dean of the Faculty",
+          "url": "https://www.hmc.edu/dean-of-faculty/dof-staff/",
+          "leader": {
+            "name": "Karl Haushalter",
+            "greeting": "Dean Haushalter",
+            "source": "https://www.hmc.edu/dean-of-faculty/dof-staff/"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.hmc.edu/dos/dean-of-students/",
+          "email": "dean_of_students@g.hmc.edu"
+        },
+        "counseling": {
+          "name": "Monsour Counseling and Psychological Services",
+          "url": "https://services.claremont.edu/mcaps/"
+        },
+        "international": {
+          "name": "International Students and Scholars Staff",
+          "url": "https://www.hmc.edu/international-students/staff/"
+        },
+        "reporting": {
+          "name": "Bias Incident Reporting",
+          "url": "https://www.hmc.edu/diversity/bias-incident-reporting/"
+        }
+      }
+    },
+    {
+      "id": 197036,
+      "name": "United States Military Academy",
+      "aliases": [
+        "USMA",
+        "U.S. Military Academy",
+        "West Point"
+      ],
+      "city": "West Point",
+      "state": "NY",
+      "address": "606 Thayer Rd, West Point, NY 10996",
+      "website": "https://www.westpoint.edu/",
+      "vigils": [
+        "scarsdale-oca-memorial",
+        "r-bf4f4feb"
+      ],
+      "offices": {
+        "president": {
+          "name": "Superintendent through the Public Affairs Office",
+          "url": "https://www.westpoint.edu/about/academy-leadership/office-of-the-superintendent",
+          "email": "paoinformation@westpoint.edu",
+          "leader": {
+            "name": "James B. Bartholomees",
+            "greeting": "Lieutenant General Bartholomees",
+            "source": "https://www.army.mil/article/294697/west_point_welcomes_62nd_superintendent"
+          }
+        },
+        "provost": {
+          "name": "Office of the Dean of the Academic Board",
+          "url": "https://www.westpoint.edu/about/academy-leadership/office-of-the-dean"
+        },
+        "student": {
+          "name": "Commandant of Cadets",
+          "url": "https://www.westpoint.edu/about/academy-leadership/office-of-the-commandant"
+        },
+        "counseling": {
+          "name": "USMA Cadet Care",
+          "url": "https://keller.tricare.mil/USMA-Cadet-Care"
+        },
+        "international": {
+          "name": "International Cadet Program",
+          "url": "https://www.army.mil/article/221282/international_cadets_gather_together_for_a_reception_with_usma_leaders"
+        },
+        "reporting": {
+          "name": "Equal Opportunity Office",
+          "url": "https://www.westpoint.edu/directory/equal-opportunity-office"
+        }
+      }
+    },
+    {
+      "id": 128328,
+      "name": "United States Air Force Academy",
+      "aliases": [
+        "USAFA",
+        "U.S. Air Force Academy",
+        "Air Force Academy"
+      ],
+      "city": "USAF Academy",
+      "state": "CO",
+      "address": "2304 Cadet Drive, Suite 3800, USAF Academy, CO 80840-5002",
+      "website": "https://www.usafa.edu/",
+      "vigils": [
+        "denver"
+      ],
+      "offices": {
+        "president": {
+          "name": "Superintendent through the Public Affairs Office",
+          "url": "https://www.usafa.edu/about/leadership/",
+          "email": "usafa.cm.pa@us.af.mil",
+          "leader": {
+            "name": "Paul D. Moga",
+            "greeting": "Lieutenant General Moga",
+            "source": "https://www.usafa.edu/contact-us/"
+          }
+        },
+        "provost": {
+          "name": "Dean of the Faculty",
+          "url": "https://www.usafa.edu/about/leadership/"
+        },
+        "student": {
+          "name": "Commandant of Cadets",
+          "url": "https://www.usafa.edu/about/leadership/",
+          "leader": {
+            "name": "Brandon J. Tellez",
+            "greeting": "Brigadier General Tellez",
+            "source": "https://www.usafa.edu/about/leadership/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Advising",
+          "url": "https://www.usafa.edu/cadet-life/cadet-support-services/counseling-and-advising/"
+        },
+        "international": {
+          "name": "International Student",
+          "url": "https://www.usafa.edu/admissions/student-applicant/international-student/"
+        },
+        "reporting": {
+          "name": "Cadet Support and Reporting Resources",
+          "url": "https://www.usafa.edu/helping-agencies/"
+        }
+      }
+    },
+    {
+      "id": 197133,
+      "name": "Vassar College",
+      "aliases": [
+        "Vassar"
+      ],
+      "city": "Poughkeepsie",
+      "state": "NY",
+      "address": "124 Raymond Ave, Poughkeepsie, NY 12604",
+      "website": "https://www.vassar.edu/",
+      "vigils": [
+        "scarsdale-oca-memorial"
+      ],
+      "offices": {
+        "president": {
+          "name": "President",
+          "url": "https://www.vassar.edu/president/contact",
+          "email": "presidentsoffice@vassar.edu",
+          "leader": {
+            "name": "Elizabeth Bradley",
+            "greeting": "President Bradley",
+            "source": "https://www.vassar.edu/president/contact"
+          }
+        },
+        "provost": {
+          "name": "Office of the Dean of the Faculty",
+          "url": "https://offices.vassar.edu/dean-of-the-faculty/"
+        },
+        "student": {
+          "name": "Office of the Dean of the College",
+          "url": "https://offices.vassar.edu/dean-of-the-college/contact/",
+          "email": "deanofthecollege@vassar.edu"
+        },
+        "counseling": {
+          "name": "Counseling Service FAQ",
+          "url": "https://offices.vassar.edu/counseling-service/faq/"
+        },
+        "international": {
+          "name": "New Students",
+          "url": "https://www.vassar.edu/new-students/faqs/international"
+        },
+        "reporting": {
+          "name": "Reporting an Incident",
+          "url": "https://offices.vassar.edu/institutional-equity/reporting-an-incident/"
+        }
+      }
+    },
+    {
+      "id": 234207,
+      "name": "Washington and Lee University",
+      "aliases": [
+        "Washington & Lee",
+        "Washington and Lee",
+        "W&L",
+        "WLU Lexington"
+      ],
+      "city": "Lexington",
+      "state": "VA",
+      "address": "204 West Washington Street, Lexington, VA 24450-2116",
+      "website": "https://www.wlu.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.wlu.edu/about-w-l/leadership/office-of-the-president",
+          "email": "president@wlu.edu",
+          "leader": {
+            "name": "Kenneth P. Ruscio",
+            "greeting": "President Ruscio",
+            "source": "https://www.wlu.edu/about-w-l/leadership/office-of-the-president"
+          }
+        },
+        "provost": {
+          "name": "Provost's Office",
+          "url": "https://www.wlu.edu/provosts-office"
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.wlu.edu/campus-life/staff-directory",
+          "leader": {
+            "name": "Alex Miller",
+            "greeting": "Dean Miller",
+            "source": "https://www.wlu.edu/campus-life/staff-directory"
+          },
+          "email": "studentaffairs@wlu.edu"
+        },
+        "counseling": {
+          "name": "Schedule an Appointment",
+          "url": "https://www.wlu.edu/campus-life/health-and-wellness/lindley-counseling/schedule-an-appointment"
+        },
+        "international": {
+          "name": "Supporting International Students",
+          "url": "https://www.wlu.edu/center-for-international-education/faculty-and-staff-resources/supporting-international-students"
+        },
+        "reporting": {
+          "name": "Campus Discrimination and Harassment Resources",
+          "url": "https://www.wlu.edu/office-of-general-counsel/code-of-policies/discrimination-harassment-and-retaliation/university-policy-on-prohibited-discrimination-harassment-and-retaliation-other-than-sex"
+        }
+      }
+    },
+    {
+      "id": 191515,
+      "name": "Hamilton College",
+      "aliases": [
+        "Hamilton College Clinton",
+        "Hamilton NY"
+      ],
+      "city": "Clinton",
+      "state": "NY",
+      "address": "198 College Hill Rd, Clinton, NY 13323",
+      "website": "https://www.hamilton.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.hamilton.edu/offices/president/staff",
+          "email": "president@hamilton.edu",
+          "leader": {
+            "name": "Steven Tepper",
+            "greeting": "President Tepper",
+            "source": "https://www.hamilton.edu/offices/president/staff"
+          }
+        },
+        "provost": {
+          "name": "Dean of Faculty Office",
+          "url": "https://my.hamilton.edu/offices/dof",
+          "leader": {
+            "name": "Ngonidzashe Munemo",
+            "greeting": "Provost Munemo",
+            "source": "https://my.hamilton.edu/offices/dof"
+          }
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://my.hamilton.edu/offices/dos",
+          "leader": {
+            "name": "Chris Card",
+            "greeting": "Dean Card",
+            "source": "https://my.hamilton.edu/offices/dos"
+          },
+          "email": "ccard@hamilton.edu"
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://www.hamilton.edu/offices/counselingcenter/home"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.hamilton.edu/offices/international-student-services/home"
+        },
+        "reporting": {
+          "name": "Policies",
+          "url": "https://www.hamilton.edu/offices/afs/policies/non-discrimination-statement"
+        }
+      }
+    },
+    {
+      "id": 130697,
+      "name": "Wesleyan University",
+      "aliases": [
+        "Wesleyan",
+        "Wesleyan Middletown"
+      ],
+      "city": "Middletown",
+      "state": "CT",
+      "address": "45 Wyllys Avenue, Middletown, CT 06459",
+      "website": "https://www.wesleyan.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.wesleyan.edu/president/",
+          "email": "presoffice@wesleyan.edu",
+          "leader": {
+            "name": "Michael S. Roth",
+            "greeting": "President Roth",
+            "source": "https://www.wesleyan.edu/president/"
+          }
+        },
+        "provost": {
+          "name": "Provost & Staff, Academic Affairs",
+          "url": "https://www.wesleyan.edu/acaf/about/",
+          "leader": {
+            "name": "Nicole Stanton",
+            "greeting": "Provost Stanton",
+            "source": "https://www.wesleyan.edu/acaf/about/"
+          }
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.wesleyan.edu/studentaffairs/about/"
+        },
+        "counseling": {
+          "name": "Welcome, Counseling and Psychological Services",
+          "url": "https://www.wesleyan.edu/caps/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.wesleyan.edu/oisa/contact.html"
+        },
+        "reporting": {
+          "name": "Discrimination, Harassment and Sexual Misconduct",
+          "url": "https://www.wesleyan.edu/inclusion/discrimination/"
+        }
+      }
+    },
+    {
+      "id": 173258,
+      "name": "Carleton College",
+      "aliases": [
+        "Carleton Northfield",
+        "Carleton College Minnesota"
+      ],
+      "city": "Northfield",
+      "state": "MN",
+      "address": "One North College Street, Northfield, MN 55057",
+      "website": "https://www.carleton.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.carleton.edu/president/",
+          "email": "president@carleton.edu",
+          "leader": {
+            "name": "Alison R. Byerly",
+            "greeting": "President Byerly",
+            "source": "https://www.carleton.edu/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.carleton.edu/provost/"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.carleton.edu/dean-of-students/",
+          "leader": {
+            "name": "Carolyn H. Livingston",
+            "greeting": "Dean Livingston",
+            "source": "https://www.carleton.edu/dean-of-students/"
+          }
+        },
+        "counseling": {
+          "name": "Student Health and Counseling",
+          "url": "https://www.carleton.edu/student-health/"
+        },
+        "international": {
+          "name": "Office of International Student Life",
+          "url": "https://www.carleton.edu/international/"
+        },
+        "reporting": {
+          "name": "Community Concern Reporting",
+          "url": "https://www.carleton.edu/dean-of-students/forms/community-concern/"
+        }
+      }
+    },
+    {
+      "id": 198385,
+      "name": "Davidson College",
+      "aliases": [
+        "Davidson"
+      ],
+      "city": "Davidson",
+      "state": "NC",
+      "address": "405 N. Main Street, Davidson, NC 28035",
+      "website": "https://www.davidson.edu/",
+      "vigils": [
+        "r-2eda2e7d"
+      ],
+      "offices": {
+        "president": {
+          "name": "President's Office",
+          "url": "https://www.davidson.edu/about/college-leadership/presidents-office",
+          "email": "president@davidson.edu",
+          "leader": {
+            "name": "Douglas Hicks",
+            "greeting": "President Hicks",
+            "source": "https://www.davidson.edu/about/college-leadership/presidents-office"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs",
+          "url": "https://www.davidson.edu/offices-and-services/academic-affairs"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.davidson.edu/offices-and-services/division-student-life/dean-students",
+          "leader": {
+            "name": "MarQuita Barker",
+            "greeting": "Dean Barker",
+            "source": "https://www.davidson.edu/offices-and-services/division-student-life/dean-students"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.davidson.edu/offices-and-services/student-health-and-well-being/counseling-services"
+        },
+        "international": {
+          "name": "International Student Engagement",
+          "url": "https://www.davidson.edu/offices-and-services/international-student-engagement"
+        },
+        "reporting": {
+          "name": "Discrimination and Harassment",
+          "url": "https://www.davidson.edu/offices-and-services/office-equity-compliance/discrimination-and-harassment"
+        }
+      }
+    },
+    {
+      "id": 153384,
+      "name": "Grinnell College",
+      "aliases": [
+        "Grinnell"
+      ],
+      "city": "Grinnell",
+      "state": "IA",
+      "address": "1121 Park Street, Grinnell, IA 50112-1690",
+      "website": "https://www.grinnell.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President",
+          "url": "https://www.grinnell.edu/about/leadership/president",
+          "email": "president@grinnell.edu",
+          "leader": {
+            "name": "Anne Harris",
+            "greeting": "President Harris",
+            "source": "https://www.grinnell.edu/about/leadership/president"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs and Dean of the College",
+          "url": "https://www.grinnell.edu/about/leadership/offices-services/dean"
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.grinnell.edu/about/leadership/offices-services/student-affairs",
+          "email": "studentaffairs@grinnell.edu"
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.grinnell.edu/about/leadership/offices-services/student-health/counseling"
+        },
+        "international": {
+          "name": "Office of International Student Affairs",
+          "url": "https://www.grinnell.edu/about/leadership/offices-services/student-affairs/oisa"
+        },
+        "reporting": {
+          "name": "Campus Discrimination and Harassment Resources",
+          "url": "https://www.grinnell.edu/campus-life/campus-living/sexual-respect/reporting"
+        }
+      }
+    },
+    {
+      "id": 189097,
+      "name": "Barnard College",
+      "aliases": [
+        "Barnard",
+        "Barnard Columbia"
+      ],
+      "city": "New York",
+      "state": "NY",
+      "address": "3009 Broadway, New York, NY 10027-6598",
+      "website": "https://barnard.edu/",
+      "vigils": [
+        "sub-2fe76c0d",
+        "brooklyn-family-vigil"
+      ],
+      "offices": {
+        "president": {
+          "name": "President Laura Rosenbury",
+          "url": "https://barnard.edu/profiles/president-laura-rosenbury",
+          "email": "presidentsoffice@barnard.edu",
+          "leader": {
+            "name": "Laura Rosenbury",
+            "greeting": "President Rosenbury",
+            "source": "https://barnard.edu/profiles/president-laura-rosenbury"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://barnard.edu/provost/office-of-the-provost",
+          "leader": {
+            "name": "Rebecca L. Walkowitz",
+            "greeting": "Provost Walkowitz",
+            "source": "https://barnard.edu/provost/office-of-the-provost"
+          }
+        },
+        "student": {
+          "name": "Dean of the College",
+          "url": "https://barnard.edu/college-leadership/dean-college"
+        },
+        "counseling": {
+          "name": "The Rosemary Furman Counseling Center",
+          "url": "https://barnard.edu/health-wellness/student-counseling"
+        },
+        "international": {
+          "name": "International Students",
+          "url": "https://barnard.edu/international-students"
+        },
+        "reporting": {
+          "name": "Office of Nondiscrimination",
+          "url": "https://barnard.edu/nondiscrimination"
+        }
+      }
+    },
+    {
+      "id": 233374,
+      "name": "University of Richmond",
+      "aliases": [
+        "Richmond University",
+        "U of Richmond",
+        "Richmond Spiders"
+      ],
+      "city": "University of Richmond",
+      "state": "VA",
+      "address": "410 Westhampton Way, University of Richmond, VA 23173",
+      "website": "https://www.richmond.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President's Cabinet",
+          "url": "https://president.richmond.edu/leadership/cabinet.html",
+          "email": "president@richmond.edu",
+          "leader": {
+            "name": "Kevin F. Hallock",
+            "greeting": "President Hallock",
+            "source": "https://president.richmond.edu/leadership/cabinet.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://provost.richmond.edu/"
+        },
+        "student": {
+          "name": "Office of the Vice President for Student Development",
+          "url": "https://studentdevelopment.richmond.edu/contact-us/",
+          "email": "todd.adams@richmond.edu",
+          "leader": {
+            "name": "Todd Adams",
+            "greeting": "Vice President Adams",
+            "source": "https://studentdevelopment.richmond.edu/contact-us/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://caps.richmond.edu/"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://global.richmond.edu/international-students/"
+        },
+        "reporting": {
+          "name": "Responding to Harassment",
+          "url": "https://provost.richmond.edu/about/harassment.html"
+        }
+      }
+    },
+    {
+      "id": 161086,
+      "name": "Colby College",
+      "aliases": [
+        "Colby",
+        "Colby Waterville"
+      ],
+      "city": "Waterville",
+      "state": "ME",
+      "address": "4000 Mayflower Hill Drive, Waterville, ME 04901-8840",
+      "website": "https://www.colby.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://news.colby.edu/story/david-a-greene-inducted-into-maine-business-hall-of-fame/",
+          "email": "president@colby.edu",
+          "leader": {
+            "name": "David A. Greene",
+            "greeting": "President Greene",
+            "source": "https://www.colby.edu/museum-board-of-governors/wp-content/uploads/sites/188/2024/09/MBOG-Contact-List_July-2024-June-2025-1.pdf#page=4"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Dean of Faculty",
+          "url": "https://afa.colby.edu/"
+        },
+        "student": {
+          "name": "Dean of Studies Office",
+          "url": "https://life.colby.edu/get-support/advising-academic-success/deans/"
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://life.colby.edu/your-health/counseling-services/"
+        },
+        "international": {
+          "name": "International Student Programs",
+          "url": "https://life.colby.edu/what-to-do/multicultural-programs/"
+        },
+        "reporting": {
+          "name": "Nondiscrimination Policy",
+          "url": "https://afa.colby.edu/nondiscrimination-policy/"
+        }
+      }
+    },
+    {
+      "id": 190099,
+      "name": "Colgate University",
+      "aliases": [
+        "Colgate"
+      ],
+      "city": "Hamilton",
+      "state": "NY",
+      "address": "13 Oak Drive, Hamilton, NY 13346-1398",
+      "website": "https://www.colgate.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.colgate.edu/about/leadership/president-brian-w-casey",
+          "email": "president@colgate.edu",
+          "leader": {
+            "name": "Brian W. Casey",
+            "greeting": "President Casey",
+            "source": "https://www.colgate.edu/sites/default/files/2025-01/PRZ_2024_President%E2%80%99s_Report_Final_508%20%281%29.pdf#page=20"
+          }
+        },
+        "provost": {
+          "name": "Provost/Dean of Faculty Staff",
+          "url": "https://www.colgate.edu/about/offices-centers-institutes/provost-and-dean-faculty/office-provost-and-dean-faculty",
+          "leader": {
+            "name": "Lesleigh Cushing",
+            "greeting": "Provost Cushing",
+            "source": "https://www.colgate.edu/about/offices-centers-institutes/provost-and-dean-faculty/office-provost-and-dean-faculty"
+          },
+          "email": "lcushing@colgate.edu"
+        },
+        "student": {
+          "name": "Office of the Dean of the College",
+          "url": "https://www.colgate.edu/about/offices-centers-institutes/dean-college"
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://www.colgate.edu/student-life/health-and-wellness/counseling-and-psychological-services"
+        },
+        "international": {
+          "name": "International Students",
+          "url": "https://www.colgate.edu/current-students/welcome-new-students/international-students"
+        },
+        "reporting": {
+          "name": "Communicating an Incident or Concern",
+          "url": "https://www.colgate.edu/about/campus-services-and-resources/reporting-incident-or-concern"
+        }
+      }
+    },
+    {
+      "id": 166124,
+      "name": "College of the Holy Cross",
+      "aliases": [
+        "Holy Cross",
+        "Holy Cross College Worcester"
+      ],
+      "city": "Worcester",
+      "state": "MA",
+      "address": "One College Street, Worcester, MA 01610-2395",
+      "website": "https://www.holycross.edu/",
+      "vigils": [
+        "boston"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.holycross.edu/about-holy-cross/leadership/office-of-the-president",
+          "email": "hcpresident@holycross.edu",
+          "leader": {
+            "name": "Vincent D. Rougeau",
+            "greeting": "President Rougeau",
+            "source": "https://www.holycross.edu/about-holy-cross/leadership/office-of-the-president"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.holycross.edu/about-holy-cross/leadership/office-of-the-provost",
+          "email": "provost@holycross.edu",
+          "leader": {
+            "name": "Elliott Visconsi",
+            "greeting": "Provost Visconsi",
+            "source": "https://www.holycross.edu/about-holy-cross/leadership/office-of-the-provost"
+          }
+        },
+        "student": {
+          "name": "Division of Student Development",
+          "url": "https://catalog.holycross.edu/about/student-affairs/",
+          "leader": {
+            "name": "Koren Bakkegard",
+            "greeting": "Dean Bakkegard",
+            "source": "https://magazine.holycross.edu/stories/koren-bakkegard-joins-holy-cross-vice-president-student-development-dean-students"
+          }
+        },
+        "counseling": {
+          "name": "Counseling & Psychological Services",
+          "url": "https://www.holycross.edu/community/health-wellness/counseling-psychological-services"
+        },
+        "international": {
+          "name": "Office of International Students",
+          "url": "https://www.holycross.edu/about-holy-cross/offices-services/office-of-international-students"
+        },
+        "reporting": {
+          "name": "Nondiscrimination Statement",
+          "url": "https://www.holycross.edu/about-holy-cross/policies/nondiscrimination-statement"
+        }
+      }
+    },
+    {
+      "id": 167835,
+      "name": "Smith College",
+      "aliases": [
+        "Smith College Northampton",
+        "Smith Northampton"
+      ],
+      "city": "Northampton",
+      "state": "MA",
+      "address": "Elm St, Northampton, MA 01063",
+      "website": "https://www.smith.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.smith.edu/discover-smith/president-sarah-willie-lebreton",
+          "email": "president@smith.edu",
+          "leader": {
+            "name": "Sarah Willie-LeBreton",
+            "greeting": "President Willie-LeBreton",
+            "source": "https://www.smith.edu/discover-smith/president-sarah-willie-lebreton"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Dean of the Faculty",
+          "url": "https://new.smith.edu/academics/provostdean-faculty"
+        },
+        "student": {
+          "name": "Office of Student Affairs",
+          "url": "https://new.smith.edu/your-campus/offices-services/office-student-affairs",
+          "email": "studentaffairs@smith.edu"
+        },
+        "counseling": {
+          "name": "Counseling Service FAQs",
+          "url": "https://www.smith.edu/your-campus/health-wellness/counseling-services/counseling-service-faqs"
+        },
+        "international": {
+          "name": "International Students and Scholars",
+          "url": "https://www.smith.edu/your-campus/offices-services/international-students-scholars"
+        },
+        "reporting": {
+          "name": "Bias Response Team",
+          "url": "https://www.smith.edu/your-campus/offices-services/equity-inclusion/policies-resources/bias-response-team"
+        }
+      }
+    },
+    {
+      "id": 160977,
+      "name": "Bates College",
+      "aliases": [
+        "Bates"
+      ],
+      "city": "Lewiston",
+      "state": "ME",
+      "address": "2 Andrews Road, Lewiston, ME 04240",
+      "website": "https://www.bates.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.bates.edu/president/contact/",
+          "email": "president@bates.edu",
+          "leader": {
+            "name": "Garry Jenkins",
+            "greeting": "President Jenkins",
+            "source": "https://www.bates.edu/president/contact/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Dean of the Faculty",
+          "url": "https://www.bates.edu/dof/",
+          "email": "deanoffaculty@bates.edu"
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.bates.edu/student-affairs/faqs-from-student-affairs/",
+          "email": "studentaffairs@bates.edu"
+        },
+        "counseling": {
+          "name": "Counseling & Psychological Services",
+          "url": "https://www.bates.edu/counseling-psychological-services/"
+        },
+        "international": {
+          "name": "Connect",
+          "url": "https://www.bates.edu/global-education/connect/"
+        },
+        "reporting": {
+          "name": "Campus Discrimination and Harassment Resources",
+          "url": "https://www.bates.edu/here-to-help/make-a-report/reporting-bias-harassment-discrimination/"
+        }
+      }
+    },
+    {
+      "id": 212911,
+      "name": "Haverford College",
+      "aliases": [
+        "Haverford"
+      ],
+      "city": "Haverford",
+      "state": "PA",
+      "address": "370 Lancaster Ave, Haverford, PA 19041-1392",
+      "website": "https://www.haverford.edu/",
+      "vigils": [
+        "princeton-nj"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.haverford.edu/president",
+          "email": "president@haverford.edu",
+          "leader": {
+            "name": "Wendy E. Raymond",
+            "greeting": "President Raymond",
+            "source": "https://www.haverford.edu/users/president"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.haverford.edu/provost"
+        },
+        "student": {
+          "name": "Dean of the College",
+          "url": "https://www.haverford.edu/deans-office"
+        },
+        "counseling": {
+          "name": "Counseling & Psychological Services",
+          "url": "https://www.haverford.edu/counseling-psychological-services"
+        },
+        "international": {
+          "name": "Office of International Student Support",
+          "url": "https://www.haverford.edu/international-student-support/contact-staff"
+        },
+        "reporting": {
+          "name": "Bias Incident Reporting Data",
+          "url": "https://www.haverford.edu/president/college-policies/institutional-policy-civil-rights-protections-anti-bias-standards/bias-incident-reporting-data"
+        }
+      }
+    },
+    {
+      "id": 173902,
+      "name": "Macalester College",
+      "aliases": [
+        "Macalester",
+        "Macalester Saint Paul"
+      ],
+      "city": "Saint Paul",
+      "state": "MN",
+      "address": "1600 Grand Ave, Saint Paul, MN 55105-1899",
+      "website": "https://www.macalester.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President Suzanne Rivera",
+          "url": "https://www.macalester.edu/president/",
+          "email": "president@macalester.edu",
+          "leader": {
+            "name": "Suzanne M. Rivera",
+            "greeting": "President Rivera",
+            "source": "https://www.macalester.edu/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.macalester.edu/provost/"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.macalester.edu/dean-of-students/",
+          "email": "deanofstudents@macalester.edu"
+        },
+        "counseling": {
+          "name": "About counseling services at Macalester College.",
+          "url": "https://www.macalester.edu/health-and-well-being/counseling/"
+        },
+        "international": {
+          "name": "International Student Programs",
+          "url": "https://www.macalester.edu/isp/"
+        },
+        "reporting": {
+          "name": "Bias Incidents and Discrimination",
+          "url": "https://www.macalester.edu/equity/bias-incidents-and-discrimination/"
+        }
+      }
+    },
+    {
+      "id": 211291,
+      "name": "Bucknell University",
+      "aliases": [
+        "Bucknell"
+      ],
+      "city": "Lewisburg",
+      "state": "PA",
+      "address": "One Dent Drive, Lewisburg, PA 17837",
+      "website": "https://www.bucknell.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President's Office Staff",
+          "url": "https://www.bucknell.edu/meet-bucknell/bucknell-leadership/meet-president-bravman/presidents-office-staff-and-direct-reports",
+          "email": "president@bucknell.edu",
+          "leader": {
+            "name": "John Bravman",
+            "greeting": "President Bravman",
+            "source": "https://www.bucknell.edu/meet-bucknell/bucknell-leadership/meet-president-bravman/presidents-office-staff-and-direct-reports"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.bucknell.edu/academics/provost"
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.bucknell.edu/azdirectory/student-affairs",
+          "email": "deanofstudents@bucknell.edu"
+        },
+        "counseling": {
+          "name": "Bucknell Student Counseling Center",
+          "url": "https://www.bucknell.edu/life-bucknell/health-wellness-safety/bucknell-student-counseling-center"
+        },
+        "international": {
+          "name": "International Student and Scholar Services",
+          "url": "https://www.bucknell.edu/azdirectory/student-affairs/equity-inclusion-belonging/international-student-scholar-services"
+        },
+        "reporting": {
+          "name": "Bias Incidents",
+          "url": "https://www.bucknell.edu/life-bucknell/health-wellness-safety/discrimination-and-harassment/bias-incidents"
+        }
+      }
+    },
+    {
+      "id": 213385,
+      "name": "Lafayette College",
+      "aliases": [
+        "Lafayette College Easton",
+        "Lafayette Easton"
+      ],
+      "city": "Easton",
+      "state": "PA",
+      "address": "High St, Easton, PA 18042-1768",
+      "website": "https://www.lafayette.edu/",
+      "vigils": [
+        "r-419ebf9f",
+        "princeton-nj"
+      ],
+      "offices": {
+        "president": {
+          "name": "President’s Office Staff",
+          "url": "https://president.lafayette.edu/staff/",
+          "email": "president@lafayette.edu",
+          "leader": {
+            "name": "Nicole F. Hurd",
+            "greeting": "President Hurd",
+            "source": "https://president.lafayette.edu/staff/"
+          }
+        },
+        "provost": {
+          "name": "Provost",
+          "url": "https://provost.lafayette.edu/"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://deanofstudents.lafayette.edu/",
+          "email": "deanofstudents@lafayette.edu"
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://counselingcenter.lafayette.edu/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://global.lafayette.edu/faq-travel-and-immigration/"
+        },
+        "reporting": {
+          "name": "Student Conduct Incident Reporting",
+          "url": "https://conduct.lafayette.edu/report-an-incident/"
+        }
+      }
+    },
+    {
+      "id": 211273,
+      "name": "Bryn Mawr College",
+      "aliases": [
+        "Bryn Mawr",
+        "BMC Bryn Mawr"
+      ],
+      "city": "Bryn Mawr",
+      "state": "PA",
+      "address": "101 N Merion Avenue, Bryn Mawr, PA 19010",
+      "website": "https://www.brynmawr.edu/",
+      "vigils": [
+        "princeton-nj"
+      ],
+      "offices": {
+        "president": {
+          "name": "President Wendy Cadge",
+          "url": "https://www.brynmawr.edu/inside/offices-services/presidents-office",
+          "email": "officeofthepresident@brynmawr.edu",
+          "leader": {
+            "name": "Wendy A. Cadge",
+            "greeting": "President Cadge",
+            "source": "https://www.brynmawr.edu/inside/offices-services/presidents-office"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.brynmawr.edu/inside/academic-information/office-provost"
+        },
+        "student": {
+          "name": "Dean of the Undergraduate College",
+          "url": "https://www.brynmawr.edu/inside/offices-services/deans-office"
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.brynmawr.edu/inside/offices-services/health-wellness-center/counseling-services"
+        },
+        "international": {
+          "name": "Director of International Student & Scholar Advising",
+          "url": "https://www.brynmawr.edu/inside-1127"
+        },
+        "reporting": {
+          "name": "Civil Rights and Title IX FAQs",
+          "url": "https://www.brynmawr.edu/inside/offices-services/civil-rights-title-ix/faqs"
+        }
+      }
+    },
+    {
+      "id": 202523,
+      "name": "Denison University",
+      "aliases": [
+        "Denison"
+      ],
+      "city": "Granville",
+      "state": "OH",
+      "address": "100 West College Street, Granville, OH 43023",
+      "website": "https://denison.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Contacts",
+          "url": "https://denison.edu/campus/president/contacts",
+          "email": "president@denison.edu",
+          "leader": {
+            "name": "Adam Weinberg",
+            "greeting": "President Weinberg",
+            "source": "https://denison.edu/campus/president/contacts"
+          }
+        },
+        "provost": {
+          "name": "Provost's Office",
+          "url": "https://denison.edu/academics/provost"
+        },
+        "student": {
+          "name": "Student Life",
+          "url": "https://denison.edu/campus/student-life",
+          "email": "studentlife@denison.edu"
+        },
+        "counseling": {
+          "name": "Hoaglin Wellness Center Counseling",
+          "url": "https://denison.edu/campus/health"
+        },
+        "international": {
+          "name": "International Students",
+          "url": "https://denison.edu/campus/international-students"
+        },
+        "reporting": {
+          "name": "Notice of Non-Discrimination",
+          "url": "https://denison.edu/forms/non-discrimination-notice"
+        }
+      }
+    },
+    {
+      "id": 130590,
+      "name": "Trinity College",
+      "aliases": [
+        "Trinity Hartford",
+        "Trinity College Connecticut",
+        "Trinity College CT"
+      ],
+      "city": "Hartford",
+      "state": "CT",
+      "address": "300 Summit St, Hartford, CT 06106-3100",
+      "website": "https://www.trincoll.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.trincoll.edu/president/office-staff/",
+          "leader": {
+            "name": "Daniel G. Lugo",
+            "greeting": "President Lugo",
+            "source": "https://www.trincoll.edu/president/office-staff/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Dean of Faculty and Academic Affairs",
+          "url": "https://www.trincoll.edu/dean-of-faculty/"
+        },
+        "student": {
+          "name": "Dean of Students Office",
+          "url": "https://www.trincoll.edu/dean-of-students/",
+          "email": "doso@trincoll.edu"
+        },
+        "counseling": {
+          "name": "Counseling and Wellness Center",
+          "url": "https://www.trincoll.edu/counseling-wellness-center/"
+        },
+        "international": {
+          "name": "Office of International Students and Scholars",
+          "url": "https://www.trincoll.edu/oiss/"
+        },
+        "reporting": {
+          "name": "Refer a Student Or Report A Concern",
+          "url": "https://www.trincoll.edu/dean-of-students/community-standards/make-a-referral-or-report-a-concern/"
+        }
+      }
+    },
+    {
+      "id": 126678,
+      "name": "Colorado College",
+      "aliases": [
+        "Colorado College Colorado Springs",
+        "CC Colorado Springs"
+      ],
+      "city": "Colorado Springs",
+      "state": "CO",
+      "address": "14. E Cache La Poudre St., Colorado Springs, CO 80903",
+      "website": "https://www.coloradocollege.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President's Office Home",
+          "url": "https://www.coloradocollege.edu/offices/presidentsoffice/",
+          "email": "president@coloradocollege.edu",
+          "leader": {
+            "name": "Manya Whitaker",
+            "greeting": "President Whitaker",
+            "source": "https://www.coloradocollege.edu/offices/presidentsoffice/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Dean of the Faculty",
+          "url": "https://www.coloradocollege.edu/offices/dean-faculty/people/index.html"
+        },
+        "student": {
+          "name": "Office of the Dean of Students",
+          "url": "https://www.coloradocollege.edu/offices/studentlife/",
+          "email": "deanofstudents@coloradocollege.edu"
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://www.coloradocollege.edu/offices/counseling/faq/"
+        },
+        "international": {
+          "name": "International Student and Scholar Services",
+          "url": "https://www.coloradocollege.edu/offices/isss/"
+        },
+        "reporting": {
+          "name": "Nondiscrimination and Anti-harassment Procedures",
+          "url": "https://www.coloradocollege.edu/offices/titleix/policies/nondiscrimination-reporting.html"
+        }
+      }
+    },
+    {
+      "id": 212577,
+      "name": "Franklin & Marshall College",
+      "aliases": [
+        "Franklin & Marshall",
+        "Franklin and Marshall",
+        "F&M",
+        "F and M",
+        "F&M College"
+      ],
+      "city": "Lancaster",
+      "state": "PA",
+      "address": "College Ave, Lancaster, PA 17604-3003",
+      "website": "https://www.fandm.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.fandm.edu/college-leadership/president-andrew-rich/",
+          "email": "president@fandm.edu",
+          "leader": {
+            "name": "Andrew Rich",
+            "greeting": "President Rich",
+            "source": "https://www.fandm.edu/college-leadership/president-andrew-rich/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.fandm.edu/office-of-the-provost/",
+          "email": "provost@fandm.edu",
+          "leader": {
+            "name": "Sunita Gupta Kramer",
+            "greeting": "Provost Kramer",
+            "source": "https://www.fandm.edu/office-of-the-provost/"
+          }
+        },
+        "student": {
+          "name": "Office of Student Affairs",
+          "url": "https://www.fandm.edu/office-of-student-affairs/"
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.fandm.edu/health-wellness-and-safety/student-wellness-center/counseling-services.html"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.fandm.edu/campus-services/international-student-services/"
+        },
+        "reporting": {
+          "name": "Franklin & Marshall",
+          "url": "https://www.fandm.edu/college-policies/institutional/anti-harassment-policy.html"
+        }
+      }
+    },
+    {
+      "id": 166939,
+      "name": "Mount Holyoke College",
+      "aliases": [
+        "Mount Holyoke",
+        "Mt Holyoke",
+        "MHC South Hadley"
+      ],
+      "city": "South Hadley",
+      "state": "MA",
+      "address": "50 College Street, South Hadley, MA 01075-1489",
+      "website": "https://www.mtholyoke.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Danielle R. Holley",
+          "url": "https://www.mtholyoke.edu/president",
+          "leader": {
+            "name": "Danielle Holley",
+            "greeting": "President Holley",
+            "source": "https://www.mtholyoke.edu/president"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Dean of Faculty",
+          "url": "https://www.mtholyoke.edu/directory/departments-offices-centers/office-provost-and-dean-faculty"
+        },
+        "student": {
+          "name": "Division of Student Affairs",
+          "url": "https://www.mtholyoke.edu/directory/departments-offices-centers/division-student-affairs",
+          "email": "dean-students@mtholyoke.edu"
+        },
+        "counseling": {
+          "name": "Counseling Service",
+          "url": "https://www.mtholyoke.edu/directory/departments-offices-centers/counseling-service"
+        },
+        "international": {
+          "name": "International Student Advising and Support",
+          "url": "https://www.mtholyoke.edu/academics/centers-and-facilities/mcculloch-center-global-initiatives/international-student-advising-and-support/international-exchange-students"
+        },
+        "reporting": {
+          "name": "Policy on Nondiscrimination and Anti-Harassment",
+          "url": "https://www.mtholyoke.edu/policies/policy-nondiscrimination-and-anti-harassment"
+        }
+      }
+    },
+    {
+      "id": 141060,
+      "name": "Spelman College",
+      "aliases": [
+        "Spelman"
+      ],
+      "city": "Atlanta",
+      "state": "GA",
+      "address": "350 Spelman Lane SW, Atlanta, GA 30314-4399",
+      "website": "https://www.spelman.edu/",
+      "vigils": [
+        "atlanta"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.spelman.edu/leadership/presidents-office/index.html",
+          "email": "presidentsoffice@spelman.edu",
+          "leader": {
+            "name": "Ayanna Howard",
+            "greeting": "President Howard",
+            "source": "https://www.spelman.edu/news/2026/06/spelman-college-appoints-dr-ayanna-howard-renowned-roboticist-higher-education-leader-its-12th-president.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost Staff",
+          "url": "https://www.spelman.edu/provost-office/staff.html"
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.spelman.edu/student-life/student-affairs/index.html",
+          "email": "smaddox@spelman.edu",
+          "leader": {
+            "name": "Sylvia D. Maddox",
+            "greeting": "Dean Maddox",
+            "source": "https://www.spelman.edu/student-life/student-affairs/index.html"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.spelman.edu/student-life/counseling-center/counseling-services.html"
+        },
+        "international": {
+          "name": "International Students",
+          "url": "https://www.spelman.edu/admissions/applying-to-spelman/international-students.html"
+        },
+        "reporting": {
+          "name": "Report an Incident",
+          "url": "https://www.spelman.edu/title-ix/help-and-support/title-ix-campus-safety-action-plan.html"
+        }
+      }
+    },
+    {
+      "id": 120254,
+      "name": "Occidental College",
+      "aliases": [
+        "Occidental",
+        "Oxy",
+        "Oxy College"
+      ],
+      "city": "Los Angeles",
+      "state": "CA",
+      "address": "1600 Campus Rd, Los Angeles, CA 90041-3392",
+      "website": "https://www.oxy.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.oxy.edu/about-oxy/college-leadership/presidents-office",
+          "leader": {
+            "name": "Tom Stritikus",
+            "greeting": "President Stritikus",
+            "source": "https://www.oxy.edu/about-oxy/college-leadership/presidents-office"
+          }
+        },
+        "provost": {
+          "name": "Dean of the College and Vice President for Academic Affairs",
+          "url": "https://www.oxy.edu/about-oxy/college-leadership/senior-staff"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://www.oxy.edu/student-life/student-affairs/dean-students",
+          "email": "deanofstudents@oxy.edu"
+        },
+        "counseling": {
+          "name": "Emmons Wellness Center",
+          "url": "https://www.oxy.edu/student-life/resources-support/emmons-wellness-center"
+        },
+        "international": {
+          "name": "New International Students",
+          "url": "https://www.oxy.edu/new-students/new-international-students"
+        },
+        "reporting": {
+          "name": "Bias Education and Support Team",
+          "url": "https://www.oxy.edu/about-oxy/community-equity/bias-education-and-support-team"
+        }
+      }
+    },
+    {
+      "id": 123165,
+      "name": "Scripps College",
+      "aliases": [
+        "Scripps College Claremont",
+        "Scripps Claremont"
+      ],
+      "city": "Claremont",
+      "state": "CA",
+      "address": "1030 North Columbia Avenue, Claremont, CA 91711",
+      "website": "https://www.scrippscollege.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.scrippscollege.edu/offices/offices-and-services/president-office",
+          "email": "president@scrippscollege.edu",
+          "leader": {
+            "name": "Amy Marcus-Newhall",
+            "greeting": "President Marcus-Newhall",
+            "source": "https://www.scrippscollege.edu/offices/offices-and-services/president-office"
+          }
+        },
+        "provost": {
+          "name": "Office of the Dean of Faculty",
+          "url": "https://www.scrippscollege.edu/faculty/meet-the-dof",
+          "leader": {
+            "name": "Mary Hatcher-Skeers",
+            "greeting": "Dean Hatcher-Skeers",
+            "source": "https://www.scrippscollege.edu/faculty/meet-the-dof"
+          }
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.scrippscollege.edu/offices/offices-and-services/student-affairs"
+        },
+        "counseling": {
+          "name": "Monsour Counseling and Psychological Services",
+          "url": "https://services.claremont.edu/mcaps/"
+        },
+        "international": {
+          "name": "International Students",
+          "url": "https://www.scrippscollege.edu/nspo/international-students"
+        },
+        "reporting": {
+          "name": "Title IX and Civil Rights at Scripps College",
+          "url": "https://www.scrippscollege.edu/titleix/"
+        }
+      }
+    },
+    {
+      "id": 229267,
+      "name": "Trinity University",
+      "aliases": [
+        "Trinity San Antonio",
+        "Trinity University Texas"
+      ],
+      "city": "San Antonio",
+      "state": "TX",
+      "address": "One Trinity Place, San Antonio, TX 78212-7200",
+      "website": "https://trinity.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://trinity.edu/president",
+          "email": "tupresident@trinity.edu",
+          "leader": {
+            "name": "Vanessa B. Beasley",
+            "greeting": "President Beasley",
+            "source": "https://trinity.edu/president"
+          }
+        },
+        "provost": {
+          "name": "Office of Academic Affairs",
+          "url": "https://trinity.edu/academic-affairs",
+          "email": "academic.affairs@trinity.edu",
+          "leader": {
+            "name": "Megan Mustain",
+            "greeting": "Provost Mustain",
+            "source": "https://trinity.edu/academic-affairs"
+          }
+        },
+        "student": {
+          "name": "Division of Student Affairs",
+          "url": "https://trinity.edu/student-affairs"
+        },
+        "counseling": {
+          "name": "Office of Counseling Services",
+          "url": "https://trinity.edu/counseling"
+        },
+        "international": {
+          "name": "Office of International Student and Scholar Services",
+          "url": "https://trinity.edu/international-student-scholar"
+        },
+        "reporting": {
+          "name": "Report a Concern",
+          "url": "https://trinity.edu/dean-students/report"
+        }
+      }
+    },
+    {
+      "id": 203535,
+      "name": "Kenyon College",
+      "aliases": [
+        "Kenyon"
+      ],
+      "city": "Gambier",
+      "state": "OH",
+      "address": "Kenyon College, Gambier, OH 43022",
+      "website": "https://www.kenyon.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Senior Leadership",
+          "url": "https://www.kenyon.edu/offices-and-services/office-of-the-president/leadership/",
+          "email": "president@kenyon.edu",
+          "leader": {
+            "name": "Julie Kornfeld",
+            "greeting": "President Kornfeld",
+            "source": "https://www.kenyon.edu/offices-and-services/office-of-the-president/leadership/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.kenyon.edu/offices-and-services/office-of-the-provost/",
+          "leader": {
+            "name": "Dianna Shandy",
+            "greeting": "Provost Shandy",
+            "source": "https://www.kenyon.edu/offices-and-services/office-of-the-provost/"
+          }
+        },
+        "student": {
+          "name": "Who to Call",
+          "url": "https://www.kenyon.edu/offices-and-services/student-affairs-division/who-to-call/",
+          "leader": {
+            "name": "Robin Hart Ruthenbeck",
+            "greeting": "Dean Ruthenbeck",
+            "source": "https://www.kenyon.edu/offices-and-services/student-affairs-division/who-to-call/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling",
+          "url": "https://www.kenyon.edu/campus-life/health-safety/cox-health-and-counseling-center/counseling-services/"
+        },
+        "international": {
+          "name": "Center for Global Engagement International Students",
+          "url": "https://www.kenyon.edu/academics/global-learning/center-for-global-engagement/international-students/"
+        },
+        "reporting": {
+          "name": "Office for Civil Rights",
+          "url": "https://www.kenyon.edu/offices-and-services/office-for-civil-rights/"
+        }
+      }
+    },
+    {
+      "id": 195526,
+      "name": "Skidmore College",
+      "aliases": [
+        "Skidmore"
+      ],
+      "city": "Saratoga Springs",
+      "state": "NY",
+      "address": "815 N Broadway, Saratoga Springs, NY 12866",
+      "website": "https://www.skidmore.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.skidmore.edu/president/contact.php",
+          "email": "presoff@skidmore.edu",
+          "leader": {
+            "name": "Marc C. Conner",
+            "greeting": "President Conner",
+            "source": "https://www.skidmore.edu/president/contact.php"
+          }
+        },
+        "provost": {
+          "name": "Dean of the Faculty and Vice President of Academic Administration",
+          "url": "https://www.skidmore.edu/dof-vpaa/"
+        },
+        "student": {
+          "name": "Dean of Student Affairs",
+          "url": "https://www.skidmore.edu/dean-students/",
+          "email": "studentaffairs@skidmore.edu"
+        },
+        "counseling": {
+          "name": "Counseling Center at Skidmore College",
+          "url": "https://www.skidmore.edu/counseling/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.skidmore.edu/the-learning-commons/international-students/index.php"
+        },
+        "reporting": {
+          "name": "Bias Response Group Student Resources",
+          "url": "https://www.skidmore.edu/bias/students.php"
+        }
+      }
+    },
+    {
+      "id": 399911,
+      "name": "Soka University of America",
+      "aliases": [
+        "Soka University",
+        "Soka California",
+        "SUA Aliso Viejo"
+      ],
+      "city": "Aliso Viejo",
+      "state": "CA",
+      "address": "1 University Drive, Aliso Viejo, CA 92656-8081",
+      "website": "https://www.soka.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.soka.edu/about/university-leadership/office-president",
+          "email": "feasel@soka.edu",
+          "leader": {
+            "name": "Edward M. Feasel",
+            "greeting": "President Feasel",
+            "source": "https://www.soka.edu/about/university-leadership/office-president"
+          }
+        },
+        "provost": {
+          "name": "Office of Academic Affairs",
+          "url": "https://www.soka.edu/about/university-leadership",
+          "leader": {
+            "name": "M. Robert Hamersley",
+            "greeting": "Dean Hamersley",
+            "source": "https://www.soka.edu/about/university-leadership"
+          },
+          "email": "rhamersley@soka.edu"
+        },
+        "student": {
+          "name": "Student Services",
+          "url": "https://www.soka.edu/student-services-staff"
+        },
+        "counseling": {
+          "name": "Counseling",
+          "url": "https://www.soka.edu/student-life/living-sua/counseling-services"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://catalog.soka.edu/international-student-services"
+        },
+        "reporting": {
+          "name": "Campus Discrimination and Harassment Resources",
+          "url": "https://catalog.soka.edu/equal-opportunity-harassment-and-nondiscrimination-policy"
+        }
+      }
+    },
+    {
+      "id": 121257,
+      "name": "Pitzer College",
+      "aliases": [
+        "Pitzer"
+      ],
+      "city": "Claremont",
+      "state": "CA",
+      "address": "1050 North Mills Avenue, Claremont, CA 91711-6101",
+      "website": "https://www.pitzer.edu/",
+      "vigils": [
+        "los-angeles"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.pitzer.edu/offices/office-president",
+          "email": "pitzerpresident@pitzer.edu",
+          "leader": {
+            "name": "Strom C. Thacker",
+            "greeting": "President Thacker",
+            "source": "https://www.pitzer.edu/offices/office-president"
+          }
+        },
+        "provost": {
+          "name": "Dean of Faculty",
+          "url": "https://www.pitzer.edu/offices/dean-faculty",
+          "email": "dean_faculty@pitzer.edu"
+        },
+        "student": {
+          "name": "Office of the Dean of Students",
+          "url": "https://www.pitzer.edu/offices/student-affairs/office-dean-students",
+          "leader": {
+            "name": "Andrés Fernández",
+            "greeting": "Dean Fernández",
+            "source": "https://www.pitzer.edu/offices/student-affairs/office-dean-students"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health Services",
+          "url": "https://www.pitzer.edu/offices/mental-health-well-being/mental-health-services"
+        },
+        "international": {
+          "name": "International Students and Scholars",
+          "url": "https://www.pitzer.edu/offices/international-students"
+        },
+        "reporting": {
+          "name": "Harassment and Discrimination Policy",
+          "url": "https://www.pitzer.edu/documents/discrimination-harassment-and-sexual-misconduct-policies-and-procedures#page=1"
+        }
+      }
+    },
+    {
+      "id": 196866,
+      "name": "Union College",
+      "aliases": [
+        "Union College Schenectady",
+        "Union College NY",
+        "Union Schenectady"
+      ],
+      "city": "Schenectady",
+      "state": "NY",
+      "address": "807 Union Street, Schenectady, NY 12308-2311",
+      "website": "https://www.union.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.union.edu/presidents-office/senior-administration",
+          "email": "president@union.edu",
+          "leader": {
+            "name": "Elizabeth Kiss",
+            "greeting": "President Kiss",
+            "source": "https://www.union.edu/news/stories/202502/elizabeth-kiss-become-20th-president-union-college"
+          }
+        },
+        "provost": {
+          "name": "Organization Structure",
+          "url": "https://www.union.edu/academic-affairs/organization-structure",
+          "leader": {
+            "name": "Michele Angrist",
+            "greeting": "Dean Angrist",
+            "source": "https://www.union.edu/academic-affairs/organization-structure"
+          }
+        },
+        "student": {
+          "name": "Vice President for Student Affairs and Dean of Students",
+          "url": "https://www.union.edu/presidents-office/senior-administration/annette-diorio",
+          "email": "diorioa@union.edu",
+          "leader": {
+            "name": "Annette Diorio",
+            "greeting": "Dean Diorio",
+            "source": "https://www.union.edu/presidents-office/senior-administration/annette-diorio"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://www.union.edu/counseling-center"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.union.edu/international-advising/faqs"
+        },
+        "reporting": {
+          "name": "Discrimination and Harassment",
+          "url": "https://www.union.edu/titleix/discrimination-and-harassment"
+        }
+      }
+    },
+    {
+      "id": 152673,
+      "name": "Wabash College",
+      "aliases": [
+        "Wabash"
+      ],
+      "city": "Crawfordsville",
+      "state": "IN",
+      "address": "301 West Wabash Avenue, Crawfordsville, IN 47933-0352",
+      "website": "https://www.wabash.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President Scott E. Feller",
+          "url": "https://www.wabash.edu/aboutwabash/president",
+          "email": "president@wabash.edu",
+          "leader": {
+            "name": "Scott E. Feller",
+            "greeting": "President Feller",
+            "source": "https://www.wabash.edu/aboutwabash/president"
+          }
+        },
+        "provost": {
+          "name": "Dean of the College",
+          "url": "https://bulletin.wabash.edu/administration/"
+        },
+        "student": {
+          "name": "Wabash College Administration, Faculty and Trustees < Wabash College Academic Catalog",
+          "url": "https://bulletin.wabash.edu/administration/",
+          "leader": {
+            "name": "Scott C. Brown",
+            "greeting": "Dean Brown",
+            "source": "https://bulletin.wabash.edu/administration/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://www.wabash.edu/studentlife/counseling"
+        },
+        "international": {
+          "name": "International Center",
+          "url": "https://www.wabash.edu/international/"
+        },
+        "reporting": {
+          "name": "Non-Discrimination Statement",
+          "url": "https://www.wabash.edu/discrimination/"
+        }
+      }
+    },
+    {
+      "id": 128902,
+      "name": "Connecticut College",
+      "aliases": [
+        "Conn College",
+        "Conn Coll",
+        "Connecticut College New London"
+      ],
+      "city": "New London",
+      "state": "CT",
+      "address": "270 Mohegan Avenue, New London, CT 06320-4196",
+      "website": "https://www.conncoll.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.conncoll.edu/at-a-glance/office-of-the-president/",
+          "email": "president@conncoll.edu",
+          "leader": {
+            "name": "Andrea E. Chapdelaine",
+            "greeting": "President Chapdelaine",
+            "source": "https://www.conncoll.edu/at-a-glance/office-of-the-president/"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs",
+          "url": "https://www.conncoll.edu/academics/meet-the-deans/dean-of-the-faculty/staff-office-of-the-dean-of-the-faculty/"
+        },
+        "student": {
+          "name": "Student Life and Student Support",
+          "url": "https://www.conncoll.edu/at-a-glance/college-leadership/senior-administrators/"
+        },
+        "counseling": {
+          "name": "Student Counseling Services",
+          "url": "https://www.conncoll.edu/campus-life/student-counseling-services/"
+        },
+        "international": {
+          "name": "International Student Adviser",
+          "url": "https://www.conncoll.edu/admission/international-applicants/international-student-adviser/"
+        },
+        "reporting": {
+          "name": "Reporting Incidents",
+          "url": "https://www.conncoll.edu/civil-rights/reporting-incidents/"
+        }
+      }
+    },
+    {
+      "id": 170286,
+      "name": "Hillsdale College",
+      "aliases": [
+        "Hillsdale"
+      ],
+      "city": "Hillsdale",
+      "state": "MI",
+      "address": "33 E College St, Hillsdale, MI 49242",
+      "website": "https://www.hillsdale.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.hillsdale.edu/staff/larry-p-arnn/",
+          "leader": {
+            "name": "Larry P. Arnn",
+            "greeting": "President Arnn",
+            "source": "https://www.hillsdale.edu/staff/larry-p-arnn/"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs",
+          "url": "https://www.hillsdale.edu/academics/"
+        },
+        "student": {
+          "name": "Vice President for Student Affairs",
+          "url": "https://studentlife.hillsdale.edu/student-affairs",
+          "email": "dphilipp@hillsdale.edu",
+          "leader": {
+            "name": "Diane Philipp",
+            "greeting": "Vice President Philipp",
+            "source": "https://catalog.hillsdale.edu/sites/default/files/pdf/pdf_generator/student-handbook.pdf?1748616228=#page=23"
+          }
+        },
+        "counseling": {
+          "name": "Health and Wellness Center",
+          "url": "https://studentlife.hillsdale.edu/health-and-wellness"
+        },
+        "international": {
+          "name": "International Student Application Guidance",
+          "url": "https://www.hillsdale.edu/admissions-aid/admissions-2/application-process-2/"
+        },
+        "reporting": {
+          "name": "Student Affairs and Campus Policies",
+          "url": "https://studentlife.hillsdale.edu/student-affairs"
+        }
+      }
+    },
+    {
+      "id": 150400,
+      "name": "DePauw University",
+      "aliases": [
+        "DePauw",
+        "DePauw Greencastle"
+      ],
+      "city": "Greencastle",
+      "state": "IN",
+      "address": "313 S Locust St, Greencastle, IN 46135-1772",
+      "website": "https://www.depauw.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President’s Cabinet",
+          "url": "https://www.depauw.edu/about/president/cabinet/",
+          "leader": {
+            "name": "Lori S. White",
+            "greeting": "President White",
+            "source": "https://www.depauw.edu/about/president/cabinet/"
+          }
+        },
+        "provost": {
+          "name": "Contact Academic Affairs",
+          "url": "https://www.depauw.edu/offices/academic-affairs/contact-academic-affairs/",
+          "email": "deanoffaculty@depauw.edu",
+          "leader": {
+            "name": "Dave Berque",
+            "greeting": "Vice President Berque",
+            "source": "https://www.depauw.edu/offices/academic-affairs/contact-academic-affairs/"
+          }
+        },
+        "student": {
+          "name": "Student Affairs",
+          "url": "https://www.depauw.edu/studentaffairs/",
+          "email": "studentaffairs@depauw.edu"
+        },
+        "counseling": {
+          "name": "Clinical Services",
+          "url": "https://www.depauw.edu/campus-life/wellness/counseling-services/services-2/"
+        },
+        "international": {
+          "name": "International Student Affairs",
+          "url": "https://www.depauw.edu/academics/centers/cdi/internationalstudents/"
+        },
+        "reporting": {
+          "name": "Student Complaint and Bias Reporting Policy",
+          "url": "https://www.depauw.edu/files/resources/student-complaint-policy.pdf#page=6"
+        }
+      }
+    },
+    {
+      "id": 221351,
+      "name": "Rhodes College",
+      "aliases": [
+        "Rhodes Memphis",
+        "Rhodes College Memphis"
+      ],
+      "city": "Memphis",
+      "state": "TN",
+      "address": "2000 North Parkway, Memphis, TN 38112-1690",
+      "website": "https://www.rhodes.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.rhodes.edu/about-rhodes/office-president",
+          "leader": {
+            "name": "Jennifer Collins",
+            "greeting": "President Collins",
+            "source": "https://www.rhodes.edu/about-rhodes/office-president"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs",
+          "url": "https://sites.rhodes.edu/academic-affairs",
+          "leader": {
+            "name": "Timothy S. Huebner",
+            "greeting": "Provost Huebner",
+            "source": "https://sites.rhodes.edu/academic-affairs"
+          }
+        },
+        "student": {
+          "name": "Division of Student Life",
+          "url": "https://www.rhodes.edu/about-rhodes/office-president/senior-leadership-team",
+          "email": "vpsl@rhodes.edu",
+          "leader": {
+            "name": "Nicole Johnson",
+            "greeting": "Vice President Johnson",
+            "source": "https://www.rhodes.edu/about-rhodes/office-president/senior-leadership-team"
+          }
+        },
+        "counseling": {
+          "name": "Student Counseling Center",
+          "url": "https://sites.rhodes.edu/counselingcenter"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://sites.rhodes.edu/iss"
+        },
+        "reporting": {
+          "name": "BIAS",
+          "url": "https://express.rhodes.edu/reporting/bers"
+        }
+      }
+    },
+    {
+      "id": 195216,
+      "name": "St. Lawrence University",
+      "aliases": [
+        "Saint Lawrence University",
+        "SLU Canton"
+      ],
+      "city": "Canton",
+      "state": "NY",
+      "address": "23 Romoda Drive, Canton, NY 13617",
+      "website": "https://www.stlawu.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "President's Office",
+          "url": "https://www.stlawu.edu/offices/presidents-office",
+          "email": "president@stlawu.edu",
+          "leader": {
+            "name": "Kathryn A. Morris",
+            "greeting": "President Morris",
+            "source": "https://www.stlawu.edu/offices/presidents-office"
+          }
+        },
+        "provost": {
+          "name": "Academic Affairs",
+          "url": "https://www.stlawu.edu/offices/academic-affairs"
+        },
+        "student": {
+          "name": "Student Life",
+          "url": "https://www.stlawu.edu/offices/student-life",
+          "email": "studentlife@stlawu.edu"
+        },
+        "counseling": {
+          "name": "Health and Counseling Services",
+          "url": "https://www.stlawu.edu/offices/health-and-counseling-services"
+        },
+        "international": {
+          "name": "International Student Services Staff",
+          "url": "https://www.stlawu.edu/offices/international-student-services/staff"
+        },
+        "reporting": {
+          "name": "Campus Discrimination and Harassment Resources",
+          "url": "https://www.stlawu.edu/offices/title-ix/combined-discrimination-and-harassment-policies-and-procedures"
+        }
+      }
+    },
+    {
+      "id": 174844,
+      "name": "St. Olaf College",
+      "aliases": [
+        "Saint Olaf College",
+        "St Olaf",
+        "St. Olaf"
+      ],
+      "city": "Northfield",
+      "state": "MN",
+      "address": "1520 St Olaf Ave, Northfield, MN 55057-1098",
+      "website": "https://wp.stolaf.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://wp.stolaf.edu/president/bio/",
+          "leader": {
+            "name": "Susan Rundell Singer",
+            "greeting": "President Rundell Singer",
+            "source": "https://wp.stolaf.edu/president/bio/"
+          },
+          "email": "president@stolaf.edu"
+        },
+        "provost": {
+          "name": "Provost's Office",
+          "url": "https://wp.stolaf.edu/provost/",
+          "email": "provost@stolaf.edu"
+        },
+        "student": {
+          "name": "Dean of Students",
+          "url": "https://wp.stolaf.edu/deanofstudents",
+          "leader": {
+            "name": "Rosalyn Eaton",
+            "greeting": "Dean Eaton",
+            "source": "https://wp.stolaf.edu/deanofstudents"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://wp.stolaf.edu/counseling-center/"
+        },
+        "international": {
+          "name": "International Student Counselor Program",
+          "url": "https://wp.stolaf.edu/internationalstudents/programs/counselors/"
+        },
+        "reporting": {
+          "name": "Nondiscrimination Policy",
+          "url": "https://wp.stolaf.edu/nondiscrimination/policy/"
+        }
+      }
+    },
+    {
+      "id": 221519,
+      "name": "The University of the South",
+      "aliases": [
+        "Sewanee",
+        "University of the South",
+        "Sewanee The University of the South"
+      ],
+      "city": "Sewanee",
+      "state": "TN",
+      "address": "735 University Avenue, Sewanee, TN 37383-1000",
+      "website": "https://new.sewanee.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the Vice-Chancellor",
+          "url": "https://new.sewanee.edu/about-sewanee/robert-w-pearigen/",
+          "leader": {
+            "name": "Robert W. Pearigen",
+            "greeting": "Vice-Chancellor Pearigen",
+            "source": "https://new.sewanee.edu/about-sewanee/robert-w-pearigen/"
+          }
+        },
+        "provost": {
+          "name": "Provost's Office",
+          "url": "https://new.sewanee.edu/provost/",
+          "email": "provostoffice@sewanee.edu"
+        },
+        "student": {
+          "name": "Dean of Students Office",
+          "url": "https://new.sewanee.edu/offices/the-college-of-arts-sciences-offices/student-life/student-life-staff/"
+        },
+        "counseling": {
+          "name": "Counseling and Psychological Services",
+          "url": "https://new.sewanee.edu/campus-life/flourishing/wellness-commons/counseling-and-psychological-services-caps/"
+        },
+        "international": {
+          "name": "International Student and Scholar Services",
+          "url": "https://new.sewanee.edu/offices/university-offices/office-of-global-citizenship/international-exchange-students/enrolled-students/"
+        },
+        "reporting": {
+          "name": "Resources for Access, Equity, & Opportunity",
+          "url": "https://new.sewanee.edu/crss/resources-equity-opportunity/"
         }
       }
     }
