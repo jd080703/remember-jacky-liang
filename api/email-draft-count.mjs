@@ -4,6 +4,23 @@ const campusPathPrefix = '/email-draft/school/';
 const campusNames = new Map(campusDirectory.schools.map(({ id, name }) => [`${campusPathPrefix}${id}`, name]));
 const campusActivityWindow = 30 * 24 * 60 * 60 * 1000;
 const campusQuerySize = 50;
+const campusBaselineTime = Date.parse('2026-12-11T06:52:27Z');
+const campusBaselines = new Map(Object.entries({
+  243744: 3, // Stanford University
+  190150: 3, // Columbia University
+  198419: 1, // Duke University
+  217493: 1, // Rhode Island School of Design
+  145637: 1, // University of Illinois Urbana-Champaign
+  193900: 1, // New York University
+  194578: 1, // Pratt Institute
+  186131: 1, // Princeton University
+  166683: 2, // Massachusetts Institute of Technology
+  166027: 2, // Harvard University
+  130794: 2, // Yale University
+  128744: 1, // University of Bridgeport
+  126614: 1, // University of Colorado Boulder
+}).map(([id, count]) => [`${campusPathPrefix}${id}`, count]));
+const otherCampusPaths = [...campusNames.keys()].filter(path => !campusBaselines.has(path));
 
 function unavailable() {
   return Response.json({ error: 'Email draft count unavailable' }, {
@@ -32,9 +49,7 @@ async function queryVisits(endpoint, params, token) {
   return payload.data;
 }
 
-async function getCampusActivity(token) {
-  const now = Date.now();
-  const paths = [...campusNames.keys()];
+async function queryCampusVisits(paths, since, until, token) {
   const queries = [];
   for (let index = 0; index < paths.length; index += campusQuerySize) {
     const group = paths.slice(index, index + campusQuerySize);
@@ -42,18 +57,31 @@ async function getCampusActivity(token) {
       by: 'requestPath',
       filter: `requestPath in (${group.map(path => `'${path}'`).join(',')})`,
       limit: String(group.length),
-      since: new Date(now - campusActivityWindow).toISOString(),
-      until: new Date(now).toISOString(),
+      since: new Date(since).toISOString(),
+      until: new Date(until).toISOString(),
     }, token));
   }
   const results = await Promise.all(queries);
   if (!results.every(Array.isArray)) throw new Error('Vercel returned an invalid draft activity breakdown');
+  return results.flat();
+}
 
-  const campuses = [];
-  for (const { requestPath, visitors } of results.flat()) {
-    const name = campusNames.get(requestPath);
-    if (name && Number.isSafeInteger(visitors) && visitors > 0) campuses.push({ name, visitors });
+async function getCampusActivity(token) {
+  const now = Date.now();
+  const windowStart = now - campusActivityWindow;
+  // Start from the confirmed snapshot to avoid counting tracked activity from before it twice.
+  const [newVisits, otherVisits] = await Promise.all([
+    queryCampusVisits([...campusBaselines.keys()], Math.max(windowStart, campusBaselineTime), now, token),
+    queryCampusVisits(otherCampusPaths, windowStart, now, token),
+  ]);
+
+  const totals = new Map(campusBaselines);
+  for (const { requestPath, visitors } of [...newVisits, ...otherVisits]) {
+    if (campusNames.has(requestPath) && Number.isSafeInteger(visitors) && visitors > 0) {
+      totals.set(requestPath, (totals.get(requestPath) ?? 0) + visitors);
+    }
   }
+  const campuses = [...totals].map(([path, visitors]) => ({ name: campusNames.get(path), visitors }));
   return campuses.sort((a, b) => b.visitors - a.visitors || a.name.localeCompare(b.name));
 }
 
