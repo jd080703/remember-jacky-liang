@@ -528,6 +528,7 @@ The request focuses on acknowledgment and practical support, leaving questions a
     const copyStatus = document.getElementById('copy-status');
     const shareStatus = document.getElementById('share-status');
     const feedback = new WeakMap();
+    const draftCopyIds = new Set(['prompt-text', 'school-letter', 'email-text']);
 
     for (const button of document.querySelectorAll('[data-copy]')) {
       const content = document.getElementById(button.dataset.copy);
@@ -541,7 +542,7 @@ The request focuses on acknowledgment and practical support, leaving questions a
         status.lang = language;
         try {
           await navigator.clipboard.writeText(content.textContent.trim());
-          if (content.id === 'school-letter' || content.id === 'email-text') {
+          if (draftCopyIds.has(content.id)) {
             document.dispatchEvent(new Event('email-draft-prepared'));
           }
           button.textContent = button.dataset.copiedLabel || 'Copied';
