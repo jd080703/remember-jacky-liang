@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 183,
+  "schoolCount": 201,
   "schools": [
     {
       "id": 186380,
@@ -10461,6 +10461,1058 @@
           "url": "https://reportandsupport.nottingham.ac.uk/"
         }
       }
+    },
+    {
+      "id": 19332746152,
+      "name": "University of Toronto",
+      "aliases": [
+        "U of T",
+        "UofT",
+        "U Toronto",
+        "Toronto University",
+        "University of Toronto St. George"
+      ],
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada",
+      "address": "27 King’s College Circle, Toronto, ON M5S 1A1, Canada",
+      "website": "https://www.utoronto.ca/",
+      "vigils": [
+        "toronto-memorial"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://president.utoronto.ca/about/senior-leadership-team/",
+          "email": "president@utoronto.ca",
+          "leader": {
+            "name": "Melanie Woodin",
+            "greeting": "President Woodin",
+            "source": "https://president.utoronto.ca/about/senior-leadership-team/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Vice-President and Provost",
+          "url": "https://www.provost.utoronto.ca/about/staff-directory/",
+          "email": "provost@utoronto.ca",
+          "leader": {
+            "name": "Trevor Young",
+            "greeting": "Provost Young",
+            "source": "https://www.provost.utoronto.ca/about/staff-directory/"
+          }
+        },
+        "student": {
+          "name": "Vice-Provost, Students",
+          "url": "https://www.provost.utoronto.ca/about/staff-directory/",
+          "email": "sandy.welsh@utoronto.ca",
+          "leader": {
+            "name": "Sandy Welsh",
+            "greeting": "Vice-Provost Welsh",
+            "source": "https://www.provost.utoronto.ca/about/staff-directory/"
+          }
+        },
+        "counseling": {
+          "name": "Health & Wellness Mental Health Support",
+          "url": "https://www.studentlife.utoronto.ca/service/mental-health-supports/"
+        },
+        "international": {
+          "name": "Centre for International Experience",
+          "url": "https://internationalexperience.utoronto.ca/contact-us"
+        },
+        "reporting": {
+          "name": "Anti-Racism and Cultural Diversity Office",
+          "url": "https://antiracism.utoronto.ca/resolution/"
+        }
+      }
+    },
+    {
+      "id": 19330231062,
+      "name": "University of British Columbia",
+      "aliases": [
+        "UBC",
+        "UBC Vancouver",
+        "British Columbia University"
+      ],
+      "city": "Vancouver",
+      "state": "BC",
+      "country": "Canada",
+      "address": "6328 Memorial Road, Vancouver, BC V6T 1Z2, Canada",
+      "website": "https://www.ubc.ca/",
+      "vigils": [
+        "richmond-bc-memorial"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://president.ubc.ca/contact/",
+          "email": "presidents.office@ubc.ca",
+          "leader": {
+            "name": "Benoit-Antoine Bacon",
+            "greeting": "President Bacon",
+            "source": "https://president.ubc.ca/contact/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President Academic",
+          "url": "https://academic.ubc.ca/about/staff-directory",
+          "email": "provost.vpa@ubc.ca",
+          "leader": {
+            "name": "Gage Averill",
+            "greeting": "Provost Averill",
+            "source": "https://academic.ubc.ca/about/staff-directory"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice-President, Students",
+          "url": "https://vpstudents.ubc.ca/team/",
+          "leader": {
+            "name": "Andrew Parr",
+            "greeting": "Vice-President Parr",
+            "source": "https://vpstudents.ubc.ca/team/"
+          }
+        },
+        "counseling": {
+          "name": "UBC Counselling Services",
+          "url": "https://students.ubc.ca/health/counselling-services/"
+        },
+        "international": {
+          "name": "International Student Advising",
+          "url": "https://students.ubc.ca/international-student-guide/international-student-advising/"
+        },
+        "reporting": {
+          "name": "Responding to Discrimination",
+          "url": "https://students.ubc.ca/campus-life/equity-diversity-inclusion-resources/responding-discrimination/"
+        }
+      }
+    },
+    {
+      "id": 19359011033,
+      "name": "McGill University",
+      "aliases": [
+        "McGill",
+        "McGill Montréal"
+      ],
+      "city": "Montréal",
+      "state": "QC",
+      "country": "Canada",
+      "address": "845 Sherbrooke Street West, Montréal, QC H3A 0G4, Canada",
+      "website": "https://www.mcgill.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.mcgill.ca/president/contact",
+          "leader": {
+            "name": "Deep Saini",
+            "greeting": "President Saini",
+            "source": "https://www.mcgill.ca/president/contact"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Executive Vice-President (Academic)",
+          "url": "https://www.mcgill.ca/provost/contact",
+          "email": "provost@mcgill.ca",
+          "leader": {
+            "name": "Angela Campbell",
+            "greeting": "Provost Campbell",
+            "source": "https://www.mcgill.ca/provost/contact"
+          }
+        },
+        "student": {
+          "name": "Office of the Dean of Students",
+          "url": "https://www.mcgill.ca/deanofstudents/contact-us/our-team/leadership",
+          "email": "deanofstudents@mcgill.ca",
+          "leader": {
+            "name": "Tony Mittermaier",
+            "greeting": "Dean Mittermaier",
+            "source": "https://www.mcgill.ca/deanofstudents/contact-us/our-team/leadership"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellness Hub Mental Health Services",
+          "url": "https://www.mcgill.ca/wellness-hub/services/mental-health"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.mcgill.ca/internationalstudents/contact-iss/call-or-visit-iss"
+        },
+        "reporting": {
+          "name": "Office for Mediation and Reporting",
+          "url": "https://www.mcgill.ca/omr/"
+        },
+        "community": {
+          "name": "McGill Chinese Students Society",
+          "url": "https://ssmu.ca/clubs/religion-culture-clubs/chinese-students-society/"
+        }
+      }
+    },
+    {
+      "id": 19305471522,
+      "name": "University of Waterloo",
+      "aliases": [
+        "UWaterloo",
+        "Waterloo",
+        "Waterloo University"
+      ],
+      "city": "Waterloo",
+      "state": "ON",
+      "country": "Canada",
+      "address": "200 University Avenue West, Waterloo, ON N2L 3G1, Canada",
+      "website": "https://uwaterloo.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://uwaterloo.ca/secretariat/profiles/bill-rosehart",
+          "leader": {
+            "name": "Bill Rosehart",
+            "greeting": "President Rosehart",
+            "source": "https://uwaterloo.ca/secretariat/profiles/bill-rosehart"
+          }
+        },
+        "provost": {
+          "name": "Office of the Vice-President, Academic and Provost",
+          "url": "https://uwaterloo.ca/provost/contacts",
+          "email": "provost@uwaterloo.ca",
+          "leader": {
+            "name": "Thomas Duever",
+            "greeting": "Provost Duever",
+            "source": "https://uwaterloo.ca/provost/contacts"
+          }
+        },
+        "student": {
+          "name": "Office of the Associate Provost, Students",
+          "url": "https://uwaterloo.ca/associate-provost-students/connect-us",
+          "leader": {
+            "name": "Chris Read",
+            "greeting": "Associate Provost Read",
+            "source": "https://uwaterloo.ca/secretariat/employee-and-student-relations-committees/student-relations-committees/undergraduate-student-relations-committee"
+          }
+        },
+        "counseling": {
+          "name": "Waterloo Counselling Services",
+          "url": "https://uwaterloo.ca/students/health-and-well-being/counselling-appointments"
+        },
+        "international": {
+          "name": "Student Visa and Immigration Support",
+          "url": "https://uwaterloo.ca/legal-and-immigration-services/visa-and-immigration-support/information-students"
+        },
+        "reporting": {
+          "name": "Anti-Racism and Anti-Hate Supports",
+          "url": "https://uwaterloo.ca/equity-diversity-inclusion-anti-racism/anti-racism-and-anti-hate-supports"
+        },
+        "community": {
+          "name": "University of Waterloo Chinese Student Association",
+          "url": "https://wusa.ca/organizer/chinese-student-association/"
+        }
+      }
+    },
+    {
+      "id": 19257171832,
+      "name": "University of Alberta",
+      "aliases": [
+        "UAlberta",
+        "U of A Edmonton",
+        "Alberta University",
+        "U of Alberta"
+      ],
+      "city": "Edmonton",
+      "state": "AB",
+      "country": "Canada",
+      "address": "116 Street and 85 Avenue, Edmonton, AB T6G 2R3, Canada",
+      "website": "https://www.ualberta.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.ualberta.ca/en/president/contact-us.html",
+          "email": "president@ualberta.ca",
+          "leader": {
+            "name": "Bill Flanagan",
+            "greeting": "President Flanagan",
+            "source": "https://www.ualberta.ca/en/president/contact-us.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President (Academic)",
+          "url": "https://www.ualberta.ca/en/provost/about/leadership.html",
+          "email": "pvpa@ualberta.ca",
+          "leader": {
+            "name": "Verna Yiu",
+            "greeting": "Provost Yiu",
+            "source": "https://www.ualberta.ca/en/provost/about/leadership.html"
+          }
+        },
+        "student": {
+          "name": "Vice-Provost and Dean of Students",
+          "url": "https://www.ualberta.ca/en/provost/about/leadership.html",
+          "email": "vpdos@ualberta.ca",
+          "leader": {
+            "name": "Ravina Sanghera",
+            "greeting": "Dean Sanghera",
+            "source": "https://www.ualberta.ca/en/provost/about/leadership.html"
+          }
+        },
+        "counseling": {
+          "name": "Counselling & Clinical Services",
+          "url": "https://www.ualberta.ca/en/current-students/counselling/mental-health-support-options.html"
+        },
+        "international": {
+          "name": "Immigration Support for International Students",
+          "url": "https://www.ualberta.ca/en/services/student-services-directory/immigration-support-for-international-students.html"
+        },
+        "reporting": {
+          "name": "Office of Safe Disclosure and Human Rights",
+          "url": "https://www.ualberta.ca/en/provost/portfolio/office-of-safe-disclosure-human-rights/index.html"
+        }
+      }
+    },
+    {
+      "id": 18886830282,
+      "name": "University of Calgary",
+      "aliases": [
+        "UCalgary",
+        "Calgary University",
+        "U of C"
+      ],
+      "city": "Calgary",
+      "state": "AB",
+      "country": "Canada",
+      "address": "2500 University Drive NW, Calgary, AB T2N 1N4, Canada",
+      "website": "https://www.ucalgary.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.ucalgary.ca/president",
+          "email": "president@ucalgary.ca",
+          "leader": {
+            "name": "Ed McCauley",
+            "greeting": "President McCauley",
+            "source": "https://www.ucalgary.ca/president"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President (Academic)",
+          "url": "https://www.ucalgary.ca/provost/contact",
+          "email": "provost@ucalgary.ca",
+          "leader": {
+            "name": "Sandra Davidson",
+            "greeting": "Provost Davidson",
+            "source": "https://www.ucalgary.ca/provost/contact"
+          }
+        },
+        "student": {
+          "name": "Vice-Provost, Student and Campus Experience",
+          "url": "https://www.ucalgary.ca/provost/contact",
+          "email": "vpse@ucalgary.ca",
+          "leader": {
+            "name": "Verity Turpin",
+            "greeting": "Vice-Provost Turpin",
+            "source": "https://www.ucalgary.ca/provost/contact"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellness Services",
+          "url": "https://www.ucalgary.ca/wellness-services"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://www.ucalgary.ca/student-services/iss"
+        },
+        "reporting": {
+          "name": "Harassment, Violence, and Discrimination Policy and Reporting",
+          "url": "https://www.ucalgary.ca/legal-services/policies-and-procedures/harassment-violence-and-discrimination-policy"
+        }
+      }
+    },
+    {
+      "id": 19395535729,
+      "name": "McMaster University",
+      "aliases": [
+        "McMaster",
+        "Mac",
+        "McMaster Hamilton"
+      ],
+      "city": "Hamilton",
+      "state": "ON",
+      "country": "Canada",
+      "address": "1280 Main Street West, Hamilton, ON L8S 4L8, Canada",
+      "website": "https://www.mcmaster.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://president.mcmaster.ca/contact/",
+          "email": "president@mcmaster.ca",
+          "leader": {
+            "name": "Susan Tighe",
+            "greeting": "President Tighe",
+            "source": "https://secretariat.mcmaster.ca/home/senior-executive-officers/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President (Academic)",
+          "url": "https://secretariat.mcmaster.ca/home/senior-executive-officers/",
+          "leader": {
+            "name": "Maureen MacDonald",
+            "greeting": "Provost MacDonald",
+            "source": "https://secretariat.mcmaster.ca/home/senior-executive-officers/"
+          }
+        },
+        "student": {
+          "name": "Associate Vice-President (Students) and Dean of Students",
+          "url": "https://studentaffairs.mcmaster.ca/about/",
+          "leader": {
+            "name": "Sean Van Koughnett",
+            "greeting": "Dean Van Koughnett",
+            "source": "https://studentaffairs.mcmaster.ca/about/"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellness Centre",
+          "url": "https://wellness.mcmaster.ca/"
+        },
+        "international": {
+          "name": "International Student Services",
+          "url": "https://studentsuccess.mcmaster.ca/international-students/"
+        },
+        "reporting": {
+          "name": "Human Rights and Dispute Resolution",
+          "url": "https://equity.mcmaster.ca/program-and-services/human-rights-and-dispute-resolution/"
+        }
+      }
+    },
+    {
+      "id": 19376023352,
+      "name": "Queen’s University",
+      "aliases": [
+        "Queen's University Kingston",
+        "Queens University Kingston",
+        "Queens Kingston",
+        "Queen's Canada"
+      ],
+      "city": "Kingston",
+      "state": "ON",
+      "country": "Canada",
+      "address": "74 University Avenue, Kingston, ON K7L 3N6, Canada",
+      "website": "https://www.queensu.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the Principal and Vice-Chancellor",
+          "url": "https://www.queensu.ca/principal/contact",
+          "email": "principal@queensu.ca",
+          "leader": {
+            "name": "Patrick Deane",
+            "greeting": "Principal Deane",
+            "source": "https://www.queensu.ca/principal/contact"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-Principal (Academic)",
+          "url": "https://www.queensu.ca/provost/contact/contact-us",
+          "email": "provost@queensu.ca",
+          "leader": {
+            "name": "Matthew Evans",
+            "greeting": "Provost Evans",
+            "source": "https://www.queensu.ca/gazette/stories/matthew-evans-seeking-reappointment-provost-and-vice-principal-academic"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice-Provost and Dean of Student Affairs",
+          "url": "https://www.queensu.ca/studentaffairs/contact",
+          "email": "vp.students@queensu.ca",
+          "leader": {
+            "name": "Corinna Fitzgerald",
+            "greeting": "Dean Fitzgerald",
+            "source": "https://www.queensu.ca/studentaffairs/contact"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellness Services Mental Health",
+          "url": "https://www.queensu.ca/studentwellness/mental-health"
+        },
+        "international": {
+          "name": "Queen’s University International Centre Advising",
+          "url": "https://quic.queensu.ca/student-life/services/advising-counselling"
+        },
+        "reporting": {
+          "name": "Human Rights and Equity Office In-Sight Reporting",
+          "url": "https://www.queensu.ca/hreo/contact-us/in-sight"
+        }
+      }
+    },
+    {
+      "id": 19397188593,
+      "name": "University of Ottawa",
+      "aliases": [
+        "uOttawa",
+        "Université d’Ottawa",
+        "Ottawa University"
+      ],
+      "city": "Ottawa",
+      "state": "ON",
+      "country": "Canada",
+      "address": "75 Laurier Avenue East, Ottawa, ON K1N 6N5, Canada",
+      "website": "https://www.uottawa.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.uottawa.ca/notre-universite/rectrice/a-propos-cabinet-rectrice",
+          "email": "president@uottawa.ca",
+          "leader": {
+            "name": "Marie-Eve Sylvestre",
+            "greeting": "President Sylvestre",
+            "source": "https://www.uottawa.ca/notre-universite/rectrice/a-propos-cabinet-rectrice"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President, Academic Affairs",
+          "url": "https://www.uottawa.ca/notre-universite/leadership-gouvernance/provost",
+          "email": "provost@uottawa.ca",
+          "leader": {
+            "name": "Jacques Beauvais",
+            "greeting": "Provost Beauvais",
+            "source": "https://www.uottawa.ca/about-us/leadership-governance/provost/staff"
+          }
+        },
+        "student": {
+          "name": "Associate Vice-President, Student Affairs (Interim)",
+          "url": "https://www.uottawa.ca/about-us/leadership-governance",
+          "leader": {
+            "name": "Sonia Cadieux",
+            "greeting": "Associate Vice-President Cadieux",
+            "source": "https://www.uottawa.ca/about-us/leadership-governance"
+          }
+        },
+        "counseling": {
+          "name": "Student Health and Wellness Centre Mental Health Services",
+          "url": "https://www.uottawa.ca/campus-life/health-wellness/student-health-wellness-centre/mental-health"
+        },
+        "international": {
+          "name": "International Student Resources",
+          "url": "https://www.uottawa.ca/study/international-students"
+        },
+        "reporting": {
+          "name": "Human Rights Office",
+          "url": "https://www.uottawa.ca/about-us/administration-services/human-rights-office"
+        }
+      }
+    },
+    {
+      "id": 19375892122,
+      "name": "Western University",
+      "aliases": [
+        "Western Ontario",
+        "University of Western Ontario",
+        "UWO",
+        "Western Canada",
+        "Western University London"
+      ],
+      "city": "London",
+      "state": "ON",
+      "country": "Canada",
+      "address": "1151 Richmond Street, London, ON N6A 3K7, Canada",
+      "website": "https://www.uwo.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.president.uwo.ca/contact-us/",
+          "email": "president@uwo.ca",
+          "leader": {
+            "name": "Alan Shepard",
+            "greeting": "President Shepard",
+            "source": "https://www.president.uwo.ca/contact-us/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President (Academic)",
+          "url": "https://www.provost.uwo.ca/",
+          "leader": {
+            "name": "Florentine Strzelczyk",
+            "greeting": "Provost Strzelczyk",
+            "source": "https://www.provost.uwo.ca/"
+          }
+        },
+        "student": {
+          "name": "Vice-Provost (Students)",
+          "url": "https://studentexperience.uwo.ca/about/leadership-team.html",
+          "leader": {
+            "name": "John Doerksen",
+            "greeting": "Vice-Provost Doerksen",
+            "source": "https://studentexperience.uwo.ca/about/leadership-team.html"
+          }
+        },
+        "counseling": {
+          "name": "Student Health and Wellness Mental Health Support",
+          "url": "https://www.uwo.ca/health/mental-health/index.html"
+        },
+        "international": {
+          "name": "Western International Student Services",
+          "url": "https://international.uwo.ca/studentservices/"
+        },
+        "reporting": {
+          "name": "Human Rights Office Discrimination Support",
+          "url": "https://www.uwo.ca/hro/discrimination/help/index.html"
+        }
+      }
+    },
+    {
+      "id": 19209939282,
+      "name": "Dalhousie University",
+      "aliases": [
+        "Dal",
+        "Dalhousie",
+        "Dalhousie Halifax"
+      ],
+      "city": "Halifax",
+      "state": "NS",
+      "country": "Canada",
+      "address": "6299 South Street, Halifax, NS B3H 4R2, Canada",
+      "website": "https://www.dal.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.dal.ca/about/leadership-governance/our-leadership/president.html",
+          "email": "president@dal.ca",
+          "leader": {
+            "name": "Kim Brooks",
+            "greeting": "President Brooks",
+            "source": "https://www.dal.ca/about/leadership-governance/our-leadership/president.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President Academic (Acting)",
+          "url": "https://www.dal.ca/about/leadership-governance/our-leadership.html",
+          "leader": {
+            "name": "Brenda Merritt",
+            "greeting": "Provost Merritt",
+            "source": "https://www.dal.ca/about/leadership-governance/our-leadership.html"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice-President, Student Affairs",
+          "url": "https://www.dal.ca/about/leadership-governance/our-leadership.html",
+          "email": "rick.ezekiel@dal.ca",
+          "leader": {
+            "name": "Rick Ezekiel",
+            "greeting": "Vice-President Ezekiel",
+            "source": "https://www.dal.ca/about/leadership-governance/our-leadership.html"
+          }
+        },
+        "counseling": {
+          "name": "Student Health & Wellness Mental Health Supports",
+          "url": "https://www.dal.ca/life-at-dal/health-and-wellness/my-health/mental-health.html"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.dal.ca/life-at-dal/student-support/international-students.html"
+        },
+        "reporting": {
+          "name": "Human Rights and Equity Services",
+          "url": "https://www.dal.ca/about/mission-vision-values/equity-diversity-inclusion-and-accessibility/about-office-equity-inclusion/human-rights-and-equity-services/discrimination/discrimination-complaint-process.html"
+        }
+      }
+    },
+    {
+      "id": 19091528512,
+      "name": "University of Manitoba",
+      "aliases": [
+        "UManitoba",
+        "U of M Winnipeg",
+        "UM Winnipeg",
+        "Manitoba University",
+        "U of Manitoba"
+      ],
+      "city": "Winnipeg",
+      "state": "MB",
+      "country": "Canada",
+      "address": "66 Chancellors Circle, Winnipeg, MB R3T 2N2, Canada",
+      "website": "https://umanitoba.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://umanitoba.ca/about-um/president",
+          "email": "president@umanitoba.ca",
+          "leader": {
+            "name": "Michael Benarroch",
+            "greeting": "President Benarroch",
+            "source": "https://umanitoba.ca/about-um/president"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President (Academic)",
+          "url": "https://umanitoba.ca/about-um/provost-vice-president-academic",
+          "leader": {
+            "name": "Diane Hiebert-Murphy",
+            "greeting": "Provost Hiebert-Murphy",
+            "source": "https://umanitoba.ca/about-um/provost-vice-president-academic"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice-Provost (Students)",
+          "url": "https://umanitoba.ca/student-supports/student-affairs/vice-provost-students",
+          "leader": {
+            "name": "Laurie Schnarr",
+            "greeting": "Vice-Provost Schnarr",
+            "source": "https://umanitoba.ca/student-supports/student-affairs/vice-provost-students"
+          }
+        },
+        "counseling": {
+          "name": "Student Counselling Centre",
+          "url": "https://umanitoba.ca/student-supports/student-counselling-centre"
+        },
+        "international": {
+          "name": "International Centre Advising",
+          "url": "https://www.umanitoba.ca/international/advising"
+        },
+        "reporting": {
+          "name": "Respectful Conduct and Reporting",
+          "url": "https://www.umanitoba.ca/student-supports/respectful-conduct"
+        }
+      }
+    },
+    {
+      "id": 19425660421,
+      "name": "University of Saskatchewan",
+      "aliases": [
+        "USask",
+        "U of S Saskatoon",
+        "Saskatchewan University",
+        "U of Saskatchewan"
+      ],
+      "city": "Saskatoon",
+      "state": "SK",
+      "country": "Canada",
+      "address": "107 Administration Place, Saskatoon, SK S7N 5A2, Canada",
+      "website": "https://www.usask.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://leadership.usask.ca/president/index.php",
+          "email": "uofs.president@usask.ca",
+          "leader": {
+            "name": "Vince Bruni-Bossio",
+            "greeting": "President Bruni-Bossio",
+            "source": "https://leadership.usask.ca/president/index.php"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President Academic",
+          "url": "https://leadership.usask.ca/provost/index.php",
+          "leader": {
+            "name": "Patricia McDougall",
+            "greeting": "Provost McDougall",
+            "source": "https://news.usask.ca/media-release-pages/2026/usaskappoints-patricia-mcdougallas-provost-and-vice-president-academic.php"
+          }
+        },
+        "student": {
+          "name": "Vice-Provost, Students and Learning (Interim)",
+          "url": "https://leadership.usask.ca/documents/provost/academic-administrators-list.pdf#page=5",
+          "email": "delbaere@edwards.usask.ca",
+          "leader": {
+            "name": "Marjorie Delbaere",
+            "greeting": "Vice-Provost Delbaere",
+            "source": "https://leadership.usask.ca/documents/provost/academic-administrators-list.pdf#page=5"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellness Centre Mental Health Supports",
+          "url": "https://students.usask.ca/health/be-well.php"
+        },
+        "international": {
+          "name": "International Student and Study Abroad Centre",
+          "url": "https://students.usask.ca/international/issac.php"
+        },
+        "reporting": {
+          "name": "Discrimination and Harassment Prevention",
+          "url": "https://policies.usask.ca/policies/health-safety-and-environment/discrimination-and-harassment-prevention.php"
+        }
+      }
+    },
+    {
+      "id": 19359011045,
+      "name": "Université de Montréal",
+      "aliases": [
+        "UdeM",
+        "UDEM",
+        "University of Montreal",
+        "Universite de Montreal"
+      ],
+      "city": "Montréal",
+      "state": "QC",
+      "country": "Canada",
+      "address": "2900 boul. Édouard-Montpetit, Montréal, QC H3T 1J4, Canada",
+      "website": "https://www.umontreal.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Cabinet du recteur",
+          "url": "https://www.umontreal.ca/recteur/daniel-jutras/",
+          "email": "recteur@umontreal.ca",
+          "leader": {
+            "name": "Daniel Jutras",
+            "greeting": "Rector Jutras",
+            "source": "https://www.umontreal.ca/recteur/daniel-jutras/"
+          }
+        },
+        "student": {
+          "name": "Vice-rectorat principal et aux affaires étudiantes et aux études",
+          "url": "https://www.umontreal.ca/equipe-de-direction/",
+          "leader": {
+            "name": "Pascale Lefrançois",
+            "greeting": "Professor Lefrançois",
+            "source": "https://www.umontreal.ca/equipe-de-direction/"
+          }
+        },
+        "counseling": {
+          "name": "Soutien psychologique",
+          "url": "https://vieetudiante.umontreal.ca/sante-bien-etre/soutien-psychologique"
+        },
+        "international": {
+          "name": "UdeM international, équipe immigration",
+          "url": "https://international.umontreal.ca/communaute-etudiante-internationale/equipe-immigration/"
+        },
+        "reporting": {
+          "name": "Soutien et signalement en cas de discrimination",
+          "url": "https://www.umontreal.ca/diversite/discrimination/"
+        }
+      }
+    },
+    {
+      "id": 19359011020,
+      "name": "Université Laval",
+      "aliases": [
+        "Laval University",
+        "ULaval",
+        "Universite Laval"
+      ],
+      "city": "Québec",
+      "state": "QC",
+      "country": "Canada",
+      "address": "2325 rue de l’Université, Québec, QC G1V 0A6, Canada",
+      "website": "https://www.ulaval.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Cabinet de la rectrice",
+          "url": "https://www.ulaval.ca/notre-universite/gouvernance/cahier-des-nominations/direction-de-l-universite",
+          "email": "rectrice@ulaval.ca",
+          "leader": {
+            "name": "Sophie D’Amours",
+            "greeting": "Rector D’Amours",
+            "source": "https://www.ulaval.ca/notre-universite/gouvernance/cahier-des-nominations/direction-de-l-universite"
+          }
+        },
+        "student": {
+          "name": "Vice-rectorat aux études et aux affaires étudiantes",
+          "url": "https://www.ulaval.ca/notre-universite/direction/vice-rectorat-aux-etudes-et-aux-affaires-etudiantes",
+          "leader": {
+            "name": "Cathia Bergeron",
+            "greeting": "Professor Bergeron",
+            "source": "https://www.ulaval.ca/notre-universite/direction/vice-rectorat-aux-etudes-et-aux-affaires-etudiantes"
+          }
+        },
+        "counseling": {
+          "name": "Soutien en santé mentale",
+          "url": "https://www.ulaval.ca/espace-etudiant/sante-mentale/intervention-de-proximite"
+        },
+        "international": {
+          "name": "Services pour les étudiants internationaux",
+          "url": "https://sse.ulaval.ca/espace-etudiant/communaute-etudiante-de-linternational/consultation-individuelle-en-immigration"
+        },
+        "reporting": {
+          "name": "Bureau du respect de la personne",
+          "url": "https://www.ulaval.ca/respect-de-la-personne/rapporter-une-situation"
+        }
+      }
+    },
+    {
+      "id": 18781994282,
+      "name": "Simon Fraser University",
+      "aliases": [
+        "SFU",
+        "Simon Fraser",
+        "SFU Burnaby"
+      ],
+      "city": "Burnaby",
+      "state": "BC",
+      "country": "Canada",
+      "address": "8888 University Drive, Burnaby, BC V5A 1S6, Canada",
+      "website": "https://www.sfu.ca/",
+      "vigils": [
+        "richmond-bc-memorial"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.sfu.ca/president/contact.html",
+          "email": "pres_office@sfu.ca",
+          "leader": {
+            "name": "Joy Johnson",
+            "greeting": "President Johnson",
+            "source": "https://www.sfu.ca/about/leadership-governance-strategy/leadership.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President Academic",
+          "url": "https://www.sfu.ca/vpacademic.html",
+          "email": "vpacad@sfu.ca",
+          "leader": {
+            "name": "Dilson Rassier",
+            "greeting": "Provost Rassier",
+            "source": "https://www.sfu.ca/vpacademic/who-we-are/meet-provost.html"
+          }
+        },
+        "student": {
+          "name": "Vice-Provost and Associate Vice-President, Students",
+          "url": "https://www.sfu.ca/vpacademic/who-we-are/meet-team/staff-directory.html.html",
+          "email": "avps_ea@sfu.ca",
+          "leader": {
+            "name": "Lisa Collins",
+            "greeting": "Vice-Provost Collins",
+            "source": "https://www.sfu.ca/vpacademic/who-we-are/meet-team/staff-directory.html.html"
+          }
+        },
+        "counseling": {
+          "name": "Student Well-being Services",
+          "url": "https://www.sfu.ca/students/wellbeing-services.html"
+        },
+        "international": {
+          "name": "International Services for Students",
+          "url": "https://www.sfu.ca/students/isap/contact/meet-the-team.html"
+        },
+        "reporting": {
+          "name": "Human Rights Office",
+          "url": "https://www.sfu.ca/humanrights.html"
+        }
+      }
+    },
+    {
+      "id": 19361109242,
+      "name": "York University",
+      "aliases": [
+        "York U",
+        "YorkU",
+        "York University Keele",
+        "York University Toronto"
+      ],
+      "city": "Toronto",
+      "state": "ON",
+      "country": "Canada",
+      "address": "4700 Keele Street, Toronto, ON M3J 1P3, Canada",
+      "website": "https://www.yorku.ca/",
+      "vigils": [
+        "toronto-memorial"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the Interim President and Vice-Chancellor",
+          "url": "https://www.yorku.ca/president/contact/",
+          "email": "president@yorku.ca",
+          "leader": {
+            "name": "Lisa Philipps",
+            "greeting": "President Philipps",
+            "source": "https://www.yorku.ca/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Interim Provost and Vice-President Academic",
+          "url": "https://www.yorku.ca/unit/pvpa/about/about-the-provost/",
+          "leader": {
+            "name": "Laina Bay-Cheng",
+            "greeting": "Provost Bay-Cheng",
+            "source": "https://www.yorku.ca/unit/pvpa/about/about-the-provost/"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice-Provost, Students",
+          "url": "https://students.yorku.ca/vps/contact",
+          "email": "vpstudents@yorku.ca",
+          "leader": {
+            "name": "Yvette Munro",
+            "greeting": "Vice-Provost Munro",
+            "source": "https://www.yorku.ca/president/about-york/"
+          }
+        },
+        "counseling": {
+          "name": "Student Counselling, Health & Well-being",
+          "url": "https://students.yorku.ca/counselling"
+        },
+        "international": {
+          "name": "York International",
+          "url": "https://yorkinternational.yorku.ca/"
+        },
+        "reporting": {
+          "name": "Office of Student Community Relations Incident Reporting",
+          "url": "https://students.yorku.ca/oscr/filing-a-complaint"
+        }
+      }
+    },
+    {
+      "id": 19359011007,
+      "name": "Concordia University",
+      "aliases": [
+        "Concordia Montreal",
+        "Concordia University Montréal",
+        "Concordia SGW"
+      ],
+      "city": "Montréal",
+      "state": "QC",
+      "country": "Canada",
+      "address": "1455 De Maisonneuve Blvd. West, Montréal, QC H3G 1M8, Canada",
+      "website": "https://www.concordia.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.concordia.ca/about/administration-governance/president.html",
+          "email": "president@concordia.ca",
+          "leader": {
+            "name": "Graham Carr",
+            "greeting": "President Carr",
+            "source": "https://www.concordia.ca/about/administration-governance/president.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President, Academic",
+          "url": "https://www.concordia.ca/provost/about/team.html",
+          "email": "theprovost@concordia.ca",
+          "leader": {
+            "name": "Effrosyni (Faye) Diamantoudi",
+            "greeting": "Provost Diamantoudi",
+            "source": "https://www.concordia.ca/provost/about/team.html"
+          }
+        },
+        "student": {
+          "name": "Deputy Provost and Vice-President, Student Life",
+          "url": "https://www.concordia.ca/provost/about/contact.html",
+          "email": "brad.nelson@concordia.ca",
+          "leader": {
+            "name": "Bradley Nelson",
+            "greeting": "Vice-President Nelson",
+            "source": "https://www.concordia.ca/provost/about/contact.html"
+          }
+        },
+        "counseling": {
+          "name": "Mental Health Services",
+          "url": "https://www.concordia.ca/health/mental-health/services.html"
+        },
+        "international": {
+          "name": "International Students Office",
+          "url": "https://www.concordia.ca/students/international/contact.html"
+        },
+        "reporting": {
+          "name": "Code of Rights and Responsibilities Support",
+          "url": "https://www.concordia.ca/about/policies/spotlight/code-of-rights-and-responsibilities-bd-3.html"
+        }
+      }
     }
   ],
   "vigils": {
@@ -10823,6 +11875,22 @@
       "address": "St Peter’s Square, outside Manchester Central Library, M2 5PD",
       "url": "https://livinintheuk.com/archives/19210/jacky-liang-london-manchester-memorials/",
       "expires": "2026-12-14T00:00:00Z"
+    },
+    "toronto-memorial": {
+      "title": "Toronto memorial for Jacky Liang",
+      "city": "Toronto, ON",
+      "when": "Sat, Dec 12 · 1:00–3:00 PM EST",
+      "address": "Nathan Phillips Square, 100 Queen Street West, Toronto, ON",
+      "url": "https://easyca.ca/events/united-chinese-americans/",
+      "expires": "2026-12-13T06:00:00Z"
+    },
+    "richmond-bc-memorial": {
+      "title": "Justice for Jacky Liang community candlelight vigil",
+      "city": "Richmond, BC",
+      "when": "Sat, Dec 12 · 3:00–5:00 PM PST",
+      "address": "Richmond Public Library Plaza, 7700 Minoru Gate, Richmond, BC",
+      "url": "https://www.eventbrite.com/e/justice-for-jacky-liang-a-community-candlelight-vigil-tickets-2006245245536",
+      "expires": "2026-12-13T10:00:00Z"
     }
   }
 }
