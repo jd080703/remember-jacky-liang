@@ -1,8 +1,9 @@
 import campusDirectory from '../campus-directory.json' with { type: 'json' };
 
 const campusPathPrefix = '/email-draft/school/';
-const campusNames = new Map(campusDirectory.schools.map(({ id, name }) => [String(id), name]));
+const campusNames = new Map(campusDirectory.schools.map(({ id, name }) => [`${campusPathPrefix}${id}`, name]));
 const campusActivityWindow = 30 * 24 * 60 * 60 * 1000;
+const campusQuerySize = 50;
 
 function unavailable() {
   return Response.json({ error: 'Email draft count unavailable' }, {
@@ -21,7 +22,11 @@ async function queryVisits(endpoint, params, token) {
     headers: { Authorization: `Bearer ${token}` },
     signal: AbortSignal.timeout(5000),
   });
-  if (!response.ok) throw new Error(`Vercel ${endpoint} returned status ${response.status}`);
+  if (!response.ok) {
+    const payload = await response.json().catch(() => null);
+    const reason = payload?.error?.message;
+    throw new Error(`Vercel ${endpoint} returned status ${response.status}${reason ? ` (${reason.slice(0, 250)})` : ''}`);
+  }
 
   const payload = await response.json();
   return payload.data;
@@ -29,22 +34,27 @@ async function queryVisits(endpoint, params, token) {
 
 async function getCampusActivity(token) {
   const now = Date.now();
-  const rows = await queryVisits('aggregate', {
-    by: 'requestPath',
-    filter: `startswith(requestPath, '${campusPathPrefix}')`,
-    limit: '250',
-    since: new Date(now - campusActivityWindow).toISOString(),
-    until: new Date(now).toISOString(),
-  }, token);
-  if (!Array.isArray(rows)) throw new Error('Vercel returned an invalid draft activity breakdown');
+  const paths = [...campusNames.keys()];
+  const queries = [];
+  for (let index = 0; index < paths.length; index += campusQuerySize) {
+    const group = paths.slice(index, index + campusQuerySize);
+    queries.push(queryVisits('aggregate', {
+      by: 'requestPath',
+      filter: `requestPath in (${group.map(path => `'${path}'`).join(',')})`,
+      limit: String(group.length),
+      since: new Date(now - campusActivityWindow).toISOString(),
+      until: new Date(now).toISOString(),
+    }, token));
+  }
+  const results = await Promise.all(queries);
+  if (!results.every(Array.isArray)) throw new Error('Vercel returned an invalid draft activity breakdown');
 
   const campuses = [];
-  for (const { requestPath, visitors } of rows) {
-    if (!requestPath?.startsWith(campusPathPrefix) || !Number.isSafeInteger(visitors) || visitors < 1) continue;
-    const name = campusNames.get(requestPath.slice(campusPathPrefix.length));
-    if (name) campuses.push({ name, visitors });
+  for (const { requestPath, visitors } of results.flat()) {
+    const name = campusNames.get(requestPath);
+    if (name && Number.isSafeInteger(visitors) && visitors > 0) campuses.push({ name, visitors });
   }
-  return campuses;
+  return campuses.sort((a, b) => b.visitors - a.visitors || a.name.localeCompare(b.name));
 }
 
 export default {
