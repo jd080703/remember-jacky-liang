@@ -215,6 +215,7 @@ function selectSchool(school) {
   const isUS = isUnitedStatesCampus(school);
   queryInput.value = school.name;
   closeResults();
+  draft.dataset.schoolId = String(school.id);
   draftHeading.textContent = school.name;
   campusAddress.textContent = school.address;
   draftStatus.textContent = '';

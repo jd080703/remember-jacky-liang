@@ -84,6 +84,10 @@
     .secondary-link { color: #e3efe6; font-size: .94rem; font-weight: 600; }
     .school-finder { position: relative; margin-top: 1.15rem; }
     .email-draft-count { margin: 0 0 .5rem; color: var(--white); font-size: 1.125rem; font-weight: 650; }
+    .campus-activity { margin-top: .5rem; padding: .55rem .75rem; border-left: 2px solid var(--gold); background: #26443c; font-size: .88rem; color: #edf4ec; }
+    .campus-activity p { min-height: 2.8em; align-content: center; }
+    .campus-activity ul { max-height: 12rem; overflow: auto; padding-left: 1.15rem; margin: .2rem 0; }
+    .campus-activity button { padding: .2rem 0; border: 0; min-height: 1.8rem; background: transparent; color: #d9e5de; cursor: pointer; font-size: .8rem; text-decoration: underline; text-underline-offset: .2em; }
     .school-search label { display: block; color: var(--white); font-size: .9rem; font-weight: 700; margin-bottom: .35rem; }
     .school-search-row { display: flex; align-items: stretch; gap: .5rem; }
     .school-search input { flex: 1; min-width: 0; min-height: 2.85rem; border: 1px solid #829e90; border-radius: .3rem; padding: .55rem .75rem; background: var(--white); color: var(--ink); font: inherit; font-size: .95rem; }
@@ -118,6 +122,9 @@
     .share-trigger:hover { background: #2b4841; color: var(--white); }
     .share-trigger svg { width: 1rem; height: 1rem; flex-shrink: 0; }
     .share-trigger .rednote-icon { width: 1.32rem; height: .84rem; padding: .12rem; background: #e81741; color: #fff; border-radius: .18rem; }
+    .response-report { margin-top: 1.1rem; }
+    .response-report .school-search-row { flex-wrap: wrap; }
+    .response-report input { flex-basis: 11rem; }
     .share-dialog { color: var(--ink); background: var(--white); border: 1px solid var(--line); border-radius: .6rem; padding: clamp(1rem, 4vw, 1.6rem); width: min(40rem, calc(100% - 1.5rem)); max-height: calc(100dvh - 1.5rem); box-shadow: 0 1rem 3rem #10231e45; }
     .share-dialog::backdrop { background: #10231eb3; }
     .share-dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .6rem; }
@@ -168,6 +175,16 @@
     .example p { font-size: .94rem; }
     .status { color: var(--muted); font-size: .875rem; }
     .status:not(:empty) { margin-top: .75rem; }
+    .response-date { color: var(--muted); font-size: .875rem; margin-bottom: .45rem; }
+    .response-update h3 { margin-bottom: .65rem; }
+    .response-update ul { padding-left: 1.15rem; }
+    .response-update li + li { margin-top: .35rem; }
+    .response-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .response-gallery figure { margin: 0; min-width: 0; }
+    .response-gallery figure:first-child { grid-column: 1 / -1; width: min(100%, 29rem); }
+    .response-gallery figcaption { color: var(--muted); margin-top: .25rem; font-size: .86rem; }
+    .response-image { overflow: hidden; aspect-ratio: var(--crop-ratio); background: var(--white); border: 1px solid var(--line); }
+    .response-image img { display: block; width: var(--image-width); height: auto; transform: translate(var(--crop-x), var(--crop-y)); }
     .links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin-block: 1rem; }
     .resource { display: block; min-height: 100%; padding: .95rem 1.05rem; border: 1px solid var(--line); border-radius: .3rem; background: var(--white); text-decoration: none; }
     .resource:hover { border-color: #799286; background: #eaf0e8; }
@@ -192,6 +209,7 @@
       .topbar .wrap { align-items: flex-start; flex-direction: column; gap: .45rem; }
       h1 { font-size: clamp(3.05rem, 12vw, 4.05rem); }
       .links, .steps { grid-template-columns: 1fr; }
+      .response-gallery { grid-template-columns: 1fr; }
       .steps { gap: .75rem; }
       .draft-heading { align-items: flex-start; flex-direction: column; gap: .7rem; }
       .share-label { margin-right: 0; }
@@ -213,6 +231,7 @@
         <nav class="nav" aria-label="On this page">
           <a href="#story">His story</a>
           <a href="#outreach">Write to your university</a>
+          <a href="#university-responses">University responses</a>
           <a href="#help">Ways to help</a>
         </nav>
       </div>
@@ -243,6 +262,11 @@
           <div class="school-results" id="school-results" hidden>
             <p id="school-search-status" role="status"></p>
             <ul id="school-matches" aria-label="Matching universities"></ul>
+          </div>
+          <div class="campus-activity" id="campus-draft-activity" role="group" aria-label="Draft activity by university" hidden>
+            <p id="campus-draft-activity-current"></p>
+            <ul id="campus-draft-activity-list" hidden></ul>
+            <button id="campus-draft-activity-toggle" type="button" aria-controls="campus-draft-activity-list" aria-expanded="false" hidden>Pause and show all</button>
           </div>
         </div>
         <div class="outreach-fallback">
@@ -285,6 +309,13 @@
             Text
           </button>
         </div>
+        <form class="school-search response-report" id="response-report" aria-label="Report a university response">
+          <label for="response-school">Let us know when your university has responded</label>
+          <div class="school-search-row">
+            <input id="response-school" name="university" type="text" placeholder="University name (optional)" maxlength="120">
+            <a class="button share-trigger" id="response-report-link" href="mailto:jessicading2025@gmail.com?subject=University%20response%20update&amp;body=University%3A%20%0D%0A%0D%0AWhat%20did%20the%20university%20share%2C%20and%20when%3F%20">Email an update</a>
+          </div>
+        </form>
       </div>
     </div>
   </header>
@@ -439,6 +470,43 @@ Sincerely,
       </div>
     </section>
 
+    <section class="section" id="university-responses" aria-labelledby="university-responses-title">
+      <h2 id="university-responses-title">University response updates</h2>
+      <article class="section-body response-update" aria-labelledby="princeton-response-title">
+        <p class="response-date"><time datetime="2026-12-10">December 10, 2026</time></p>
+        <h3 id="princeton-response-title">Princeton University</h3>
+        <p>Princeton’s Graduate School replied to a campus outreach request. According to the update shared with us, Princeton sent graduate students a December 10 check-in with support resources and two listening circles organized by Counseling and Psychological Services (CPS) after Jacky Liang’s death. In its reply, the Graduate School also said it shared the circles with Graduate Student Government and graduate student organization leaders.</p>
+        <ul>
+          <li><strong>Mandarin listening circle.</strong> Friday, December 11, 5–6 p.m. at McLain Pavilion, Frist Health Center.</li>
+          <li><strong>English listening circle.</strong> Monday, December 14, 5–6 p.m. in the Campus Club Living Room.</li>
+        </ul>
+        <p>The circles center Asian and Asian American students and welcome all students affected. Princeton also offers <a href="https://uhs.princeton.edu/counseling-psychological-services/counseling/individual-counseling#drop-in-hours">CPS drop-in hours</a> and <a href="https://uhs.princeton.edu/counseling-psychological-services/counseling/group-counseling-support">group counseling and support</a>.</p>
+        <details class="example">
+          <summary>See Princeton’s reply and listening circle flyers</summary>
+          <div class="response-gallery">
+            <figure>
+              <div class="response-image" style="--crop-ratio: 864 / 1170; --image-width: 109.26%; --crop-x: -4.24%; --crop-y: -24.9%">
+                <img src="university-responses/princeton-reply.jpg" width="944" height="2048" loading="lazy" alt="Princeton’s Graduate School reply describing the listening circles and the graduate-student email with support resources.">
+              </div>
+              <figcaption>Graduate School reply to a campus outreach email</figcaption>
+            </figure>
+            <figure>
+              <div class="response-image" style="--crop-ratio: 1080 / 1541; --image-width: 111.67%; --crop-x: -5.22%; --crop-y: -14.38%">
+                <img src="university-responses/princeton-listening-circle-en.jpg" width="1206" height="2622" loading="lazy" alt="Princeton Listening Circle flyer in English announcing the December 11 Mandarin session and December 14 English session.">
+              </div>
+              <figcaption>Listening circle flyer in English</figcaption>
+            </figure>
+            <figure>
+              <div class="response-image" style="--crop-ratio: 1080 / 1537; --image-width: 111.67%; --crop-x: -5.22%; --crop-y: -16.51%">
+                <img src="university-responses/princeton-listening-circle-zh.jpg" width="1206" height="2622" loading="lazy" alt="Princeton Listening Circle flyer in Chinese announcing the December 11 Mandarin session and December 14 English session.">
+              </div>
+              <figcaption>Listening circle flyer in Chinese</figcaption>
+            </figure>
+          </div>
+        </details>
+      </article>
+    </section>
+
     <section class="section" id="help" aria-labelledby="help-title">
       <h2 id="help-title">Ways to help</h2>
       <div class="section-body">
@@ -540,10 +608,11 @@ The request focuses on acknowledgment and practical support, leaving questions a
       button.addEventListener('click', async () => {
         clearTimeout(feedback.get(button));
         status.lang = language;
+        const schoolId = content.dataset.schoolId;
         try {
           await navigator.clipboard.writeText(content.textContent.trim());
           if (draftCopyIds.has(content.id)) {
-            document.dispatchEvent(new Event('email-draft-prepared'));
+            document.dispatchEvent(new CustomEvent('email-draft-prepared', { detail: schoolId }));
           }
           button.textContent = button.dataset.copiedLabel || 'Copied';
           status.textContent = button.dataset.copySuccess;
@@ -564,6 +633,22 @@ The request focuses on acknowledgment and practical support, leaving questions a
         }
       });
     }
+
+    const responseReport = document.getElementById('response-report');
+    const responseSchool = document.getElementById('response-school');
+    const responseReportLink = document.getElementById('response-report-link');
+    const responseMailto = new URL(responseReportLink.href);
+    responseSchool.addEventListener('input', () => {
+      const school = responseSchool.value.trim();
+      const headers = new URLSearchParams(responseMailto.search);
+      if (school) headers.set('subject', `University response update for ${school}`);
+      headers.set('body', `University: ${school}\r\n\r\nWhat did the university share, and when?\r\n\r\nIf you have a public link or a screenshot, please include it and remove any personal details.`);
+      responseReportLink.href = `${responseMailto.protocol}${responseMailto.pathname}?${headers.toString().replace(/\+/g, '%20')}`;
+    });
+    responseReport.addEventListener('submit', event => {
+      event.preventDefault();
+      responseReportLink.click();
+    });
 
     const storyPoster = { source: 'jacky-liang-story.png', height: 1920 };
     const shareOptions = {
