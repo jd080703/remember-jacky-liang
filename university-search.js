@@ -225,7 +225,7 @@ function selectSchool(school) {
   const response = document.querySelector(`#university-responses article[id][data-campus-id="${school.id}"]`);
   responseNotice.hidden = !response;
   if (response) {
-    responseNoticeTitle.textContent = `${school.name} has responded`;
+    responseNoticeTitle.textContent = `${response.dataset.responseName || school.name} has responded`;
     responseNoticeSummary.textContent = response.dataset.draftSummary || '';
     responseNoticeLink.href = `#${response.id}`;
   }
