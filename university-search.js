@@ -27,6 +27,7 @@ const requestForm = document.getElementById('school-request');
 const requestName = document.getElementById('school-request-name');
 const requestStatus = document.getElementById('school-request-status');
 const responseExcerpt = document.getElementById('outreach-response-excerpt');
+const responseSchools = document.getElementById('outreach-response-schools');
 document.getElementById('prompt-response-excerpt').textContent = responseExcerpt.textContent;
 
 const organizerUrl = 'https://www.ucausa.org/national-rally';
@@ -34,7 +35,7 @@ const vigilWeekendEnd = Date.parse('2026-12-14T12:00:00Z');
 const firstStudentClassYear = 2027;
 const subject = 'Request for a university acknowledgment of Jacky Jie Cai Liang and support for students';
 const contactRoles = ['president', 'provost', 'student'];
-const greetingList = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
+const englishList = new Intl.ListFormat('en', { style: 'long', type: 'conjunction' });
 const nameConnectors = new Set(['of', 'the', 'at', 'and']);
 const resourceRequests = {
   counseling: ['Counseling and crisis support', 'including culturally responsive counseling or support groups'],
@@ -167,11 +168,11 @@ function updateDraft() {
   recipientLines.push(`Subject: ${subject}`);
 
   const namedLeaders = [...new Set(contactRoles.map(role => offices[role]?.leader?.greeting).filter(Boolean))];
-  const greeting = namedLeaders.length ? greetingList.format(namedLeaders) : `${name} leadership`;
-  const peerResponses = Array.from(responseExcerpt.children)
+  const greeting = namedLeaders.length ? englishList.format(namedLeaders) : `${name} leadership`;
+  const peerSchools = Array.from(responseSchools.children)
     .filter(example => example.dataset.campusId !== String(id))
-    .map(example => example.textContent)
-    .join(' ');
+    .map(example => example.textContent);
+  const peerResponses = responseExcerpt.textContent.replace(responseSchools.textContent, englishList.format(peerSchools));
 
   const resources = Object.entries(isUS ? resourceRequests : internationalResourceRequests).map(([role, [fallback, purpose]]) => {
     const resource = offices[role];
