@@ -2,6 +2,7 @@ const emailDraftTotal = document.getElementById('email-draft-total');
 const initialEmailDraftCount = Number(emailDraftTotal.textContent);
 const formatEmailDraftCount = new Intl.NumberFormat('en-US');
 const emailDraftStorageKey = 'remember-jacky-email-draft-recorded';
+const campusActivityStorageKey = 'remember-jacky-campus-activity-position';
 const recordedDraftPaths = new Set();
 const campusActivity = document.getElementById('campus-draft-activity');
 const campusActivityList = document.getElementById('campus-draft-activity-list');
@@ -11,6 +12,13 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let campusMessages = [];
 let currentCampus = 0;
 let activityPaused = false;
+let lastCampusName;
+
+try {
+  lastCampusName = localStorage.getItem(campusActivityStorageKey);
+} catch {
+  // Rotation can still keep its place while the page is open.
+}
 
 function recordDraftVisit(path, storageKey) {
   if (recordedDraftPaths.has(path) || typeof window.va !== 'function') return;
@@ -47,17 +55,33 @@ function updateActivityView() {
   campusActivityToggle.textContent = activityPaused ? 'Resume' : 'Pause and show all';
 }
 
+function displayCurrentCampus() {
+  const campus = campusMessages[currentCampus];
+  campusActivityCurrent.textContent = campus?.message || 'Campus activity will appear here as people prepare school drafts.';
+  if (!campus || campus.name === lastCampusName) return;
+
+  lastCampusName = campus.name;
+  try {
+    localStorage.setItem(campusActivityStorageKey, lastCampusName);
+  } catch {
+    // The current campus remains available in memory.
+  }
+}
+
 function renderCampusActivity(campuses) {
   if (!Array.isArray(campuses)) return;
 
-  const lastMessage = campusMessages[currentCampus];
-  campusMessages = campuses.map(({ name, visitors }) => visitors === 1
-    ? `Someone from ${name} has drafted their email.`
-    : `${formatEmailDraftCount.format(visitors)} people from ${name} have drafted their email.`);
-  currentCampus = Math.max(0, campusMessages.indexOf(lastMessage));
+  campusMessages = campuses.map(({ name, visitors }) => ({
+    name,
+    message: visitors === 1
+      ? `Someone from ${name} has drafted their email.`
+      : `${formatEmailDraftCount.format(visitors)} people from ${name} have drafted their email.`,
+  }));
+  const savedPosition = campusMessages.findIndex(campus => campus.name === lastCampusName);
+  currentCampus = savedPosition >= 0 ? savedPosition : Math.floor(Math.random() * campusMessages.length);
   campusActivity.hidden = false;
-  campusActivityCurrent.textContent = campusMessages[currentCampus] || 'Campus activity will appear here as people prepare school drafts.';
-  campusActivityList.replaceChildren(...campusMessages.map(message => {
+  displayCurrentCampus();
+  campusActivityList.replaceChildren(...campusMessages.map(({ message }) => {
     const item = document.createElement('li');
     item.textContent = message;
     return item;
@@ -97,6 +121,6 @@ window.setInterval(refreshEmailDraftCount, 5 * 60 * 1000);
 window.setInterval(() => {
   if (campusMessages.length < 2 || activityPaused || reducedMotion.matches || document.hidden) return;
   currentCampus = (currentCampus + 1) % campusMessages.length;
-  campusActivityCurrent.textContent = campusMessages[currentCampus];
+  displayCurrentCampus();
   campusActivityCurrent.animate([{ opacity: .15 }, { opacity: 1 }], { duration: 300 });
 }, 6000);
