@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 262,
+  "schoolCount": 263,
   "schools": [
     {
       "id": 186380,
@@ -14665,6 +14665,72 @@
         "reporting": {
           "name": "Equal Opportunity, Harassment, and Nondiscrimination Policy",
           "url": "https://www.sciarc.edu/institution/resources/policies-and-disclosures/nondiscrimination-policy"
+        }
+      }
+    },
+    {
+      "id": 188429,
+      "name": "Adelphi University",
+      "aliases": [
+        "Adelphi University",
+        "Adelphi",
+        "Adelphi University Garden City",
+        "Adelphi University Long Island"
+      ],
+      "city": "Garden City",
+      "state": "NY",
+      "address": "1 South Avenue, Garden City, NY 11530",
+      "website": "https://www.adelphi.edu/",
+      "vigils": [
+        "r-db3dc0c6",
+        "r-bf4f4feb"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.adelphi.edu/president/contact/",
+          "email": "president@adelphi.edu",
+          "leader": {
+            "name": "Michael Balboni",
+            "greeting": "President Balboni",
+            "source": "https://www.adelphi.edu/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.adelphi.edu/provost/",
+          "email": "provost@adelphi.edu",
+          "leader": {
+            "name": "Christopher Storm Jr.",
+            "greeting": "Provost Storm",
+            "source": "https://www.adelphi.edu/about/leadership/senior-leadership-council/"
+          }
+        },
+        "student": {
+          "name": "Division of Student Affairs",
+          "url": "https://www.adelphi.edu/student-life/student-affairs/contact-us/",
+          "email": "divisionofstudentaffairs@adelphi.edu",
+          "leader": {
+            "name": "Sentwali Bakari",
+            "greeting": "Vice President Bakari",
+            "source": "https://www.adelphi.edu/student-life/student-affairs/"
+          }
+        },
+        "counseling": {
+          "name": "Student Counseling Center",
+          "url": "https://www.adelphi.edu/scc/get-help/"
+        },
+        "international": {
+          "name": "International Services",
+          "url": "https://www.adelphi.edu/international-services/"
+        },
+        "reporting": {
+          "name": "Community Concerns and Resolution Discrimination Reporting",
+          "url": "https://www.adelphi.edu/concerns-resolution/responding-to-discrimination-and-harassment/"
+        },
+        "community": {
+          "name": "Society of East Asian Students",
+          "url": "https://www.adelphi.edu/engage/clubs-and-organizations/diversity-organizations/"
         }
       }
     }
