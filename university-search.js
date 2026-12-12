@@ -26,6 +26,8 @@ const senderEmail = document.getElementById('school-sender-email');
 const requestForm = document.getElementById('school-request');
 const requestName = document.getElementById('school-request-name');
 const requestStatus = document.getElementById('school-request-status');
+const responseExcerpt = document.getElementById('outreach-response-excerpt');
+document.getElementById('prompt-response-excerpt').textContent = responseExcerpt.textContent;
 
 const organizerUrl = 'https://www.ucausa.org/national-rally';
 const vigilWeekendEnd = Date.parse('2026-12-14T12:00:00Z');
@@ -154,7 +156,7 @@ function describeAffiliation(affiliation, schoolName) {
 
 function updateDraft() {
   if (!selectedSchool) return;
-  const { name, offices, country } = selectedSchool;
+  const { id, name, offices, country } = selectedSchool;
   const isUS = isUnitedStatesCampus(selectedSchool);
   const affiliation = senderAffiliation.value.trim();
   const to = [...new Set(contactRoles.map(role => offices[role]?.email).filter(Boolean))];
@@ -166,6 +168,10 @@ function updateDraft() {
 
   const namedLeaders = [...new Set(contactRoles.map(role => offices[role]?.leader?.greeting).filter(Boolean))];
   const greeting = namedLeaders.length ? greetingList.format(namedLeaders) : `${name} leadership`;
+  const peerResponses = Array.from(responseExcerpt.children)
+    .filter(example => example.dataset.campusId !== String(id))
+    .map(example => example.textContent)
+    .join(' ');
 
   const resources = Object.entries(isUS ? resourceRequests : internationalResourceRequests).map(([role, [fallback, purpose]]) => {
     const resource = offices[role];
@@ -189,6 +195,8 @@ function updateDraft() {
 I’m ${describeAffiliation(affiliation, name)}, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
 
 This news has been painful for many students, including ${studentCommunities}, international students, and those who work late or rely on public transit. It can also bring up fear for anyone who has faced harassment or violence. A campus message would help students feel seen and make it easier to reach someone if they need support. As of December 9, no hate-crime charge had been reported, and the investigation was ongoing. My request is for the university to acknowledge the loss and support students while investigators do their work.
+
+${peerResponses}
 
 Could the university send students a brief acknowledgment and point them to the following resources?
 
