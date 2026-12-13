@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 264,
+  "schoolCount": 266,
   "schools": [
     {
       "id": 186380,
@@ -14795,6 +14795,134 @@
         "community": {
           "name": "Chinese Student Scholar Association",
           "url": "https://www.umassd.edu/student-engagement/organizations/cssa.html"
+        }
+      }
+    },
+    {
+      "id": 211088,
+      "name": "Arcadia University",
+      "aliases": [
+        "Arcadia",
+        "Arcadia University Glenside",
+        "Arcadia Glenside",
+        "Beaver College"
+      ],
+      "city": "Glenside",
+      "state": "PA",
+      "address": "450 S. Easton Road, Glenside, PA 19038",
+      "website": "https://www.arcadia.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.arcadia.edu/about-arcadia/leadership/office-president/communications/",
+          "email": "president@arcadia.edu",
+          "leader": {
+            "name": "Ajay Nair",
+            "greeting": "President Nair",
+            "source": "https://www.arcadia.edu/about-arcadia/leadership/office-president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.arcadia.edu/academics",
+          "email": "provost@arcadia.edu",
+          "leader": {
+            "name": "Richard McCarty",
+            "greeting": "Provost McCarty",
+            "source": "https://www.arcadia.edu/about-arcadia/leadership/office-provost/"
+          }
+        },
+        "student": {
+          "name": "Office of the Dean of Students",
+          "url": "https://www.arcadia.edu/about-arcadia/offices-facilities-services/campus-life/",
+          "email": "deanofstudents@arcadia.edu",
+          "leader": {
+            "name": "Donavan D. McCargo",
+            "greeting": "Dean McCargo",
+            "source": "https://www.arcadia.edu/faculty-and-staff/donavan-d-mccargo/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Services",
+          "url": "https://www.arcadia.edu/life-arcadia/campus-life-resources/health-wellness/counseling-services/"
+        },
+        "international": {
+          "name": "International Student Support",
+          "url": "https://www.arcadia.edu/wp-content/uploads/2025/02/FAQ-International-Students-Jan-2025.pdf"
+        },
+        "reporting": {
+          "name": "Anti-Bias Support Team",
+          "url": "https://www.arcadia.edu/life-arcadia/ibelong/anti-bias-support-team/"
+        },
+        "community": {
+          "name": "AU Asian Pacific Islander American Alliance",
+          "url": "https://www.arcadia.edu/life-arcadia/ibelong/"
+        }
+      }
+    },
+    {
+      "id": 19395164307,
+      "name": "Wilfrid Laurier University",
+      "aliases": [
+        "Laurier",
+        "WLU",
+        "Wilfrid Laurier",
+        "Laurier Waterloo",
+        "Wilfrid Laurier University Waterloo"
+      ],
+      "city": "Waterloo",
+      "state": "ON",
+      "country": "Canada",
+      "address": "75 University Avenue West, Waterloo, ON N2L 3C5, Canada",
+      "website": "https://www.wlu.ca/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President and Vice-Chancellor",
+          "url": "https://www.wlu.ca/about/governance/senior-leadership/president/index.html",
+          "email": "president@wlu.ca",
+          "leader": {
+            "name": "Deborah MacLatchy",
+            "greeting": "President MacLatchy",
+            "source": "https://www.wlu.ca/about/governance/senior-leadership/president/index.html"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Vice-President, Academic",
+          "url": "https://www.wlu.ca/about/governance/senior-leadership/vice-president-academic/location-and-contacts.html",
+          "email": "vpacademic@wlu.ca",
+          "leader": {
+            "name": "Heidi Northwood",
+            "greeting": "Provost Northwood",
+            "source": "https://www.wlu.ca/about/governance/senior-leadership/vice-president-academic/location-and-contacts.html"
+          }
+        },
+        "student": {
+          "name": "Dean of Students Office",
+          "url": "https://students.wlu.ca/support-and-wellness/student-affairs/dean-of-students/locations-and-contacts.html",
+          "email": "deanofstudents@wlu.ca",
+          "leader": {
+            "name": "Adam Lawrence",
+            "greeting": "Dean Lawrence",
+            "source": "https://students.wlu.ca/support-and-wellness/student-affairs/dean-of-students/index.html"
+          }
+        },
+        "counseling": {
+          "name": "Student Wellness Centre",
+          "url": "https://students.wlu.ca/support-and-wellness/student-wellness-centre/index.html"
+        },
+        "international": {
+          "name": "Laurier International Student Support",
+          "url": "https://students.wlu.ca/support-and-wellness/international-student-support/index.html"
+        },
+        "reporting": {
+          "name": "Office of Human Rights and Conflict Management",
+          "url": "https://students.wlu.ca/support-and-wellness/human-rights-and-conflict-management/human-rights-support.html"
+        },
+        "community": {
+          "name": "Centre for Student Equity, Diversity and Inclusion: Race, Ethnicity and Culture Support",
+          "url": "https://students.wlu.ca/support-and-wellness/diversity-and-equity/race-ethnicity-and-culture/index.html"
         }
       }
     }
