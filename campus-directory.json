@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 263,
+  "schoolCount": 264,
   "schools": [
     {
       "id": 186380,
@@ -14731,6 +14731,70 @@
         "community": {
           "name": "Society of East Asian Students",
           "url": "https://www.adelphi.edu/engage/clubs-and-organizations/diversity-organizations/"
+        }
+      }
+    },
+    {
+      "id": 167987,
+      "name": "University of Massachusetts Dartmouth",
+      "aliases": [
+        "University of Massachusetts-Dartmouth",
+        "UMass Dartmouth",
+        "UMassD",
+        "UMass-D",
+        "UMass Dartmouth North Dartmouth"
+      ],
+      "city": "Dartmouth",
+      "state": "MA",
+      "address": "285 Old Westport Road, Dartmouth, MA 02747",
+      "website": "https://www.umassd.edu/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Chancellor's Office",
+          "url": "https://www.umassd.edu/chancellor/meet-chancellor/",
+          "email": "chancellor@umassd.edu",
+          "leader": {
+            "name": "Mark Fuller",
+            "greeting": "Chancellor Fuller",
+            "source": "https://www.umassd.edu/chancellor/university-leadership/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost",
+          "url": "https://www.umassd.edu/accreditation/contact/",
+          "email": "provost@umassd.edu",
+          "leader": {
+            "name": "Ramprasad Balasubramanian",
+            "greeting": "Provost Balasubramanian",
+            "source": "https://www.umassd.edu/provost/people/"
+          }
+        },
+        "student": {
+          "name": "Office of the Vice Chancellor for Student Affairs",
+          "url": "https://www.umassd.edu/studentaffairs/governance/student-trustee/",
+          "email": "kimberly.scott@umassd.edu",
+          "leader": {
+            "name": "Kimberly Scott",
+            "greeting": "Vice Chancellor Scott",
+            "source": "https://www.umassd.edu/directory/kscott5/"
+          }
+        },
+        "counseling": {
+          "name": "Counseling Center",
+          "url": "https://www.umassd.edu/counseling/"
+        },
+        "international": {
+          "name": "International Student & Scholar Center",
+          "url": "https://www.umassd.edu/international-students/"
+        },
+        "reporting": {
+          "name": "Office of Civil Rights Discrimination Reporting",
+          "url": "https://www.umassd.edu/civil-rights/discrimination--harassment-prevention/file-a-discrimination-complaint/"
+        },
+        "community": {
+          "name": "Chinese Student Scholar Association",
+          "url": "https://www.umassd.edu/student-engagement/organizations/cssa.html"
         }
       }
     }
