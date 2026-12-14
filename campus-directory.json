@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 266,
+  "schoolCount": 267,
   "schools": [
     {
       "id": 186380,
@@ -1991,7 +1991,11 @@
         "University of Pennsylvania",
         "Penn, U of PA, U-Penn, U of P, Pennsylvania, UPenn, Pennsylvania University, University of Pennsylvania, Wharton, Wharton School of Business",
         "Penn",
-        "UPenn"
+        "UPenn",
+        "UPenn SP2",
+        "Penn SP2",
+        "University of Pennsylvania School of Social Policy & Practice",
+        "Penn School of Social Policy and Practice"
       ],
       "city": "Philadelphia",
       "state": "PA",
@@ -14923,6 +14927,66 @@
         "community": {
           "name": "Centre for Student Equity, Diversity and Inclusion: Race, Ethnicity and Culture Support",
           "url": "https://students.wlu.ca/support-and-wellness/diversity-and-equity/race-ethnicity-and-culture/index.html"
+        }
+      }
+    },
+    {
+      "id": 10002718,
+      "name": "Goldsmiths, University of London",
+      "aliases": [
+        "Goldsmiths",
+        "Goldsmiths College",
+        "Goldsmiths University of London",
+        "Goldsmiths London",
+        "Goldsmiths New Cross"
+      ],
+      "city": "London",
+      "state": "UK",
+      "address": "New Cross, London SE14 6NW, United Kingdom",
+      "website": "https://www.gold.ac.uk/",
+      "vigils": [
+        "london-memorial-march"
+      ],
+      "offices": {
+        "president": {
+          "name": "Office of the Vice-Chancellor",
+          "url": "https://www.gold.ac.uk/about/executive-board/",
+          "email": "executiveoffice@gold.ac.uk",
+          "leader": {
+            "name": "Joanna Newman",
+            "greeting": "Vice-Chancellor Newman",
+            "source": "https://www.gold.ac.uk/about/executive-board/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Deputy Vice-Chancellor for Education and Student Experience",
+          "url": "https://www.gold.ac.uk/about/executive-board/",
+          "email": "executiveoffice@gold.ac.uk",
+          "leader": {
+            "name": "Annabel Kiernan",
+            "greeting": "Deputy Vice-Chancellor Kiernan",
+            "source": "https://www.gold.ac.uk/about/executive-board/"
+          }
+        },
+        "student": {
+          "name": "Student Hub",
+          "url": "https://www.gold.ac.uk/students/student-hub/"
+        },
+        "counseling": {
+          "name": "Counselling Service",
+          "url": "https://www.gold.ac.uk/students/wellbeing/counselling/"
+        },
+        "international": {
+          "name": "Immigration Advisory Service",
+          "url": "https://www.gold.ac.uk/immigration/"
+        },
+        "reporting": {
+          "name": "Goldsmiths Report + Support",
+          "url": "https://reportandsupport.gold.ac.uk/support/information-for-staff-students-and-visitors"
+        },
+        "community": {
+          "name": "Goldsmiths Students’ Union Chinese Students and Scholars Association",
+          "url": "https://www.goldsmithssu.org/opportunities/find_a_society/join/10240/"
         }
       }
     }
