@@ -185,7 +185,7 @@
     .response-update li + li { margin-top: .35rem; }
     .response-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
     .response-gallery figure { margin: 0; min-width: 0; }
-    .response-gallery figure:first-child { grid-column: 1 / -1; width: min(100%, 29rem); }
+    .response-gallery figure:first-child, .response-gallery--sequential figure { grid-column: 1 / -1; width: min(100%, 29rem); }
     .response-gallery figcaption { color: var(--muted); margin-top: .25rem; font-size: .86rem; }
     .response-image { overflow: hidden; aspect-ratio: var(--crop-ratio); background: var(--white); border: 1px solid var(--line); }
     .response-image img { display: block; width: var(--image-width); height: auto; transform: translate(var(--crop-x), var(--crop-y)); }
@@ -489,6 +489,48 @@ Sincerely,
       <h2 id="university-responses-title">University response updates</h2>
       <div class="section-body">
         <!-- Display a date without a label on each response update. Use the school's message date when known. -->
+        <article class="response-update" id="umass-dartmouth-response" aria-labelledby="umass-dartmouth-response-title" data-campus-id="167987" data-response-name="UMass Dartmouth" data-draft-summary="UMass Dartmouth said it would reach out to affected community members and share winter-break counseling resources.">
+          <p class="response-date"><time datetime="2026-12-14">December 14, 2026</time></p>
+          <h3 id="umass-dartmouth-response-title">University of Massachusetts Dartmouth</h3>
+          <p>UMass Dartmouth expressed sympathy for Jacky Liang’s death and acknowledged the grief and safety concerns it raised for Chinese and Asian students and families. The university said it would reach out to affected community members and share support resources, including counseling services available over winter break.</p>
+          <p>The reply said UMass Dartmouth generally does not send campus-wide messages about national tragedies. It directed students to <a href="https://www.umassd.edu/counseling/contact-us/">Counseling Services</a> and the <a href="https://www.umassd.edu/studentaffairs/departments/center-for-religious-and-spiritual-life/">Center for Religious and Spiritual Life</a>, which welcomes walk-ins in Campus Center, Room 205.</p>
+          <details class="example">
+            <summary>See UMass Dartmouth’s reply</summary>
+            <div class="response-gallery response-gallery--sequential">
+              <figure>
+                <div class="response-image" style="--crop-ratio: 1206 / 1535; --image-width: 100%; --crop-x: 0%; --crop-y: 0%">
+                  <img src="university-responses/umass-dartmouth-reply.jpg" width="1206" height="1535" loading="lazy" alt="First part of UMass Dartmouth’s reply acknowledging Jacky Liang’s death and promising outreach and winter-break counseling information.">
+                </div>
+                <figcaption>UMass Dartmouth’s reply and planned outreach</figcaption>
+              </figure>
+              <figure>
+                <div class="response-image" style="--crop-ratio: 1206 / 1744; --image-width: 100%; --crop-x: 0%; --crop-y: 0%">
+                  <img src="university-responses/umass-dartmouth-support.jpg" width="1206" height="1744" loading="lazy" alt="Continuation of UMass Dartmouth’s reply listing support resources and explaining its general practice on campus-wide messages.">
+                </div>
+                <figcaption>Counseling and spiritual life resources</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+
+        <article class="response-update" id="mcgill-response" aria-labelledby="mcgill-response-title" data-campus-id="19359011033" data-draft-summary="McGill emailed students who hold Chinese passports and shared counseling and case management resources.">
+          <p class="response-date"><time datetime="2026-12-14">December 14, 2026</time></p>
+          <h3 id="mcgill-response-title">McGill University</h3>
+          <p>McGill’s Student Services and International Student Services acknowledged the deaths of Jacky Liang and Shaoling Huang in an email signed by Dean of Students Tony Mittermaier and Senior Director of Student Services Cara Piperni. The email says it was sent to Chinese passport holders whose student records indicate they are international students on a visa or permanent residents of Canada.</p>
+          <p>McGill directed affected students to <a href="https://www.mcgill.ca/deanofstudents/contact-us">case managers in the Office of the Dean of Students</a>, the <a href="https://www.mcgill.ca/wellness-hub/">Student Wellness Hub</a> for students in Quebec, and <a href="https://www.mcgill.ca/wellness-hub/navigate-care/clinics">GuardMe</a> for confidential, multilingual counseling available 24 hours a day.</p>
+          <details class="example">
+            <summary>See McGill’s student support email</summary>
+            <div class="response-gallery">
+              <figure>
+                <div class="response-image" style="--crop-ratio: 866 / 950; --image-width: 100%; --crop-x: 0%; --crop-y: 0%">
+                  <img src="university-responses/mcgill-student-support.png" width="866" height="950" loading="lazy" alt="McGill’s message acknowledging the deaths of Jacky Liang and Shaoling Huang and sharing case management and counseling resources.">
+                </div>
+                <figcaption>McGill Student Services and International Student Services email</figcaption>
+              </figure>
+            </div>
+          </details>
+        </article>
+
         <article class="response-update" id="ucsd-response" aria-labelledby="ucsd-response-title" data-campus-id="110680" data-draft-summary="Help ask UCSD administrators for a university-wide acknowledgment of Jacky Liang’s death.">
           <p class="response-date"><time datetime="2026-12-11">December 11, 2026</time></p>
           <h3 id="ucsd-response-title">UC San Diego</h3>
