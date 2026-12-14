@@ -142,17 +142,16 @@ function isUnitedStatesCampus(school) {
   return school.state !== 'UK' && school.country !== 'Canada';
 }
 
-function describeAffiliation(affiliation, schoolName) {
-  const communityMember = `a member of the university community at ${schoolName}`;
-  if (/\b(?:faculty|professor|lecturer|instructor)\b/i.test(affiliation)) return `a faculty member at ${schoolName}`;
-  if (/\b(?:staff|employee|administrator)\b/i.test(affiliation)) return communityMember;
-  if (/\b(?:alum|alumnus|alumna|alumni|alumnae)\b/i.test(affiliation)) return `an alum of ${schoolName}`;
-  if (/\bstudent\b(?!\s+(?:affairs|services|support)\b)/i.test(affiliation)) return `a student at ${schoolName}`;
+function getAffiliationRole(affiliation) {
+  if (/\b(?:faculty|professor|lecturer|instructor)\b/i.test(affiliation)) return 'faculty';
+  if (/\b(?:staff|employee|administrator)\b/i.test(affiliation)) return 'community';
+  if (/\b(?:alum|alumnus|alumna|alumni|alumnae)\b/i.test(affiliation)) return 'alumni';
+  if (/\bstudent\b(?!\s+(?:affairs|services|support)\b)/i.test(affiliation)) return 'student';
 
   const classYear = affiliation.match(/\b(?:(?:19|20)\d{2}|\d{2})\b/g)?.at(-1);
-  if (!classYear) return communityMember;
+  if (!classYear) return 'community';
   const year = Number(classYear.length === 2 ? `20${classYear}` : classYear);
-  return year >= firstStudentClassYear ? `a student at ${schoolName}` : `an alum of ${schoolName}`;
+  return year >= firstStudentClassYear ? 'student' : 'alumni';
 }
 
 function updateDraft() {
@@ -160,12 +159,34 @@ function updateDraft() {
   const { id, name, offices, country } = selectedSchool;
   const isUS = isUnitedStatesCampus(selectedSchool);
   const affiliation = senderAffiliation.value.trim();
-  const to = [...new Set(contactRoles.map(role => offices[role]?.email).filter(Boolean))];
-  const communityEmail = offices.community?.email;
-  const cc = to.includes(communityEmail) ? undefined : communityEmail;
+  const affiliationRole = getAffiliationRole(affiliation);
+  const affiliationDescription = {
+    faculty: `a faculty member at ${name}`,
+    community: `a member of the university community at ${name}`,
+    alumni: `an alum of ${name}`,
+    student: `a student at ${name}`,
+  }[affiliationRole];
+  const mailingOffices = contactRoles.filter(role => offices[role]?.email);
+  const to = [...new Set(mailingOffices.map(role => offices[role].email))];
+  const alumniEmail = affiliationRole === 'alumni' ? offices.alumni?.email : undefined;
+  const cc = [...new Set([offices.community?.email, alumniEmail].filter(Boolean).map(email => email.toLowerCase()))]
+    .filter(email => !to.some(recipient => recipient.toLowerCase() === email));
   const recipientLines = [`To: ${to.length ? to.join(', ') : 'Campus leadership (see official contact links)'}`];
-  if (cc) recipientLines.push(`Cc: ${cc}`);
+  if (cc.length) recipientLines.push(`Cc: ${cc.join(', ')}`);
   recipientLines.push(`Subject: ${subject}`);
+
+  let recipientNote = 'Published office emails are included in the draft.';
+  if (!to.length) {
+    recipientNote = 'Add a recipient using the official office pages below, or paste the draft into a campus contact form.';
+  } else if (mailingOffices.length < contactRoles.length) {
+    recipientNote = 'The draft uses the available office emails. Open the campus contacts below for other recipient options.';
+  }
+  if (affiliationRole === 'alumni' && !alumniEmail) {
+    recipientNote += offices.alumni
+      ? ' See the alumni office contact page below.'
+      : ' You can add your alumni office to Cc if you have its email address.';
+  }
+  contactNote.textContent = recipientNote;
 
   const namedLeaders = [...new Set(contactRoles.map(role => offices[role]?.leader?.greeting).filter(Boolean))];
   const greeting = namedLeaders.length ? englishList.format(namedLeaders) : `${name} leadership`;
@@ -193,7 +214,7 @@ function updateDraft() {
   if (country === 'Canada') studentCommunities = 'Asian and Asian Canadian students';
   const body = `Dear ${greeting},
 
-I’m ${describeAffiliation(affiliation, name)}, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
+I’m ${affiliationDescription}, and I’m writing to ask the university to acknowledge the death of Jacky Jie Cai Liang and share resources for students who are grieving. Mr. Liang was a 42-year-old chef and father. He died on December 4, 2026, nine days after he was attacked on his subway commute home from work in Brooklyn.
 
 This news has been painful for many students, including ${studentCommunities}, international students, and those who work late or rely on public transit. It can also bring up fear for anyone who has faced harassment or violence. A campus message would help students feel seen and make it easier to reach someone if they need support. As of December 9, no hate-crime charge had been reported, and the investigation was ongoing. My request is for the university to acknowledge the loss and support students while investigators do their work.
 
@@ -218,7 +239,7 @@ ${senderEmail.value.trim() || '[Your email address]'}`;
 
   const recipients = to.map(email => encodeURIComponent(email).replace('%40', '@')).join(',');
   const headers = new URLSearchParams({ subject, body: body.replace(/\n/g, '\r\n') });
-  if (cc) headers.set('cc', cc);
+  if (cc.length) headers.set('cc', cc.join(','));
   composeLink.href = `mailto:${recipients}?${headers.toString().replace(/\+/g, '%20')}`;
 }
 
@@ -245,8 +266,7 @@ function selectSchool(school) {
   vigilDirectory.hidden = !isUS;
 
   const { offices } = school;
-  const mailingOffices = contactRoles.filter(role => offices[role]?.email);
-  for (const role of [...contactRoles, 'community']) {
+  for (const role of [...contactRoles, 'community', 'alumni']) {
     const office = offices[role];
     if (office) {
       const label = office.leader ? `${office.leader.name}, ${office.name}` : office.name;
@@ -258,14 +278,6 @@ function selectSchool(school) {
     if (offices[role]) listLink(resourceList, offices[role].name, offices[role].url);
   }
   resourceList.hidden = !resourceList.children.length;
-  if (!mailingOffices.length) {
-    contactNote.textContent = 'Add a recipient using the official office pages below, or paste the draft into a campus contact form.';
-  } else if (mailingOffices.length < contactRoles.length) {
-    contactNote.textContent = 'The draft uses the available office emails. Open the campus contacts below for other recipient options.';
-  } else {
-    contactNote.textContent = 'Published office emails are included in the draft.';
-  }
-
   for (const event of visibleEvents) {
     listLink(eventList, `${event.title}, ${event.city}`, event.url, `${event.when} · ${event.address}`);
   }

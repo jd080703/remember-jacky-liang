@@ -197,6 +197,11 @@
         "reporting": {
           "name": "Office for the Prevention of Harassment and Discrimination",
           "url": "https://ophd.berkeley.edu/"
+        },
+        "alumni": {
+          "name": "Cal Alumni Association",
+          "url": "https://alumni.berkeley.edu/about-us/contact-us/",
+          "email": "info@alumni.berkeley.edu"
         }
       }
     },
@@ -249,6 +254,11 @@
         "international": {
           "name": "International Student Services",
           "url": "https://extendedstudies.ucsd.edu/student-services/international-student-services"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://alumni.ucsd.edu/about/contact/index.html",
+          "email": "alumni@ucsd.edu"
         }
       }
     },
@@ -602,6 +612,10 @@
         "reporting": {
           "name": "Report Harassment & Discrimination",
           "url": "https://reporthateandbias.ucdavis.edu/"
+        },
+        "alumni": {
+          "name": "Cal Aggie Alumni Association",
+          "url": "https://saa.ucdavis.edu/about/contact-us"
         }
       }
     },
@@ -685,6 +699,11 @@
         "reporting": {
           "name": "Access, Civil Rights & Community",
           "url": "https://access.illinois.edu/eeo/"
+        },
+        "alumni": {
+          "name": "University of Illinois Alumni Association",
+          "url": "https://uiaa.org/contact-us/",
+          "email": "illinoisalumni@uillinois.edu"
         }
       }
     },
@@ -857,6 +876,11 @@
             "greeting": "Provost Dopico",
             "source": "https://steinhardt.nyu.edu/news/nyu-steinhardts-julia-wolfe-named-nyu-university-professor"
           }
+        },
+        "alumni": {
+          "name": "NYU Alumni Association",
+          "url": "https://go.alumni.nyu.edu/preferencecenter.html",
+          "email": "alumni.info@nyu.edu"
         }
       }
     },
@@ -1150,6 +1174,11 @@
             "greeting": "President Raver",
             "source": "https://regents.umich.edu/governance/university-leadership/"
           }
+        },
+        "alumni": {
+          "name": "Alumni Association of the University of Michigan",
+          "url": "https://alumni.umich.edu/about/contact-us/",
+          "email": "alumni@umich.edu"
         }
       }
     },
@@ -2045,6 +2074,10 @@
             "greeting": "Vice Provost Kozuma",
             "source": "https://universitylife.upenn.edu/administrative-team-2/"
           }
+        },
+        "alumni": {
+          "name": "Penn Alumni Relations",
+          "url": "https://www.alumni.upenn.edu/s/1587/gid2/16/interior.aspx?gid=2&pgid=429&sid=1587"
         }
       }
     },
@@ -2212,6 +2245,11 @@
         "reporting": {
           "name": "Bias Incident Response Process",
           "url": "https://facultydevelopment.cornell.edu/report-an-incident/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://alumni.cornell.edu/contact-us/",
+          "email": "alumniaffairs@cornell.edu"
         }
       }
     },
@@ -2494,6 +2532,11 @@
         "reporting": {
           "name": "Nondiscrimination and Equal Opportunity Resolution Procedures",
           "url": "https://ouec.northeastern.edu/equal-opportunity-complaint-procedure/"
+        },
+        "alumni": {
+          "name": "Office of Alumni Relations",
+          "url": "https://alumni.northeastern.edu/about/about-us/",
+          "email": "alumni@northeastern.edu"
         }
       }
     },
@@ -2994,6 +3037,10 @@
         "international": {
           "name": "Harvard International Office",
           "url": "https://www.hio.harvard.edu/"
+        },
+        "alumni": {
+          "name": "Harvard Alumni Association",
+          "url": "https://community.alumni.harvard.edu/contact-us"
         }
       }
     },
@@ -3057,6 +3104,11 @@
         "reporting": {
           "name": "## Office of Equal Opportunity and Affirmative Action (EOAA)",
           "url": "https://www.vagelos.columbia.edu/file/39283/download?token=lwiJy9wA#page=4"
+        },
+        "alumni": {
+          "name": "Columbia Alumni Association",
+          "url": "https://www.alumni.columbia.edu/",
+          "email": "alumni@columbia.edu"
         }
       }
     },
@@ -3519,6 +3571,11 @@
         "reporting": {
           "name": "Office of the Vice Provost for Institutional Equity, Access & Community",
           "url": "https://equity.stanford.edu/"
+        },
+        "alumni": {
+          "name": "Stanford Alumni Association",
+          "url": "https://alumni.stanford.edu/about/contact/",
+          "email": "contact-saa@alumni.stanford.edu"
         }
       }
     },
@@ -3857,6 +3914,10 @@
             "greeting": "President Bendapudi",
             "source": "https://www.psu.edu/about/leadership"
           }
+        },
+        "alumni": {
+          "name": "Penn State Alumni Association",
+          "url": "https://alumni.psu.edu/about/contact-us/"
         }
       }
     },
@@ -4368,6 +4429,10 @@
         "international": {
           "name": "International Student and Scholar Services",
           "url": "https://www.brooklyn.edu/iss/"
+        },
+        "alumni": {
+          "name": "Brooklyn College Alumni Engagement",
+          "url": "https://www.brooklyn.edu/info-for/alumni-friends/alumni-engagement/"
         }
       }
     },
@@ -4535,6 +4600,11 @@
         "counseling": {
           "name": "Mental Health Services",
           "url": "https://wellness.uchicago.edu/mental-health/"
+        },
+        "alumni": {
+          "name": "UChicago Alumni",
+          "url": "https://alumniandfriends.uchicago.edu/s/info",
+          "email": "alumni@uchicago.edu"
         }
       }
     },
@@ -5176,6 +5246,10 @@
         "community": {
           "name": "Asian American Cultural Center",
           "url": "https://aacc.yale.edu/"
+        },
+        "alumni": {
+          "name": "Yale Alumni Association",
+          "url": "https://alumni.yale.edu/contact-yale-alumni-association"
         }
       }
     },
@@ -5236,6 +5310,11 @@
         "community": {
           "name": "Asian American Association",
           "url": "https://asians.mit.edu/exec/"
+        },
+        "alumni": {
+          "name": "MIT Alumni Association",
+          "url": "https://www.mit.edu/contact/",
+          "email": "aacomments@mit.edu"
         }
       }
     },
@@ -5296,6 +5375,11 @@
         "reporting": {
           "name": "Bias Reporting",
           "url": "https://biasreporting.georgetown.edu/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://alumni.georgetown.edu/contact-us/",
+          "email": "alumnirelations@georgetown.edu"
         }
       }
     },
@@ -5462,6 +5546,11 @@
         "reporting": {
           "name": "Office for Institutional Equity",
           "url": "https://oie.duke.edu/"
+        },
+        "alumni": {
+          "name": "Duke Alumni Engagement and Development",
+          "url": "https://alumni.duke.edu/benefits-services/faqs",
+          "email": "daa@daa.duke.edu"
         }
       }
     },
@@ -5543,6 +5632,11 @@
         "reporting": {
           "name": "Office of Institutional Equity and Compliance",
           "url": "https://www.colorado.edu/oiec"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://www.colorado.edu/alumni/",
+          "email": "contactalumni@colorado.edu"
         }
       }
     },
@@ -5825,6 +5919,11 @@
         "international": {
           "name": "Davis International Center",
           "url": "https://davisic.princeton.edu/about-us/contact-and-directions"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://alumni.princeton.edu/contact-us",
+          "email": "alco@princeton.edu"
         }
       }
     },
@@ -5879,6 +5978,11 @@
         "international": {
           "name": "International Student Programs",
           "url": "https://international.caltech.edu/about/isp"
+        },
+        "alumni": {
+          "name": "Caltech Alumni Association",
+          "url": "https://www.alumni.caltech.edu/contact/",
+          "email": "info@alumni.caltech.edu"
         }
       }
     },
@@ -5934,6 +6038,11 @@
         "reporting": {
           "name": "Equal Opportunity, Accessibility, and Title IX",
           "url": "https://eoatix.dartmouth.edu/reporting/file-report"
+        },
+        "alumni": {
+          "name": "Office of Alumni Relations",
+          "url": "https://alumni.dartmouth.edu/office-alumni-relations",
+          "email": "dartmouth.alumni.relations@dartmouth.edu"
         }
       }
     },
@@ -5991,6 +6100,11 @@
         "reporting": {
           "name": "Report Discrimination, Harassment or Sexual Violence",
           "url": "https://campus-life.brown.edu/equity-compliance-reporting/report-incident"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://alumni-friends.brown.edu/about/contact",
+          "email": "alumni@brown.edu"
         }
       }
     },
@@ -6049,6 +6163,11 @@
         "reporting": {
           "name": "Office of Equal Opportunity Services (EOS)",
           "url": "https://eos.rice.edu/get-help"
+        },
+        "alumni": {
+          "name": "Association of Rice Alumni",
+          "url": "https://alumni.rice.edu/contact-us",
+          "email": "alumni@rice.edu"
         }
       }
     },
@@ -8556,6 +8675,11 @@
         "international": {
           "name": "Office of International Affairs",
           "url": "https://www.pratt.edu/administrative-departments/office-of-the-provost/office-of-international-affairs/about-the-office-of-international-affairs/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://www.pratt.edu/commencement/alumni/",
+          "email": "alumni@pratt.edu"
         }
       }
     },
@@ -8611,6 +8735,11 @@
         "international": {
           "name": "International Student and Scholar Affairs",
           "url": "https://www.risd.edu/about/directory/international-student-and-scholar-affairs-issa"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://alumni.risd.edu/connect/contact-alumni-family-relations",
+          "email": "alumni@risd.edu"
         }
       }
     },
@@ -8827,6 +8956,11 @@
             "greeting": "Provost Koth",
             "source": "https://www.msche.org/institution/0460/"
           }
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://sva.edu/alumni/alumni-affinity-associations",
+          "email": "alumni@sva.edu"
         }
       }
     },
@@ -9222,6 +9356,11 @@
         "international": {
           "name": "MassArt International Education",
           "url": "https://massart.edu/student-life/international-student-support/massart-international-education/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://massart.edu/alumni",
+          "email": "alumni@massart.edu"
         }
       }
     },
@@ -9287,6 +9426,11 @@
         "reporting": {
           "name": "Office of Civil Rights Compliance",
           "url": "https://www.bridgeport.edu/civil-rights-compliance/"
+        },
+        "alumni": {
+          "name": "University of Bridgeport Alumni Relations",
+          "url": "https://www.bridgeport.edu/alumni/get-connected/",
+          "email": "alumni@bridgeport.edu"
         }
       }
     },
@@ -9479,6 +9623,11 @@
         "reporting": {
           "name": "Report + Support",
           "url": "https://report-support.ucl.ac.uk/"
+        },
+        "alumni": {
+          "name": "UCL Alumni Relations",
+          "url": "https://www.ucl.ac.uk/alumni/about",
+          "email": "alumni@ucl.ac.uk"
         }
       }
     },
@@ -9535,6 +9684,11 @@
         "reporting": {
           "name": "Office of Student Conduct, Complaints and Appeals",
           "url": "https://www.studentcomplaints.admin.cam.ac.uk/student-and-staff-behaviour"
+        },
+        "alumni": {
+          "name": "Alumni Engagement",
+          "url": "https://www.alumni.cam.ac.uk/contact",
+          "email": "contact@alumni.cam.ac.uk"
         }
       }
     },
@@ -9586,6 +9740,11 @@
         "reporting": {
           "name": "Harassment reporting and support",
           "url": "https://www.ox.ac.uk/about/how-we-are-run/policies-and-statements/harassment-and-sexual-misconduct"
+        },
+        "alumni": {
+          "name": "University Alumni Office",
+          "url": "https://alumni.ox.ac.uk/about",
+          "email": "enquiries@alumni.ox.ac.uk"
         }
       }
     },
@@ -9645,6 +9804,11 @@
         "reporting": {
           "name": "Report and Support",
           "url": "https://report-and-support.imperial.ac.uk/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://www.imperial.ac.uk/alumni/contact-us/",
+          "email": "alumni@imperial.ac.uk"
         }
       }
     },
@@ -9706,6 +9870,11 @@
         "reporting": {
           "name": "Report + Support",
           "url": "https://reportandsupport.kcl.ac.uk/"
+        },
+        "alumni": {
+          "name": "King’s Alumni Office",
+          "url": "https://www.kcl.ac.uk/alumni/contact-us",
+          "email": "forever@kcl.ac.uk"
         }
       }
     },
@@ -10530,6 +10699,11 @@
         "reporting": {
           "name": "Anti-Racism and Cultural Diversity Office",
           "url": "https://antiracism.utoronto.ca/resolution/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://alumni.utoronto.ca/contact-us",
+          "email": "alumni.relations@utoronto.ca"
         }
       }
     },
@@ -10712,6 +10886,11 @@
         "community": {
           "name": "University of Waterloo Chinese Student Association",
           "url": "https://wusa.ca/organizer/chinese-student-association/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://uwaterloo.ca/alumni/contact-us",
+          "email": "alumni@uwaterloo.ca"
         }
       }
     },
@@ -10772,6 +10951,11 @@
         "reporting": {
           "name": "Office of Safe Disclosure and Human Rights",
           "url": "https://www.ualberta.ca/en/provost/portfolio/office-of-safe-disclosure-human-rights/index.html"
+        },
+        "alumni": {
+          "name": "University of Alberta Alumni Relations",
+          "url": "https://www.ualberta.ca/en/alumni/contact-us/index.html",
+          "email": "alumni@ualberta.ca"
         }
       }
     },
@@ -11701,6 +11885,10 @@
         "reporting": {
           "name": "Student Handbook and Campus Reporting Procedures",
           "url": "https://longy.edu/student-handbook/"
+        },
+        "alumni": {
+          "name": "Longy Alumni",
+          "url": "https://longy.edu/about/alumni/"
         }
       }
     },
@@ -11938,6 +12126,11 @@
         "reporting": {
           "name": "Office of Nondiscrimination",
           "url": "https://www.wellesley.edu/about-us/offices-departments/nondiscrimination/notice-of-nondiscrimination"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://www.wellesley.edu/about-us/offices-departments/alumnae",
+          "email": "alumnae@wellesley.edu"
         }
       }
     },
@@ -13192,6 +13385,10 @@
         "reporting": {
           "name": "Bias Incident Reporting Data",
           "url": "https://www.haverford.edu/president/college-policies/institutional-policy-civil-rights-protections-anti-bias-standards/bias-incident-reporting-data"
+        },
+        "alumni": {
+          "name": "Haverford Alumni Engagement",
+          "url": "https://www.haverford.edu/alumni/stay-connected"
         }
       }
     },
@@ -14799,6 +14996,11 @@
         "community": {
           "name": "Chinese Student Scholar Association",
           "url": "https://www.umassd.edu/student-engagement/organizations/cssa.html"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://www.umassd.edu/alumni/association/",
+          "email": "alumni@umassd.edu"
         }
       }
     },
@@ -14862,6 +15064,11 @@
         "community": {
           "name": "AU Asian Pacific Islander American Alliance",
           "url": "https://www.arcadia.edu/life-arcadia/ibelong/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://www.arcadia.edu/about-arcadia/offices-facilities-services/alumni/connect/benefits-services/",
+          "email": "alumni@arcadia.edu"
         }
       }
     },
@@ -14927,6 +15134,11 @@
         "community": {
           "name": "Centre for Student Equity, Diversity and Inclusion: Race, Ethnicity and Culture Support",
           "url": "https://students.wlu.ca/support-and-wellness/diversity-and-equity/race-ethnicity-and-culture/index.html"
+        },
+        "alumni": {
+          "name": "Wilfrid Laurier University Alumni Association",
+          "url": "https://web.wlu.ca/wluaa_annual_report/contact.html",
+          "email": "alumni@wlu.ca"
         }
       }
     },
@@ -14987,6 +15199,11 @@
         "community": {
           "name": "Goldsmiths Students’ Union Chinese Students and Scholars Association",
           "url": "https://www.goldsmithssu.org/opportunities/find_a_society/join/10240/"
+        },
+        "alumni": {
+          "name": "Alumni Relations",
+          "url": "https://www.gold.ac.uk/alumni/join/",
+          "email": "alumni@gold.ac.uk"
         }
       }
     }
