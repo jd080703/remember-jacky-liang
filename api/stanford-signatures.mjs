@@ -1,32 +1,53 @@
 const formId = '7XdOQ9';
 const fields = {
-  name: ['cfc01aef-8d86-45f6-8ba0-2a2d16510a5a', '2d331ba7-b8a1-4f3b-8fe3-e355435ddaf8'],
-  email: ['74ba2efa-6ee3-47a2-858d-cbf4965a8ad4', 'e8fefa90-1b3b-473a-9511-8200de232fd8'],
-  deliveryConsent: ['c44e8ad3-b449-4494-a49f-e4cfaff05953', 'f8c0c7fb-4076-442c-bb7a-76367bbdf763'],
-  publicConsent: ['e56443bc-9f1a-4c1c-99ca-690fb2754c5e', '18a0cac5-4eea-4497-9f74-1e20a340f855'],
+  name: {
+    group: 'cfc01aef-8d86-45f6-8ba0-2a2d16510a5a',
+    field: '2d331ba7-b8a1-4f3b-8fe3-e355435ddaf8',
+    title: 'Full name',
+  },
+  email: {
+    group: '74ba2efa-6ee3-47a2-858d-cbf4965a8ad4',
+    field: 'e8fefa90-1b3b-473a-9511-8200de232fd8',
+    title: 'Email address',
+  },
+  deliveryConsent: {
+    group: 'c44e8ad3-b449-4494-a49f-e4cfaff05953',
+    field: 'f8c0c7fb-4076-442c-bb7a-76367bbdf763',
+    title: 'I have read the letter and authorize the organizers to include my name and Stanford affiliation in the copy delivered to Stanford.',
+    choice: 'I agree',
+  },
+  publicConsent: {
+    group: 'e56443bc-9f1a-4c1c-99ca-690fb2754c5e',
+    field: '18a0cac5-4eea-4497-9f74-1e20a340f855',
+    title: 'You may list my name and Stanford affiliation publicly with the letter.',
+    choice: 'Yes, list me publicly',
+  },
 };
 
 class SignatureSourceError extends Error {}
 
-function getQuestion(questions, fieldIds, title) {
-  const question = questions.find(({ id, fields, isDeleted }) => !isDeleted && (
-    fieldIds.includes(id) || fields?.some(({ uuid, blockGroupUuid }) => (
-      fieldIds.includes(uuid) || fieldIds.includes(blockGroupUuid)
-    ))
+function getQuestion(questions, fieldKey) {
+  const { group, field, title, choice } = fields[fieldKey];
+  const active = questions.filter(({ isDeleted }) => !isDeleted);
+  const match = active.find(({ id, fields }) => id === group || id === field || fields?.some(
+    ({ uuid, blockGroupUuid }) => uuid === field || blockGroupUuid === group
   ));
-  if (!question || (title && !question.fields?.some(({ uuid, title: fieldTitle }) => (
-    uuid === fieldIds[1] && fieldTitle === title
-  )))) {
-    throw new SignatureSourceError('The form signature fields no longer match');
+  const byTitle = active.filter(question => [title, choice].filter(Boolean).includes(question.title?.trim()));
+  const question = match ?? (byTitle.length === 1 ? byTitle[0] : null);
+  if (!question) {
+    throw new SignatureSourceError(`Could not match the Tally ${fieldKey} field`);
   }
-  return question.id;
+  const singleCheckbox = (question.fields?.length === 1 && question.fields[0].uuid === field)
+    || question.id === field || question.title === choice;
+  return { id: question.id, singleCheckbox };
 }
 
-function checked(response, optionId, label) {
+function checked(response, question, { field, choice }) {
   if (!response) return false;
-  return [label, optionId, 'true', true].includes(response.answer)
-    || response.formattedAnswer === label
-    || (Array.isArray(response.answer) && response.answer.includes(optionId));
+  return [choice, field].includes(response.answer)
+    || response.formattedAnswer === choice
+    || (Array.isArray(response.answer) && response.answer.includes(field))
+    || (question.singleCheckbox && [true, 'true', 1, '1'].includes(response.answer));
 }
 
 function publicDisplayName(value) {
@@ -59,26 +80,22 @@ async function readSignatures(token) {
     if (data.page !== page || !Array.isArray(data.submissions) || typeof data.hasMore !== 'boolean') {
       throw new SignatureSourceError('Tally returned an invalid submission page');
     }
-    questionIds ??= {
-      name: getQuestion(data.questions, fields.name),
-      email: getQuestion(data.questions, fields.email),
-      deliveryConsent: getQuestion(data.questions, fields.deliveryConsent, 'I agree'),
-      publicConsent: getQuestion(data.questions, fields.publicConsent, 'Yes, list me publicly'),
-    };
+    questionIds ??= Object.fromEntries(Object.keys(fields).map(key => [key, getQuestion(data.questions, key)]));
 
     for (const submission of data.submissions) {
       if (submission.isCompleted !== true) continue;
       completed += 1;
       const responses = new Map(submission.responses.map(response => [response.questionId, response]));
-      const value = key => responses.get(questionIds[key]);
-      if (!checked(value('deliveryConsent'), fields.deliveryConsent[1], 'I agree')) continue;
+      const value = key => responses.get(questionIds[key].id);
+      if (!checked(value('deliveryConsent'), questionIds.deliveryConsent, fields.deliveryConsent)) continue;
 
-      const email = value('email')?.answer?.trim().toLowerCase();
+      const rawEmail = value('email')?.answer;
+      const email = typeof rawEmail === 'string' ? rawEmail.trim().toLowerCase() : '';
       const submittedAt = Date.parse(submission.submittedAt);
       if (!email || !Number.isFinite(submittedAt)) continue;
 
       const previous = signatures.get(email);
-      const name = checked(value('publicConsent'), fields.publicConsent[1], 'Yes, list me publicly')
+      const name = checked(value('publicConsent'), questionIds.publicConsent, fields.publicConsent)
         ? publicDisplayName(value('name')?.answer) : '';
       if (!previous || submittedAt > previous.submittedAt || (submittedAt === previous.submittedAt && !name)) {
         signatures.set(email, { name, submittedAt });
