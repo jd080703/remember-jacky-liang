@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stanford open letter signatures</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      padding: 4px 2px;
+      font: 16px/1.5 system-ui, sans-serif;
+      color: #2e2925;
+    }
+    p { margin: 0; }
+    #signature-count { color: #8c1515; font-size: 1.125rem; font-weight: 700; }
+    details { margin-top: 6px; }
+    summary { width: fit-content; color: #8c1515; cursor: pointer; font-weight: 600; }
+    summary:focus-visible, ul:focus-visible { outline: 2px solid #8c1515; outline-offset: 2px; }
+    ul {
+      margin: 8px 0 0;
+      max-height: 8rem;
+      overflow: auto;
+      padding: 6px 8px;
+      border: 1px solid #d8cbc6;
+      border-radius: 4px;
+      background: #fdfaf7;
+      list-style: none;
+      overflow-wrap: anywhere;
+    }
+    li { display: inline; }
+    li + li::before { content: ' · ' / ''; color: #7e6d64; }
+  </style>
+</head>
+<body>
+  <p id="signature-count" role="status">Loading signature count…</p>
+  <details hidden>
+    <summary>Public signatories</summary>
+    <ul tabindex="0" aria-label="Names of public signatories"></ul>
+  </details>
+  <script>
+    const count = document.querySelector('#signature-count');
+    const details = document.querySelector('details');
+    const summary = document.querySelector('summary');
+    const list = document.querySelector('ul');
+    const formatNumber = new Intl.NumberFormat('en-US');
+    let previousSignatureList;
+    let refreshing = false;
+
+    async function refresh() {
+      if (document.hidden || refreshing) return;
+      refreshing = true;
+
+      try {
+        const response = await fetch('/api/stanford-signatures', { signal: AbortSignal.timeout(12000) });
+        if (!response.ok) throw new Error('Signature display unavailable');
+        const { count: total, names } = await response.json();
+        const countLabel = total === 1 ? '1 person has signed' : `${formatNumber.format(total)} people have signed`;
+        if (count.textContent !== countLabel) count.textContent = countLabel;
+
+        const signatureList = JSON.stringify(names);
+        if (signatureList !== previousSignatureList) {
+          summary.textContent = `Public signatories (${formatNumber.format(names.length)})`;
+          const scrollTop = list.scrollTop;
+          list.replaceChildren(...names.map(name => {
+            const item = document.createElement('li');
+            item.textContent = name;
+            return item;
+          }));
+          list.scrollTop = scrollTop;
+          details.hidden = names.length === 0;
+          previousSignatureList = signatureList;
+        }
+      } catch {
+        if (!previousSignatureList) count.textContent = 'Signature count temporarily unavailable';
+      } finally {
+        refreshing = false;
+      }
+    }
+
+    refresh();
+    window.setInterval(refresh, 30000);
+    document.addEventListener('visibilitychange', refresh);
+  </script>
+</body>
+</html>
