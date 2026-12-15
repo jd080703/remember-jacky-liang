@@ -37,17 +37,28 @@ function getQuestion(questions, fieldKey) {
   if (!question) {
     throw new SignatureSourceError(`Could not match the Tally ${fieldKey} field`);
   }
-  const singleCheckbox = (question.fields?.length === 1 && question.fields[0].uuid === field)
+  const checkboxFields = question.fields?.filter(({ type }) => type === 'CHECKBOX') ?? [];
+  const singleCheckbox = (checkboxFields.length === 1 && checkboxFields[0].uuid === field)
+    || (question.fields?.length === 1 && question.fields[0].uuid === field)
     || question.id === field || question.title === choice;
   return { id: question.id, singleCheckbox };
 }
 
 function checked(response, question, { field, choice }) {
   if (!response) return false;
-  return [choice, field].includes(response.answer)
-    || response.formattedAnswer === choice
-    || (Array.isArray(response.answer) && response.answer.includes(field))
-    || (question.singleCheckbox && [true, 'true', 1, '1'].includes(response.answer));
+  const { answer, formattedAnswer } = response;
+  if (Array.isArray(answer)) return answer.includes(field) || answer.includes(choice);
+  if (typeof answer === 'string' && answer.startsWith('[')) {
+    try {
+      const options = JSON.parse(answer);
+      return Array.isArray(options) && (options.includes(field) || options.includes(choice));
+    } catch {
+      return false;
+    }
+  }
+  return [choice, field].includes(answer)
+    || formattedAnswer === choice
+    || (question.singleCheckbox && [true, 'true', 1, '1'].includes(answer));
 }
 
 function publicDisplayName(value) {
@@ -65,6 +76,10 @@ async function readSignatures(token) {
   let hasMore;
   let questionIds;
   let completed = 0;
+  let deliveryConsentAnswers = 0;
+  let matchedEmailAnswers = 0;
+  let matchedDeliveryAnswers = 0;
+  let validSubmissionDates = 0;
 
   do {
     const url = new URL(`https://api.tally.so/forms/${formId}/submissions`);
@@ -86,12 +101,17 @@ async function readSignatures(token) {
       if (submission.isCompleted !== true) continue;
       completed += 1;
       const responses = new Map(submission.responses.map(response => [response.questionId, response]));
-      const value = key => responses.get(questionIds[key].id);
+      const value = key => responses.get(questionIds[key].id) ?? responses.get(fields[key].field)
+        ?? responses.get(fields[key].group);
+      matchedEmailAnswers += Number(Boolean(value('email')));
+      matchedDeliveryAnswers += Number(Boolean(value('deliveryConsent')));
       if (!checked(value('deliveryConsent'), questionIds.deliveryConsent, fields.deliveryConsent)) continue;
 
+      deliveryConsentAnswers += 1;
       const rawEmail = value('email')?.answer;
       const email = typeof rawEmail === 'string' ? rawEmail.trim().toLowerCase() : '';
       const submittedAt = Date.parse(submission.submittedAt);
+      validSubmissionDates += Number(Number.isFinite(submittedAt));
       if (!email || !Number.isFinite(submittedAt)) continue;
 
       const previous = signatures.get(email);
@@ -107,7 +127,7 @@ async function readSignatures(token) {
   } while (hasMore);
 
   if (completed > 0 && signatures.size === 0) {
-    throw new SignatureSourceError('Required signature answers could not be read');
+    throw new SignatureSourceError(`Required signature answers could not be read (${matchedEmailAnswers} email fields, ${matchedDeliveryAnswers} delivery fields, ${deliveryConsentAnswers} affirmations, ${validSubmissionDates} valid dates)`);
   }
   const names = [...signatures.values()].map(({ name }) => name).filter(Boolean);
   names.sort((a, b) => a.localeCompare(b));
