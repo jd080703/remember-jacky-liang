@@ -6,6 +6,8 @@ const fields = {
   publicConsent: ['e56443bc-9f1a-4c1c-99ca-690fb2754c5e', '18a0cac5-4eea-4497-9f74-1e20a340f855'],
 };
 
+class SignatureSourceError extends Error {}
+
 function getQuestion(questions, fieldIds, title) {
   const question = questions.find(({ id, fields, isDeleted }) => !isDeleted && (
     fieldIds.includes(id) || fields?.some(({ uuid, blockGroupUuid }) => (
@@ -15,7 +17,7 @@ function getQuestion(questions, fieldIds, title) {
   if (!question || (title && !question.fields?.some(({ uuid, title: fieldTitle }) => (
     uuid === fieldIds[1] && fieldTitle === title
   )))) {
-    throw new Error('Tally signature field changed');
+    throw new SignatureSourceError('The form signature fields no longer match');
   }
   return question.id;
 }
@@ -51,11 +53,11 @@ async function readSignatures(token) {
       redirect: 'error',
       signal,
     });
-    if (!response.ok) throw new Error('Tally submission request failed');
+    if (!response.ok) throw new SignatureSourceError(`Tally responded with status ${response.status}`);
 
     const data = await response.json();
     if (data.page !== page || !Array.isArray(data.submissions) || typeof data.hasMore !== 'boolean') {
-      throw new Error('Tally submission page changed');
+      throw new SignatureSourceError('Tally returned an invalid submission page');
     }
     questionIds ??= {
       name: getQuestion(data.questions, fields.name),
@@ -87,7 +89,9 @@ async function readSignatures(token) {
     page += 1;
   } while (hasMore);
 
-  if (completed > 0 && signatures.size === 0) throw new Error('Required signature answers unavailable');
+  if (completed > 0 && signatures.size === 0) {
+    throw new SignatureSourceError('Required signature answers could not be read');
+  }
   const names = [...signatures.values()].map(({ name }) => name).filter(Boolean);
   names.sort((a, b) => a.localeCompare(b));
   return { count: signatures.size, names };
@@ -116,7 +120,8 @@ export default {
           'Vercel-CDN-Cache-Control': 'public, s-maxage=25',
         },
       });
-    } catch {
+    } catch (error) {
+      console.warn(error instanceof SignatureSourceError ? error.message : 'The Tally submission request failed');
       return unavailable();
     }
   },
