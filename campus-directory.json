@@ -1,6 +1,6 @@
 {
   "verifiedOn": "2026-12-09",
-  "schoolCount": 267,
+  "schoolCount": 270,
   "schools": [
     {
       "id": 186380,
@@ -16111,6 +16111,199 @@
           "name": "Alumni Relations",
           "url": "https://www.gold.ac.uk/alumni/join/",
           "email": "alumni@gold.ac.uk"
+        }
+      }
+    },
+    {
+      "id": 10007160,
+      "name": "University of Surrey",
+      "aliases": [
+        "Surrey",
+        "Surrey University",
+        "University of Surrey Guildford"
+      ],
+      "city": "Guildford",
+      "state": "UK",
+      "address": "Stag Hill, Guildford, Surrey GU2 7XH, United Kingdom",
+      "website": "https://www.surrey.ac.uk/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Vice-Chancellor’s Office",
+          "url": "https://www.surrey.ac.uk/about/management/vice-chancellors-office",
+          "email": "eleanor.ellis@surrey.ac.uk",
+          "leader": {
+            "name": "Stephen Jarvis",
+            "greeting": "Vice-Chancellor Jarvis",
+            "source": "https://www.surrey.ac.uk/about/management/vice-chancellors-office"
+          }
+        },
+        "provost": {
+          "name": "Office of the Provost and Senior Vice-President",
+          "url": "https://www.surrey.ac.uk/people/emma-flynn",
+          "email": "e.flynn@surrey.ac.uk",
+          "leader": {
+            "name": "Emma Flynn",
+            "greeting": "Provost Flynn",
+            "source": "https://www.surrey.ac.uk/people/emma-flynn"
+          }
+        },
+        "student": {
+          "name": "Office of the Chief Student Officer",
+          "url": "https://www.surrey.ac.uk/people/emma-rowsell",
+          "email": "e.rowsell@surrey.ac.uk",
+          "leader": {
+            "name": "Emma Rowsell",
+            "greeting": "Chief Student Officer Rowsell",
+            "source": "https://www.surrey.ac.uk/people/emma-rowsell"
+          }
+        },
+        "counseling": {
+          "name": "Centre for Wellbeing",
+          "url": "https://www.surrey.ac.uk/student-support/health-and-wellbeing"
+        },
+        "international": {
+          "name": "International Student Office",
+          "url": "https://www.surrey.ac.uk/visit-university/contact"
+        },
+        "reporting": {
+          "name": "Surrey Report + Support",
+          "url": "https://reportandsupport.surrey.ac.uk/"
+        },
+        "community": {
+          "name": "Association of British and Chinese University Students",
+          "url": "https://www.surreyunion.org/your-activity/clubs-and-societies-a-z/abacus-association-of-british-and-chinese-university-students"
+        },
+        "alumni": {
+          "name": "Alumni and Development",
+          "url": "https://www.surrey.ac.uk/visit-university/contact",
+          "email": "alumni@surrey.ac.uk"
+        }
+      }
+    },
+    {
+      "id": 19095897069,
+      "name": "University College Dublin",
+      "aliases": [
+        "UCD Dublin",
+        "UCD Ireland",
+        "University College Dublin Belfield",
+        "An Coláiste Ollscoile Baile Átha Cliath"
+      ],
+      "city": "Dublin",
+      "state": "Ireland",
+      "country": "Ireland",
+      "address": "Belfield, Dublin 4, Ireland",
+      "website": "https://www.ucd.ie/",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the President",
+          "url": "https://www.ucd.ie/president/",
+          "email": "president@ucd.ie",
+          "leader": {
+            "name": "Orla Feely",
+            "greeting": "President Feely",
+            "source": "https://www.ucd.ie/president/"
+          }
+        },
+        "provost": {
+          "name": "Office of the Registrar and Deputy President",
+          "url": "https://www.ucd.ie/registrar/",
+          "email": "registrar.vpacademic@ucd.ie",
+          "leader": {
+            "name": "Colin Scott",
+            "greeting": "Registrar Scott",
+            "source": "https://www.ucd.ie/registrar/"
+          }
+        },
+        "student": {
+          "name": "Office of Student Experience and Wellbeing",
+          "url": "https://www.ucd.ie/studentexperience/"
+        },
+        "counseling": {
+          "name": "UCD Student Counselling Service",
+          "url": "https://www.ucd.ie/studentcounselling/"
+        },
+        "international": {
+          "name": "UCD Global Student Support",
+          "url": "https://www.ucd.ie/global/currentstudents/"
+        },
+        "reporting": {
+          "name": "UCD Report + Support",
+          "url": "https://reportandsupport.ucd.ie/"
+        },
+        "community": {
+          "name": "UCD Chinese Students and Scholars Association",
+          "url": "https://ucdsocieties.ie/chinese/"
+        },
+        "alumni": {
+          "name": "UCD Alumni Relations",
+          "url": "https://www.ucd.ie/alumni/",
+          "email": "alumni@ucd.ie"
+        }
+      }
+    },
+    {
+      "id": 19268877883,
+      "name": "Sapienza University of Rome",
+      "aliases": [
+        "Sapienza",
+        "Sapienza Università di Roma",
+        "Università degli Studi di Roma La Sapienza",
+        "University of Rome La Sapienza",
+        "La Sapienza"
+      ],
+      "city": "Rome",
+      "state": "Italy",
+      "country": "Italy",
+      "address": "Piazzale Aldo Moro 5, 00185 Rome, Italy",
+      "website": "https://www.uniroma1.it/en",
+      "vigils": [],
+      "offices": {
+        "president": {
+          "name": "Office of the Rector",
+          "url": "https://www.uniroma1.it/it/node/24678",
+          "email": "rettore@uniroma1.it",
+          "leader": {
+            "name": "Antonio Carcaterra",
+            "greeting": "Rector Carcaterra",
+            "source": "https://www.uniroma1.it/it/pagina/rettore"
+          }
+        },
+        "provost": {
+          "name": "Office of the Deputy Rector",
+          "url": "https://www.uniroma1.it/it/pagina/composizione"
+        },
+        "student": {
+          "name": "Student Affairs Area",
+          "url": "https://www.uniroma1.it/en/pagina/student-affairs-area",
+          "email": "direzione.arss@uniroma1.it",
+          "leader": {
+            "name": "Raffaella Iovane",
+            "greeting": "Director Iovane",
+            "source": "https://www.uniroma1.it/en/pagina/student-affairs-area"
+          }
+        },
+        "counseling": {
+          "name": "Sapienza Counselling Services",
+          "url": "https://www.uniroma1.it/en/pagina/psychological-counselling-sapienza"
+        },
+        "international": {
+          "name": "International Student Office",
+          "url": "https://www.uniroma1.it/en/pagina/international-student-office"
+        },
+        "reporting": {
+          "name": "Sapienza Confidential Counsellor",
+          "url": "https://www.uniroma1.it/en/node/287645"
+        },
+        "community": {
+          "name": "Sapienza Student Associations",
+          "url": "https://web.uniroma1.it/trasparenza/albo-associazioni-studentesche"
+        },
+        "alumni": {
+          "name": "NoiSapienza Alumni Association",
+          "url": "https://www.alumni.uniroma1.it/node/13"
         }
       }
     }
